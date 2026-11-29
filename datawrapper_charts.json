@@ -5,7 +5,7 @@
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/DG8e6/",
   "published": true,
-  "public_url": "https://datawrapper.dwcdn.net/DG8e6/48/",
+  "public_url": "https://datawrapper.dwcdn.net/DG8e6/49/",
   "style_version": 5,
   "type": "d3-lines"
  },
@@ -15,7 +15,7 @@
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/6mul2/",
   "published": true,
-  "public_url": "https://datawrapper.dwcdn.net/6mul2/48/",
+  "public_url": "https://datawrapper.dwcdn.net/6mul2/49/",
   "style_version": 5,
   "type": "d3-lines"
  },
@@ -25,7 +25,7 @@
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/h9457/",
   "published": true,
-  "public_url": "https://datawrapper.dwcdn.net/h9457/48/",
+  "public_url": "https://datawrapper.dwcdn.net/h9457/49/",
   "style_version": 5,
   "type": "d3-lines"
  },
@@ -34,7 +34,7 @@
   "title": "Aprobación de Javier Milei, promedio de encuestas",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/KF748/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/KF748/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -44,7 +44,7 @@
   "title": "Índice de Confianza en el Gobierno (UTDT)",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/oF6mg/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/oF6mg/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -54,7 +54,7 @@
   "title": "Componentes del ICG",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/eoZvu/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/eoZvu/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -64,7 +64,7 @@
   "title": "Confianza en el gobierno por presidente, según mes de gestión",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/W9JHs/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/W9JHs/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -74,7 +74,7 @@
   "title": "Confianza en el gobierno y voto del oficialismo, 2005–2025",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/b2IuX/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/b2IuX/48/",
   "style_version": 5,
   "type": "d3-scatter-plot"
@@ -84,7 +84,7 @@
   "title": "Polymarket: probabilidad de ganar la presidencia en 2027",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/9p7Rn/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/9p7Rn/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -94,7 +94,7 @@
   "title": "Imagen de los gobernadores, Octubre 2026",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/Otsj8/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/Otsj8/48/",
   "style_version": 5,
   "type": "d3-bars-stacked"
@@ -104,7 +104,7 @@
   "title": "Aprobación presidencial en América Latina",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/qkV1I/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/qkV1I/48/",
   "style_version": 5,
   "type": "d3-bars"
@@ -114,7 +114,7 @@
   "title": "El Salvador: aprobación de Nayib Bukele",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/wUZbw/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/wUZbw/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -124,7 +124,7 @@
   "title": "México: aprobación de Claudia Sheinbaum",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/DZCj3/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/DZCj3/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -134,7 +134,7 @@
   "title": "Colombia: aprobación de Abelardo de la Espriella",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/GPHp7/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/GPHp7/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -144,7 +144,7 @@
   "title": "Brasil: aprobación de Luiz Inácio Lula da Silva",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/cMoms/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/cMoms/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -154,7 +154,7 @@
   "title": "Ecuador: aprobación de Daniel Noboa",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/JgScd/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/JgScd/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -164,7 +164,7 @@
   "title": "Perú: aprobación de Keiko Fujimori",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/ThsOX/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/ThsOX/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -174,7 +174,7 @@
   "title": "Chile: aprobación de José Antonio Kast",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/ykR5W/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/ykR5W/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -184,7 +184,7 @@
   "title": "Guatemala: aprobación de Bernardo Arévalo",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/TsQAm/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/TsQAm/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -194,7 +194,7 @@
   "title": "Venezuela: aprobación de Delcy Rodríguez",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/8PQRI/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/8PQRI/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -204,7 +204,7 @@
   "title": "Bolivia: aprobación de Rodrigo Paz",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/jXv7V/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/jXv7V/47/",
   "style_version": 5,
   "type": "d3-lines"
@@ -214,7 +214,7 @@
   "title": "Panamá: aprobación de José Raúl Mulino",
   "post": "latam",
   "embed": "https://datawrapper.dwcdn.net/J8NTB/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/J8NTB/48/",
   "style_version": 5,
   "type": "d3-lines"
@@ -227,7 +227,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/aXRSz/",
   "public_url": "https://datawrapper.dwcdn.net/aXRSz/38/",
-  "published": true
+  "published": false
  },
  "latam-hn": {
   "id": "STQUw",
@@ -237,7 +237,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/STQUw/",
   "public_url": "https://datawrapper.dwcdn.net/STQUw/24/",
-  "published": true
+  "published": false
  },
  "latam-cr": {
   "id": "6yBVe",
@@ -247,7 +247,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/6yBVe/",
   "public_url": "https://datawrapper.dwcdn.net/6yBVe/21/",
-  "published": true
+  "published": false
  },
  "latam-do": {
   "id": "s9LlW",
@@ -257,7 +257,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/s9LlW/",
   "public_url": "https://datawrapper.dwcdn.net/s9LlW/21/",
-  "published": true
+  "published": false
  },
  "latam-uy": {
   "id": "ahX12",
@@ -267,7 +267,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/ahX12/",
   "public_url": "https://datawrapper.dwcdn.net/ahX12/21/",
-  "published": true
+  "published": false
  },
  "latam-py": {
   "id": "p9W3F",
@@ -277,7 +277,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/p9W3F/",
   "public_url": "https://datawrapper.dwcdn.net/p9W3F/21/",
-  "published": true
+  "published": false
  },
  "latam-forecast": {
   "id": "XjAXr",
@@ -287,7 +287,7 @@
   "type": "d3-bars",
   "embed": "https://datawrapper.dwcdn.net/XjAXr/",
   "public_url": "https://datawrapper.dwcdn.net/XjAXr/20/",
-  "published": true
+  "published": false
  },
  "ar-prov-evolution": {
   "id": "9psOY",
@@ -307,7 +307,7 @@
   "type": "d3-dot-plot",
   "embed": "https://datawrapper.dwcdn.net/KoMp9/",
   "public_url": "https://datawrapper.dwcdn.net/KoMp9/16/",
-  "published": true
+  "published": false
  },
  "ar-prov-latest": {
   "id": "UyKoi",
@@ -327,7 +327,7 @@
   "type": "d3-bars",
   "embed": "https://datawrapper.dwcdn.net/ayp3H/",
   "public_url": "https://datawrapper.dwcdn.net/ayp3H/3/",
-  "published": true
+  "published": false
  },
  "europe-gb": {
   "id": "WJWBm",
@@ -337,7 +337,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/WJWBm/",
   "public_url": "https://datawrapper.dwcdn.net/WJWBm/3/",
-  "published": true
+  "published": false
  },
  "europe-es": {
   "id": "2FtOx",
@@ -347,7 +347,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/2FtOx/",
   "public_url": "https://datawrapper.dwcdn.net/2FtOx/3/",
-  "published": true
+  "published": false
  },
  "europe-it": {
   "id": "WF9ME",
@@ -357,7 +357,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/WF9ME/",
   "public_url": "https://datawrapper.dwcdn.net/WF9ME/3/",
-  "published": true
+  "published": false
  },
  "europe-pl": {
   "id": "JE2wq",
@@ -367,7 +367,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/JE2wq/",
   "public_url": "https://datawrapper.dwcdn.net/JE2wq/3/",
-  "published": true
+  "published": false
  },
  "europe-pt": {
   "id": "Wnmtz",
@@ -377,7 +377,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/Wnmtz/",
   "public_url": "https://datawrapper.dwcdn.net/Wnmtz/3/",
-  "published": true
+  "published": false
  },
  "europe-fr": {
   "id": "klJKy",
@@ -387,7 +387,7 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/klJKy/",
   "public_url": "https://datawrapper.dwcdn.net/klJKy/3/",
-  "published": true
+  "published": false
  },
  "europe-de": {
   "id": "OOl6Z",
@@ -397,6 +397,6 @@
   "type": "d3-lines",
   "embed": "https://datawrapper.dwcdn.net/OOl6Z/",
   "public_url": "https://datawrapper.dwcdn.net/OOl6Z/3/",
-  "published": true
+  "published": false
  }
 }
