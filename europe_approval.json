@@ -7168,6 +7168,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election"
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Pollster not named (press)",
+     "approve": 3.5,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHRoOXhza3VjSGVlRjVnT2ZfamJENHdEcDg2OGdZZkxhTUNYQkNFcE8xaGhGdDJtYWVJc3RYcnlUUmFXSW9UR0tpeV9oekh0RU9IanVFdkt2cUZmX3A3ZzVaeWo3Rjc1WXU0Q2NRUndCN29NajgxSG52T2FHRmFQU3ZvUGZGZmd1MVE?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Spain",
@@ -7334,7 +7343,7 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-22"
+      "2026-11-23"
      ],
      "values": [
       39.2,
@@ -7485,16 +7494,16 @@
       30.6,
       30.6,
       30.7,
-      31.1,
-      31.7,
-      32.6,
+      31.0,
+      31.5,
+      32.2,
+      33.0,
+      33.6,
+      34.0,
+      34.1,
+      34.0,
       33.7,
-      34.9,
-      35.9,
-      36.7,
-      37.3,
-      37.6,
-      37.7
+      33.5
      ]
     },
     "disapprove": {
@@ -8187,6 +8196,15 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
     },
     {
+     "date": "2026-07-09",
+     "firm": "Pollster not named (press)",
+     "approve": 34.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWZUcDhlUFRYcVF1WFZrMVowSmh2anJKUWJYTjI2ZEVyXzJrU2Z0cVdsU0pPQUdFOVRIcHp5RlV0X2hwSG9YN280UV9DNmFURGo1OHZIQ0tIWEVXbHFVSDZfSUk2ZXNETERqYWtqWXlJZTVEYS1FUlVzYnRDYmxCeHBPc0txc0g3NGc?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-07-12",
      "firm": "CBOS",
      "approve": 31.0,
@@ -8537,21 +8555,21 @@
       38.9,
       38.3,
       37.5,
-      36.7,
-      35.9,
-      35.2,
-      34.6,
-      34.2,
-      33.7,
-      33.3,
-      33.0,
-      32.8,
-      33.0,
-      33.5,
-      34.4,
-      35.2,
-      35.7,
+      36.6,
       35.8,
+      35.1,
+      34.5,
+      34.1,
+      33.8,
+      33.5,
+      33.4,
+      33.3,
+      33.3,
+      33.7,
+      34.3,
+      35.1,
+      35.6,
+      35.7,
       35.7,
       35.6,
       35.5,
@@ -9672,15 +9690,29 @@
    }
   },
   "SK": {
-   "polls": [],
+   "polls": [
+    {
+     "date": "2026-11-24",
+     "firm": "Pollster not named (press)",
+     "approve": 50.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEU2R25zcHlFOVNVMHlsNkstQ1hJc2VYaWt1ZEhRdTVzX1J5WHgwbjlONWgyR0NPZHJ4TFJjODZiUGphNm5NeWE4ckh6aWQxNnpMdnpYc0pvQVpxbnZhN083V3l4eDNER3dXNUFFSldOZThRQUxlbXlBd1J5V2VNSEJhMEFPdnI2b0FkVldscWNQRm5lZTFwbU5FZGNUdVhLRDZ4MUdneHB6OF8wWmJPZk9rbFJkcV9yRWloQ0dhZGFvTWk0cDN3Ng?oc=5",
+     "origin": "news"
+    }
+   ],
    "country": "Slovakia",
    "leader": "Robert Fico",
    "office": "Prime minister",
    "since": "2023-10-25",
    "avg": {
     "approve": {
-     "dates": [],
-     "values": []
+     "dates": [
+      "2026-11-24"
+     ],
+     "values": [
+      50.0
+     ]
     },
     "disapprove": {
      "dates": [],
@@ -9724,6 +9756,6 @@
    }
   }
  },
- "updated": "2026-11-28T19:06:58Z",
+ "updated": "2026-11-29T19:33:04Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }

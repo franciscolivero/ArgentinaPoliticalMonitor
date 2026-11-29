@@ -1,17 +1,17 @@
-run 2026-11-28 19:06 UTC · 0 new poll(s)
+run 2026-11-29 19:33 UTC · 3 new poll(s)
 
 GB United Kingdom   93 polls  manual 4, wikipedia 89
 FR France          196 polls  manual 14, news 5, wikipedia 177
 DE Germany          57 polls  manual 27, news 29, pollster 1
 IT Italy           168 polls  manual 14, news 6, wikipedia 148
-ES Spain            79 polls  manual 14, news 4, wikipedia 61
-PL Poland           49 polls  manual 1, wikipedia 48
+ES Spain            80 polls  manual 14, news 5, wikipedia 61
+PL Poland           50 polls  manual 1, news 1, wikipedia 48
 PT Portugal         41 polls  news 1, wikipedia 40
 NO Norway            1 polls  manual 1
 FI Finland           1 polls  manual 1
 IS Iceland           0 polls  
 CH Switzerland       1 polls  manual 1
-SK Slovakia          0 polls  
+SK Slovakia          1 polls  news 1
 HR Croatia           1 polls  manual 1
 
 log:
@@ -22,11 +22,14 @@ log:
   · PL Wikipedia Opinion_polling_on_the_incumbent_Tusk_government: 48 rows
   · PT Wikipedia Opinion_polling_for_the_next_Portuguese_legislative_election: 40 rows
   · DeutschlandTrend: 2 new readings
-  · backfill Google News DE: 387 new headlines since 2025-05-06
-  · backfill Google News NO: 83 new headlines since 2024-11-28
-  · backfill Google News FI: 7 new headlines since 2024-11-28
+  · backfill Google News DE: 391 new headlines since 2025-05-06
+  · backfill Google News NO: 76 new headlines since 2024-11-29
+  · backfill Google News FI: 9 new headlines since 2024-11-29
   · backfill Google News IS: 1 new headlines since 2024-12-21
-  · backfill Google News CH: 24 new headlines since 2026-01-01
-  · backfill Google News SK: 41 new headlines since 2024-11-28
-  · backfill Google News HR: 0 new headlines since 2024-11-28
-  · Google News: 3157 unique articles read
+  · backfill Google News CH: 25 new headlines since 2026-01-01
+  · backfill Google News SK: 34 new headlines since 2024-11-29
+  · backfill Google News HR: 0 new headlines since 2024-11-29
+  · Google News: 3357 unique articles read
+  + PL Pollster not named (press) ≈2026-07-09: 34.0/None [news]
+  + ES Pollster not named (press) ≈2026-11-23: 3.5/None [news]
+  + SK Pollster not named (press) ≈2026-11-24: 50.0/None [news]
