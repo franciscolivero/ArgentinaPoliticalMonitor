@@ -1468,15 +1468,6 @@
      "origin": "manual"
     },
     {
-     "date": "2026-10-16",
-     "firm": "Cadem",
-     "approve": 69.0,
-     "disapprove": null,
-     "approx": true,
-     "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDVrYUJyRzZUT1ZneTVqaEt6TlI3RjZsYjcwQlRWb3RMSDhoSDdsbGtLNUxIN045Y0ZHMks5UFA1T2IxYm9EdlhqTGlMVUxmbXpJMW80UmFvZTgySWluRG5KV3FTR0JPQkZXemNPNVZqMGxfVEtwXzNUd1ZxZWhOQXpvdWc4V1RFeXN4cjd0cFdCdjJWRk50N19qc3dkYWpxOFMwa2hIVmhuMlR0SjBfdWFIaW1ZZWM4OWZzTlk4MFd0a2JEdVZj?oc=5",
-     "origin": "news"
-    },
-    {
      "date": "2026-10-19",
      "firm": "Data Influye",
      "approve": 25.0,
@@ -1773,6 +1764,69 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Pulso Ciudadano",
+     "approve": 21.4,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.msn.com/es-cl/noticias/other/pulso-ciudadano-aprobaci%C3%B3n-de-kast-cae-a-21-4-y-62-2-lo-considera-una-persona-poco-o-nada-cre%C3%ADble/ar-AA2itIjn"
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Criteria",
+     "approve": 26.0,
+     "disapprove": 64.0,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.msn.com/es-cl/noticias/otras/criteria-aprobaci%C3%B3n-del-presidente-kast-llega-a-26-y-su-desaprobaci%C3%B3n-marca-un-64/ar-AA2ithmm"
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Criteria",
+     "approve": 30.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVURmbDJvZEN0Q2Y4cWdzTm1tbm9KamNEY25EVjJyZnJHekI1X0ROQi02OHJPN1BvMzFraERhWGNqbTRiRnFWT0VTbmd0MDBiZTZQZ2daNWZYTUs3Y0stXzVBTGNYNVhkMDhDa3Y3NUhYMy1WYlJycXRYWFlleXdKdndzWF85WDM0U1R4SFNTS0xfcndPUUNZYmp2ZnI2NnlzcmJmOTUtNktxVVNENnVVeXkyN2xPbkE?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Pulso Ciudadano",
+     "approve": 67.5,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1h6WTF6Q3dIWW04Y3ZRcGd4UW5VNVFJSFVMVUdmcjhUWXFpN29jcDE0QVZaMnZDX0NBNVZJSVgwMTZQRnNySVNPU3pXRFZnVWFwTzJtZXJOZkxFMWZxLUFKODlPNE5pMTU2Z0pUalRfNGZ5SzFvWlhrVTJ2U19VNDM4QjFoQTJwUUhJaDcyWnZYSXdCSXJQLUxXdmgtUEUwRDhGTG8yMUFGRjNTM3Jzb3g3UzRvZXMwX3R0RzdlTy0?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Pollster not named (press)",
+     "approve": 60.8,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmFHNlFSSXlKc0MyemJ1Z1FRTm83SEt4RkZySzZVOGhZdjNuVlJFeE1hbHlNRGdFc0hEbTFkYTRUd3VsbTNPWmFoaHRqSEJqNFpuamFRazdqanVZOTFoS2Zxc2R2eUhVVnBJV3FkUTRpV0VGczQ1emN1bnZSZ01PV3g0ZzdHYV9aZWhfcnQ5c3VIbmc4WFZoRjh5Qm9hZllLNklNUzd0aDBvSDA?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Pulso Ciudadano",
+     "approve": 26.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmJ0YjNVbmlBQWthTk5xUkVpMkdNcUkwbGU2VVNrdnBxUzAxS1ZYdl90eGlrMmlEekdlSGtSUmpEX09Rd1c0ay1ueDBSRXc1bkF5ZGxaSGRPTVNDczNlNGs3UEV3R3gwREZPMk9ISy0xTHZOR1RUUzluUnZKVlZpOVoxYWE1b1VFZ3ZvbzVZdG9kOTlYSTNBag?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Pulso Ciudadano",
+     "approve": 60.8,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFlSak5TR2hna3A1TWVTV2dzMUZ5VldoZ241eWNwUFdrWmpYSDRZNDExek5TR2xkTUVVMWRQZ2RPSlZKMGk4ZF9DcmtDUFZwSVNzVjgxQi1RN2pBa0U0UlVMdzR6RkhTRUsxTGxWb29Ub2F4NXVKNVNQUDRZM1luXzlYaXNlSHNaTDVuN1JSVFNmamVBckx3aEJ0SXJXT09vcnNjdFNydlJDUDZZ?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Chile",
@@ -1818,7 +1872,7 @@
       "2026-11-04",
       "2026-11-11",
       "2026-11-18",
-      "2026-11-23"
+      "2026-11-25"
      ],
      "values": [
       46.9,
@@ -1849,16 +1903,16 @@
       41.4,
       40.3,
       39.1,
-      38.0,
-      37.0,
-      36.1,
-      35.3,
+      37.9,
+      36.8,
+      35.9,
+      35.2,
       34.7,
-      34.1,
-      33.7,
-      33.3,
-      32.9,
-      32.6
+      34.5,
+      34.5,
+      34.6,
+      34.9,
+      35.2
      ]
     },
     "disapprove": {
@@ -1900,7 +1954,7 @@
       "2026-11-04",
       "2026-11-11",
       "2026-11-18",
-      "2026-11-23"
+      "2026-11-24"
      ],
      "values": [
       41.7,
@@ -1936,11 +1990,11 @@
       61.9,
       63.1,
       64.1,
-      64.9,
-      65.6,
-      66.1,
-      66.6,
-      66.9
+      64.8,
+      65.5,
+      66.0,
+      66.4,
+      66.7
      ]
     }
    }
@@ -4195,6 +4249,15 @@
      "approx": true,
      "origin": "news",
      "source": "https://polls.politico.mx/2026/11/16/encuesta-de-encuestas-casi-7-de-cada-10-mexicanos-aprueban-a-sheinbaum/"
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Pollster not named (press)",
+     "approve": 69.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWkJPdnQzanh3eFZYanF0VjZpOGw2WXRoNW1EdDd1ajdwWjZuNEQtc1Q4Y3lNNllZS0RVS0R4bmIwekFld2lVc0xualdVNWFNOE52dERXNkE4ZzluczlMclJvc200bGFnZUMyWndiVnpiRHJjTlRJaUZ5b0txN0tiTER4RUNnZ0FTaUQyTW0xcDZhZkljMm9qQVZaZlV0cEt4TGZxSURRbzloZw?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Mexico",
@@ -4300,7 +4363,9 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-11"
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-23"
      ],
      "values": [
       80.3,
@@ -4393,14 +4458,16 @@
       67.0,
       67.6,
       67.9,
-      68.0,
-      67.8,
-      67.5,
-      67.1,
-      66.7,
-      66.4,
+      67.9,
+      67.7,
+      67.4,
+      66.9,
+      66.5,
       66.2,
-      66.2
+      66.0,
+      65.9,
+      65.9,
+      65.9
      ]
     },
     "disapprove": {
@@ -10641,6 +10708,6 @@
    }
   }
  },
- "updated": "2026-11-28T18:53:43Z",
+ "updated": "2026-11-29T19:11:37Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
