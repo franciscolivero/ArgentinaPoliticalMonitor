@@ -838,6 +838,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Deltapoll",
+     "approve": 49.0,
+     "disapprove": 43.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
     }
    ],
    "country": "United Kingdom",
@@ -865,7 +874,8 @@
       "2026-11-02",
       "2026-11-09",
       "2026-11-16",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-30"
      ],
      "values": [
       37.6,
@@ -878,15 +888,16 @@
       41.6,
       42.2,
       42.6,
-      43.0,
+      42.9,
       43.2,
       43.3,
       43.4,
-      43.6,
+      43.5,
       43.7,
-      43.9,
+      43.8,
       44.1,
-      44.2
+      44.3,
+      44.5
      ]
     },
     "disapprove": {
@@ -909,7 +920,8 @@
       "2026-11-02",
       "2026-11-09",
       "2026-11-16",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-30"
      ],
      "values": [
       26.8,
@@ -923,14 +935,15 @@
       31.4,
       32.1,
       32.6,
-      33.2,
+      33.1,
       33.6,
       33.9,
       34.2,
       34.4,
-      34.5,
       34.6,
-      34.8
+      34.7,
+      34.9,
+      35.2
      ]
     }
    }
@@ -5828,6 +5841,15 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
     },
     {
+     "date": "2026-10-06",
+     "firm": "EMG",
+     "approve": 35.0,
+     "disapprove": 65.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+    },
+    {
      "date": "2026-10-08",
      "firm": "Termometro Politico",
      "approve": 38.8,
@@ -6226,10 +6248,10 @@
       35.8,
       35.8,
       35.9,
+      36.0,
       36.1,
-      36.2,
       36.3,
-      36.4,
+      36.3,
       36.4,
       36.4,
       36.4,
@@ -6437,15 +6459,15 @@
       60.2,
       60.0,
       59.7,
+      59.6,
       59.5,
-      59.4,
-      59.4,
       59.5,
       59.7,
-      59.8,
+      59.9,
       60.1,
       60.3,
       60.5,
+      60.7,
       60.8,
       61.0,
       61.1,
@@ -9258,6 +9280,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Pitagórica",
+     "approve": 35.0,
+     "disapprove": 60.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
     }
    ],
    "country": "Portugal",
@@ -9338,7 +9369,8 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-23"
+      "2026-11-27",
+      "2026-11-30"
      ],
      "values": [
       26.5,
@@ -9401,18 +9433,19 @@
       27.6,
       27.1,
       26.6,
-      26.4,
+      26.3,
       26.1,
       25.9,
       25.5,
       25.0,
       24.4,
       23.8,
-      23.1,
+      23.2,
+      22.7,
       22.4,
-      21.9,
-      21.5,
-      21.3
+      22.3,
+      22.3,
+      22.4
      ]
     },
     "disapprove": {
@@ -9488,7 +9521,8 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-23"
+      "2026-11-27",
+      "2026-11-30"
      ],
      "values": [
       41.2,
@@ -9558,11 +9592,12 @@
       61.8,
       62.0,
       61.8,
-      61.3,
+      61.2,
       60.3,
       59.2,
-      58.0,
-      57.5
+      58.1,
+      57.1,
+      56.8
      ]
     }
    }
@@ -9756,6 +9791,6 @@
    }
   }
  },
- "updated": "2026-11-29T19:33:04Z",
+ "updated": "2026-12-01T00:20:22Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
