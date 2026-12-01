@@ -1,39 +1,39 @@
-3/38 charts published
-  ✓ ar-runoff: https://datawrapper.dwcdn.net/DG8e6/49/
-  ✓ ar-espacio: https://datawrapper.dwcdn.net/6mul2/49/
-  ✓ ar-alianza: https://datawrapper.dwcdn.net/h9457/49/
-  ! ar-approval: POST /charts/KF748/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-icg: POST /charts/oF6mg/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-icg-comp: POST /charts/eoZvu/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-icg-pres: POST /charts/W9JHs/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-icg-votes: POST /charts/b2IuX/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-polymarket: POST /charts/9p7Rn/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-governors: POST /charts/Otsj8/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-prov-shift: POST /charts/KoMp9/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! ar-forecast: POST /charts/aXRSz/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-forecast: POST /charts/XjAXr/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-ranking: POST /charts/qkV1I/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-sv: POST /charts/wUZbw/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-mx: POST /charts/DZCj3/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-cr: POST /charts/6yBVe/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-do: POST /charts/s9LlW/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-co: POST /charts/GPHp7/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-br: POST /charts/cMoms/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-ec: POST /charts/JgScd/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-hn: POST /charts/STQUw/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-pe: POST /charts/ThsOX/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-cl: POST /charts/ykR5W/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-pa: POST /charts/J8NTB/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-bo: POST /charts/jXv7V/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-gt: POST /charts/TsQAm/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-uy: POST /charts/ahX12/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-ve: POST /charts/8PQRI/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! latam-py: POST /charts/p9W3F/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-ranking: POST /charts/ayp3H/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-gb: POST /charts/WJWBm/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-es: POST /charts/2FtOx/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-it: POST /charts/WF9ME/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-pl: POST /charts/JE2wq/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-pt: POST /charts/Wnmtz/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-fr: POST /charts/klJKy/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
-  ! europe-de: POST /charts/OOl6Z/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+38/38 charts published
+  ✓ ar-runoff: https://datawrapper.dwcdn.net/DG8e6/50/
+  ✓ ar-espacio: https://datawrapper.dwcdn.net/6mul2/50/
+  ✓ ar-alianza: https://datawrapper.dwcdn.net/h9457/50/
+  ✓ ar-approval: https://datawrapper.dwcdn.net/KF748/49/
+  ✓ ar-icg: https://datawrapper.dwcdn.net/oF6mg/49/
+  ✓ ar-icg-comp: https://datawrapper.dwcdn.net/eoZvu/49/
+  ✓ ar-icg-pres: https://datawrapper.dwcdn.net/W9JHs/49/
+  ✓ ar-icg-votes: https://datawrapper.dwcdn.net/b2IuX/49/
+  ✓ ar-polymarket: https://datawrapper.dwcdn.net/9p7Rn/49/
+  ✓ ar-governors: https://datawrapper.dwcdn.net/Otsj8/49/
+  ✓ ar-prov-shift: https://datawrapper.dwcdn.net/KoMp9/17/
+  ✓ ar-forecast: https://datawrapper.dwcdn.net/aXRSz/39/
+  ✓ latam-forecast: https://datawrapper.dwcdn.net/XjAXr/21/
+  ✓ latam-ranking: https://datawrapper.dwcdn.net/qkV1I/49/
+  ✓ latam-sv: https://datawrapper.dwcdn.net/wUZbw/49/
+  ✓ latam-mx: https://datawrapper.dwcdn.net/DZCj3/49/
+  ✓ latam-cr: https://datawrapper.dwcdn.net/6yBVe/22/
+  ✓ latam-do: https://datawrapper.dwcdn.net/s9LlW/22/
+  ✓ latam-co: https://datawrapper.dwcdn.net/GPHp7/49/
+  ✓ latam-br: https://datawrapper.dwcdn.net/cMoms/49/
+  ✓ latam-hn: https://datawrapper.dwcdn.net/STQUw/25/
+  ✓ latam-ec: https://datawrapper.dwcdn.net/JgScd/49/
+  ✓ latam-pe: https://datawrapper.dwcdn.net/ThsOX/49/
+  ✓ latam-pa: https://datawrapper.dwcdn.net/J8NTB/49/
+  ✓ latam-bo: https://datawrapper.dwcdn.net/jXv7V/48/
+  ✓ latam-cl: https://datawrapper.dwcdn.net/ykR5W/49/
+  ✓ latam-gt: https://datawrapper.dwcdn.net/TsQAm/49/
+  ✓ latam-uy: https://datawrapper.dwcdn.net/ahX12/22/
+  ✓ latam-ve: https://datawrapper.dwcdn.net/8PQRI/49/
+  ✓ latam-py: https://datawrapper.dwcdn.net/p9W3F/22/
+  ✓ europe-ranking: https://datawrapper.dwcdn.net/ayp3H/4/
+  ✓ europe-gb: https://datawrapper.dwcdn.net/WJWBm/4/
+  ✓ europe-it: https://datawrapper.dwcdn.net/WF9ME/4/
+  ✓ europe-pl: https://datawrapper.dwcdn.net/JE2wq/4/
+  ✓ europe-es: https://datawrapper.dwcdn.net/2FtOx/4/
+  ✓ europe-pt: https://datawrapper.dwcdn.net/Wnmtz/4/
+  ✓ europe-fr: https://datawrapper.dwcdn.net/klJKy/4/
+  ✓ europe-de: https://datawrapper.dwcdn.net/OOl6Z/4/
