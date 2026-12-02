@@ -1,16 +1,16 @@
-run 2026-12-01 00:02 UTC · 5 new poll(s)
+run 2026-12-02 08:53 UTC · 7 new poll(s)
 
-CL Chile        206 polls  manual 12, news 77, pollster 14, wikipedia 103
+CL Chile        208 polls  manual 12, news 78, pollster 14, wikipedia 104
 BO Bolivia       25 polls  manual 13, news 12
 PE Peru          27 polls  manual 13, news 14
 CO Colombia      12 polls  manual 8, news 4
 VE Venezuela     16 polls  manual 13, news 3
-MX Mexico       102 polls  manual 20, news 36, news-ranking 1, wikipedia 45
-EC Ecuador       35 polls  manual 11, news 10, wikipedia 14
+MX Mexico       103 polls  manual 20, news 36, news-ranking 1, wikipedia 46
+EC Ecuador       36 polls  manual 11, news 11, wikipedia 14
 SV El Salvador   31 polls  manual 17, news 7, pollster 1, wikipedia 6
 PA Panama        14 polls  manual 14
 GT Guatemala     15 polls  manual 13, wikipedia 2
-BR Brazil       142 polls  manual 14, news 128
+BR Brazil       145 polls  manual 14, news 131
 HN Honduras       9 polls  manual 9
 UY Uruguay       52 polls  manual 9, news 13, wikipedia 30
 PY Paraguay      12 polls  manual 12
@@ -18,28 +18,31 @@ CR Costa Rica    13 polls  manual 11, news 1, pollster 1
 DO Dominican Republic  20 polls  manual 14, news 5, pollster 1
 
 log:
-  · CL Wikipedia (es) Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast: 148 rows
+  · CL Wikipedia (es) Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast: 149 rows
   · CL Cadem: 2 new wave(s) from 2 unread PDF(s)
   · CL Criteria: listing failed (401 Client Error: Unauthorized for url: https://www.criteria.cl/wp-json/wp/v2/media?search=Agenda_Criteria&per_page=100&page=1&mime_type=application%2Fpdf&after=2026-03-11T00%3A00%3A00)
   · CL Criteria: 0 new wave(s) from 0 unread PDF(s)
-  + CL Cadem ≈2026-11-27: 28.0/68.0 [wikipedia]
-  ~ CL Criteria 2026-11-27: replaced press copy with wikipedia
-  + CL Activa ≈2026-11-27: 21.4/66.5 [wikipedia]
-  · MX Wikipedia Opinion_polling_on_the_Sheinbaum_presidency: 52 rows
+  + CL CEP ≈2026-11-17: 21.0/69.0 [wikipedia]
+  · MX Wikipedia Opinion_polling_on_the_Sheinbaum_presidency: 53 rows
+  + MX El Financiero ≈2026-11-23: 68.0/32.0 [wikipedia]
   · EC Wikipedia (es) Segundo_gobierno_de_Daniel_Noboa: 14 rows
   · SV Wikipedia Opinion_polling_on_the_Nayib_Bukele_presidency: 25 rows
   · GT Wikipedia (es) Bernardo_Arévalo: 3 rows
   · UY Wikipedia (es) Gobierno_de_Yamandú_Orsi: 30 rows
   · CID Gallup SV 2026-10-27: 94.0%
   · CID Gallup CR 2026-08-17: 74.0%
-  · Google News: 2026 unique articles read
+  · Google News: 2573 unique articles read
   · articles CO: 1 read, 0 poll reading(s)
-  · articles MX: 5 read, 0 poll reading(s)
-  · articles BR: 1 read, 0 poll reading(s)
-  · articles CL: skipped Criteria 68.0% (far from recent median 36.0)
-  · articles CL: 6 read, 4 poll reading(s)
-  · articles: 12 articles read in 22s
-  + CL Criteria ≈2026-11-25: 64.0/None [news]
-  + CL Pollster not named (press) ≈2026-11-26: 14.7/None [news]
-  + MX Pollster not named (press) ≈2026-11-26: 69.0/None [news]
+  · articles SV: 1 read, 0 poll reading(s)
+  · articles MX: 6 read, 1 poll reading(s)
+  · articles BR: 4 read, 0 poll reading(s)
+  · articles CL: skipped CEP 69.0% (far from recent median 35.5)
+  · articles CL: skipped CEP 69.0% (far from recent median 35.5)
+  · articles CL: 6 read, 2 poll reading(s)
+  · articles: 13 articles read in 24s
+  + BR Datafolha ≈2026-05-13: 45.0/51.0 [news]
+  + BR Datafolha ≈2026-05-14: 30.0/None [news]
+  + BR Datafolha ≈2026-05-19: 38.0/None [news]
+  + EC Pollster not named (press) ≈2026-11-06: 49.0/None [news]
+  + CL CEP ≈2026-11-27: 69.0/None [news]
   · Google News queries failed: 0

@@ -1703,6 +1703,15 @@
      "origin": "pollster"
     },
     {
+     "date": "2026-11-17",
+     "firm": "CEP",
+     "approve": 21.0,
+     "disapprove": 69.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
      "date": "2026-11-18",
      "firm": "Criteria",
      "approve": 68.0,
@@ -1863,6 +1872,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-11-27",
+     "firm": "CEP",
+     "approve": 69.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjBxV0lTMWd4RklHYzYtRTNWdmxKX2tnQXpjNF91akF0dzZSNkQwX0hVNFZVWWJhU0VKbVBfZ3hUYkQyTEh2cmlxU3Q0U3VySXZyYkJZR0g3cmRDb0NCUzJ4ODIwc0VuWnFldXRpZW53ZVBTcXUxT1N3WnlDUUMwVjM2d2ZLYjh6Mkc4dzZIbm1lZXptNjdPYXFQVVRkNnNBUDc3cTM4WE9IR0w2c01xMURReHVySkszZ0M1SFp0MTBzSXVEUC0teUdOTTdpMkFjTWYw0gH0AUFVX3lxTFAzUkwzcUo1SEFCaFVHZE5wNUNJeHFuUm4wNUdjbVVBUFBRZjg4cmIzXzlvd2dRMjRSR1RFV0RPMlBUTWoteUJKNUEzTWJTVU5CYVFwUDRJV3pSWGR4NW5NRVBWVDRoejNzMHk5Z2ViRi0zSkdIdXlXTjE5d3lmemZqd1RxS3hTRHA4WWUxb1BNWUJwVm93VkJnVk13S3hlQTRGdkhoWnctTElLdERySldpYWVuR01kdmhZVGNSWVB4WXJFZU9oY0lDanMtY0xUUF9hS3hpM0pQQzZrRVowTzFObGxOQ19sM1RERHFUTmp6ajZ0U3I?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Chile",
@@ -1942,15 +1960,15 @@
       39.2,
       38.1,
       37.1,
-      36.3,
+      36.2,
       35.5,
-      34.9,
-      34.4,
-      34.0,
-      33.7,
-      33.4,
-      33.1,
-      33.0
+      35.0,
+      34.6,
+      34.5,
+      34.5,
+      34.6,
+      34.7,
+      34.8
      ]
     },
     "disapprove": {
@@ -2023,18 +2041,18 @@
       56.6,
       57.0,
       57.5,
-      58.2,
-      59.2,
-      60.4,
-      61.7,
-      62.8,
-      63.9,
-      64.7,
-      65.4,
-      65.9,
-      66.4,
-      66.7,
-      66.8
+      58.3,
+      59.3,
+      60.5,
+      61.8,
+      63.1,
+      64.2,
+      65.1,
+      65.8,
+      66.3,
+      66.8,
+      67.1,
+      67.2
      ]
     }
    }
@@ -4291,6 +4309,15 @@
      "source": "https://polls.politico.mx/2026/11/16/encuesta-de-encuestas-casi-7-de-cada-10-mexicanos-aprueban-a-sheinbaum/"
     },
     {
+     "date": "2026-11-23",
+     "firm": "El Financiero",
+     "approve": 68.0,
+     "disapprove": 32.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Sheinbaum_presidency"
+    },
+    {
      "date": "2026-11-26",
      "firm": "Pollster not named (press)",
      "approve": 69.0,
@@ -4501,13 +4528,13 @@
       67.9,
       67.7,
       67.4,
-      66.9,
-      66.5,
+      67.0,
+      66.6,
+      66.3,
       66.2,
-      66.0,
-      65.9,
-      65.9,
-      65.9
+      66.2,
+      66.3,
+      66.3
      ]
     },
     "disapprove": {
@@ -4609,7 +4636,9 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-11"
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-23"
      ],
      "values": [
       15.8,
@@ -4703,13 +4732,15 @@
       30.2,
       30.1,
       30.0,
-      29.9,
       30.0,
       30.1,
       30.2,
-      30.3,
-      30.3,
-      30.4
+      30.4,
+      30.5,
+      30.6,
+      30.7,
+      30.9,
+      30.9
      ]
     }
    }
@@ -5032,6 +5063,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-11-06",
+     "firm": "Pollster not named (press)",
+     "approve": 49.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmFfbVpTWXZlR25zdzN4YWdLaVVLdk5rM0FyVGVlbFMtNWdrbWNaVkxzNUcwQWFwamNXa1BXWUEtRGdKMU9qejAwbk91c1o1Rjk1TGRmVUo5SlNOa05Gc0Z0RFQzQjgzY3I5VVBxWlQ5MnBpNkRDbGhld2g5QWFOekZfSEpWTEpLdkZhWkRKQXhPbHY2dkJfc0hYbXlxX1djWFBlU3h0al9UQUdJQS1xenJCaUpOdkladXNqcDVTOHJvSTRyS3pHcHBwdlA2NkRlNW8yN2RxOA?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-09",
      "firm": "CB Consultora (imagen positiva)",
      "approve": 47.8,
@@ -5191,15 +5231,15 @@
       43.2,
       43.7,
       44.2,
-      44.5,
-      44.9,
-      45.2,
+      44.6,
+      45.0,
       45.5,
-      45.6,
-      45.6,
-      45.5,
-      45.4,
-      45.4
+      45.8,
+      46.2,
+      46.4,
+      46.5,
+      46.6,
+      46.6
      ]
     },
     "disapprove": {
@@ -7683,12 +7723,30 @@
      "origin": "news"
     },
     {
+     "date": "2026-05-13",
+     "firm": "Datafolha",
+     "approve": 45.0,
+     "disapprove": 51.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmtRZXp1TkpGYm1VMXl2V21sU1c1emM1TUNSdVJXcGxxWC01VGhlY2kzNlVHQnhhcEYtSUE3S3VPMXE5X1NHcXU3RmhweVRCMi1oRFdCLVVzTE8yZE1QaUM0RDRQN3dtNG93MzdOXzRiTWRCT0dOWFdYNkloaHFCOGdzd2FySWNzVFhoSzJ3ZGhLODdVZVEwemNhQ1djTHVmUWc?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-05-14",
      "firm": "Datafolha",
      "approve": 51.0,
      "disapprove": 51.0,
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUN1YTRzaTlGYlVOSDRoVy1pRkRxNGZuVEF0b1Qtci13RTF1Z3VuV0JVSGFURFpYc2dvRjhyVHRqcVd2blY1NkNtRk8zel9qT3dNUi1zU1BmMUJfbXBKdFAyZ2MtUTVjbVhEeUlucmZrQ3loMTUteUtWSERob0x6NklwTTdDUmN2UVNmNXp6ZzFFdjh4cDVPZE8wckZFOW1nRnZtNw?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-05-14",
+     "firm": "Datafolha",
+     "approve": 30.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjFhNEtwWmF5Ul9sb2tKQ2dfQ1NWVDlNSkZRblhmYmFoUlBNNTFZNFdveXU2SzdzT1F1Yk9tS20tdGJhVTZKS2NUYUhvX255enhoaW9HY0RjS25fNXV5X1E1bTFodUpVMHlLYUxtOERhSktTcE5pYjI2QzBsckU1UU1sc0FMRUxQT3g5dkQyNkJqMlMxb1pkYWxNckJoSEZieFZ0SFVrZkZFcTBZY2c?oc=5",
      "origin": "news"
     },
     {
@@ -7727,6 +7785,15 @@
      "approx": true,
      "source": "CB Global Data, Ranking de Presidentes de Latinoamérica, Mayo 2026 (cifras publicadas por Bloomberg Línea / La República)",
      "origin": "manual"
+    },
+    {
+     "date": "2026-05-19",
+     "firm": "Datafolha",
+     "approve": 38.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDNyTjhnaHJiRnJham1ITXNyam1ZLTVfQnRUUUVqT19oWWw5Yy0tWDdpNC1PNlRrV0VweDMtbXkxMU5YemloRmtrM0dzSVE0RHFmcE44ZTB6MGJOaXluYi1VMk9aUDROaV9RdGdZQjNZVm9lY2NUOFdza3BQYzdFZlU5S3NTNVNHYUFSTERwOExKWTZmSFl2NFVWX2s2MndqUXc?oc=5",
+     "origin": "news"
     },
     {
      "date": "2026-05-25",
@@ -8595,22 +8662,22 @@
       47.9,
       47.4,
       47.1,
-      47.0,
-      47.1,
-      47.2,
-      47.4,
-      47.5,
-      47.7,
-      47.8,
-      47.8,
-      47.7,
-      47.5,
-      47.2,
-      47.0,
+      46.9,
       46.9,
       46.8,
+      46.7,
+      46.6,
+      46.5,
+      46.4,
+      46.4,
+      46.4,
+      46.4,
+      46.5,
+      46.6,
+      46.6,
+      46.7,
       46.9,
-      47.0,
+      47.1,
       47.3,
       47.5,
       47.8,
@@ -8727,7 +8794,7 @@
       47.2,
       47.3,
       47.5,
-      47.8,
+      47.7,
       48.0,
       48.2,
       48.2,
@@ -10739,6 +10806,6 @@
    }
   }
  },
- "updated": "2026-12-01T00:02:21Z",
+ "updated": "2026-12-02T08:53:39Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
