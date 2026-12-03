@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:19:47Z",
+ "updated": "2026-12-03T13:38:01Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -29,8 +29,8 @@
    "iso": "SV",
    "country": "El Salvador",
    "president": "Nayib Bukele",
-   "approval": 83.1,
-   "approval_asof": "2026-11-09",
+   "approval": 83.6,
+   "approval_asof": "2026-11-19",
    "next_election": "2027-02-28",
    "date_precision": "exact",
    "president_running": 1,
@@ -43,15 +43,15 @@
    "iso": "MX",
    "country": "Mexico",
    "president": "Claudia Sheinbaum",
-   "approval": 66.3,
-   "approval_asof": "2026-11-26",
+   "approval": 66.6,
+   "approval_asof": "2026-11-27",
    "next_election": "2030-06-02",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.5,
-   "p_model": 0.648,
+   "p_model": 0.652,
    "weight_model": 0.53,
-   "p": 0.555
+   "p": 0.557
   },
   {
    "iso": "AR",
@@ -99,29 +99,29 @@
    "iso": "CO",
    "country": "Colombia",
    "president": "Abelardo de la Espriella",
-   "approval": 48.7,
-   "approval_asof": "2026-11-20",
+   "approval": 48.9,
+   "approval_asof": "2026-11-29",
    "next_election": "2030-05-26",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.5,
-   "p_model": 0.411,
+   "p_model": 0.414,
    "weight_model": 0.54,
-   "p": 0.429
+   "p": 0.43
   },
   {
    "iso": "BR",
    "country": "Brazil",
    "president": "Luiz Inácio Lula da Silva",
-   "approval": 47.3,
-   "approval_asof": "2026-11-09",
+   "approval": 48.5,
+   "approval_asof": "2026-11-27",
    "next_election": "2030-10-06",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.8,
-   "p_model": 0.393,
+   "p_model": 0.408,
    "weight_model": 0.47,
-   "p": 0.422
+   "p": 0.43
   },
   {
    "iso": "BO",
@@ -141,15 +141,15 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 45.0,
+   "approval": 44.7,
    "approval_asof": "2026-11-22",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.4,
-   "p_model": 0.363,
+   "p_model": 0.359,
    "weight_model": 0.37,
-   "p": 0.417
+   "p": 0.415
   },
   {
    "iso": "HN",
