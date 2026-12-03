@@ -2710,6 +2710,15 @@
      "source": "https://panamericana.pe/panorama/politica/477139-encuesta-cit-keiko-fujimori-registra-32-aprobacion-primeros-100-dias-gobierno"
     },
     {
+     "date": "2026-11-02",
+     "firm": "Ipsos",
+     "approve": 57.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS01mNzZ4RHM1anlQQlRDY2RnWUkxdXBIb0J4ekFvMGhCU0p4elFJcDNjbmttUDBxV3ZHcUdCM1FITkZQV3hwdl94UEQzOTJ0RzRSS1hDVG9rSnNKTU05cU0xUzBPaVctX1RpSTlWS3hfaHoySWtSUUwwSmxOS3VfcmVPYkFwSko1dUFZbU1UbXR4Q0RCS2NpZmZJdlJ0VzZhTk16Ul9mT1E0VHFob3FkQkdkUjdhekR4RWdhWkpnbllwdnJ3amxTU0V3cE5uZGY5TDJzT0NtcVhVWWM?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-07",
      "firm": "Ipsos",
      "approve": 37.0,
@@ -2802,20 +2811,20 @@
       53.9,
       52.6,
       51.1,
-      49.4,
+      49.5,
       47.9,
       46.4,
       45.1,
-      43.9,
-      42.8,
-      41.9,
-      41.3,
-      41.2,
-      41.5,
+      44.0,
+      43.0,
       42.2,
-      43.2,
-      44.3,
-      45.0
+      41.7,
+      41.6,
+      41.8,
+      42.4,
+      43.3,
+      44.2,
+      44.7
      ]
     },
     "disapprove": {
@@ -2972,6 +2981,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQjhkdFdpRHR4MHhNXzh5NTRFMUM0MGVCUzlUaVVhdXd0SWQ2QjhYdG5CNUxDbVdwYlRLOUVMTEdOTFNNY0I0UjY5UjBQMzZZLUFNTzJZUk4wZE9Xcm5RRDNHa3dFbThMeldPM282bDk2bFZ1NzRuX3pnTU9STmp3UXQ3eUFNenZDcEVfcEM5VjV2SG9uNGpPbHZWWHZ2NVJKeXFheVZ2dEdCazlxMkJuRG1Qc1drWjVFemlycFNPM1gxNzYxNG1EdXhLQVBGaWZkVF9IOWxudTNGamFFdnhYOXRTR3QyaFJBV2J0SEYwbjV1eFBw0gGPAkFVX3lxTE9MSkh5aFhNT2MwYTAxM1Y0X1VrQ0ZGeTdJdl9OcVRQcy1GS3NFM3M5MXFuZlB0TFFHVDhocDRlWmdsbUpKbHk4cDViNFlUSkxDWjktRk1GUmNhdk1UX0NwRjF4ekhFNER6SjBRYUVHd1owalktaV9XRkY4SWF6RzI3akY1TDlWQm1OZFZjMnFHbFpvRDZObnM1UWlfalNSVDhQZmhjR1A1bmxCYzV4S0w4Vjh6ZE1JaW5halpGRXoxNU1FU1AxUlZhaHp0OUh4cTc2a3lqbzlmSmpBM005S01ROTlnUC0tZjBKODFtLVNid1RNY0pQMXlITjUxMkNfUXVCNEUwb3ZBR2RsZ2dlWFk?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-11-29",
+     "firm": "AtlasIntel",
+     "approve": 49.7,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://www.infobae.com/colombia/2026/12/03/aprobacion-del-presidente-abelardo-de-la-espriella-esta-cerca-al-50-segun-la-encuesta-de-atlasintel-sin-embargo-la-mayoria-piensa-que-la-situacion-economica-del-pais-es-mala/"
     }
    ],
    "country": "Colombia",
@@ -2995,7 +3013,8 @@
       "2026-11-04",
       "2026-11-11",
       "2026-11-18",
-      "2026-11-20"
+      "2026-11-25",
+      "2026-11-29"
      ],
      "values": [
       53.4,
@@ -3004,16 +3023,17 @@
       54.3,
       54.4,
       54.3,
-      53.9,
-      53.3,
-      52.5,
-      51.5,
-      50.6,
-      49.8,
-      49.2,
+      54.0,
+      53.4,
+      52.6,
+      51.7,
+      50.7,
+      49.9,
+      49.3,
+      49.0,
       48.8,
-      48.7,
-      48.7
+      48.8,
+      48.9
      ]
     },
     "disapprove": {
@@ -4325,6 +4345,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZG8zRFRIeWxKckwyTjN4b3dOX2NiWGlKVkV0N2NIYlAxak9hcHpOaWNOWXNVWUxoMHhxbllwejhxMWNXXzBwUXg0UEtpcHZQSk1NU3dtX3BLYmJRRzhHWXB5WkJ4d1pNYkVKSXAzSFVUam8wZ3JVdFBtUms4cjhrUjc3YnNmRlZnZ3BjRTF2d3JkZjJVaGg1Q3JZbFN6aFUwQ0NSVGJCZVZTOUtWTlZJN1hEZUNCRl91UFY1SThGMi1ZRFJKZ0VlYW5nM1QxYUExLTJrM0preS3SAfMBQVVfeXFMTXdsQm9DekVwMVZ3REdYcS1fZVhaREZuRW5DWk5uRzZ5cy1KMkVwLUZVVWs1Q0FuQ2VNT2tvZlhwNE5naG1zdnoxNXhzSFRzSnlZcFJ0UG9JTk9vYWNFc0NiZDBEd1JJaFkyWEthcFVrcFo1bkNoc3UzOUlWVG9ZYjAtWWVSZk4tQ2lXU3Z1d01YajlFaXhRY29nQmtwVjBLUzlkb0s4TE1kNW03R0hITUJLMUE5a1QtZXBXeWttQ3lwdW9JMjBndGMyZWRfbmhjV3RUMXNtdDNxTlhqelJKUHMzOElLLWkxYUgxcEUyRjgzSDBv?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-11-27",
+     "firm": "AtlasIntel",
+     "approve": 63.8,
+     "disapprove": 28.8,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Sheinbaum_presidency"
     }
    ],
    "country": "Mexico",
@@ -4432,7 +4461,7 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-26"
+      "2026-11-27"
      ],
      "values": [
       80.3,
@@ -4525,16 +4554,16 @@
       67.0,
       67.6,
       67.9,
-      67.9,
-      67.7,
-      67.4,
-      67.0,
+      68.0,
+      67.8,
+      67.6,
+      67.2,
+      66.9,
+      66.7,
       66.6,
-      66.3,
-      66.2,
-      66.2,
-      66.3,
-      66.3
+      66.6,
+      66.6,
+      66.6
      ]
     },
     "disapprove": {
@@ -4638,7 +4667,7 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-23"
+      "2026-11-27"
      ],
      "values": [
       15.8,
@@ -4731,16 +4760,16 @@
       30.4,
       30.2,
       30.1,
-      30.0,
+      29.9,
+      29.8,
+      29.8,
+      29.9,
+      29.9,
       30.0,
       30.1,
       30.2,
-      30.4,
-      30.5,
-      30.6,
-      30.7,
-      30.9,
-      30.9
+      30.3,
+      30.3
      ]
     }
    }
@@ -5680,6 +5709,15 @@
      "approx": false,
      "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
      "origin": "manual"
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "LPG Datos",
+     "approve": 88.1,
+     "disapprove": 8.7,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Nayib_Bukele_presidency"
     }
    ],
    "country": "El Salvador",
@@ -5765,7 +5803,9 @@
       "2026-10-20",
       "2026-10-27",
       "2026-11-03",
-      "2026-11-09"
+      "2026-11-10",
+      "2026-11-17",
+      "2026-11-19"
      ],
      "values": [
       85.1,
@@ -5838,14 +5878,16 @@
       80.7,
       82.7,
       84.2,
-      85.1,
+      85.2,
       85.7,
+      86.0,
       85.9,
-      85.8,
-      85.5,
-      84.8,
-      83.9,
-      83.1
+      85.7,
+      85.2,
+      84.7,
+      84.2,
+      83.7,
+      83.6
      ]
     },
     "disapprove": {
@@ -5923,7 +5965,9 @@
       "2026-10-20",
       "2026-10-27",
       "2026-11-03",
-      "2026-11-09"
+      "2026-11-10",
+      "2026-11-17",
+      "2026-11-19"
      ],
      "values": [
       10.8,
@@ -5989,17 +6033,19 @@
       21.8,
       24.1,
       26.1,
-      27.7,
-      28.6,
-      29.0,
-      29.0,
-      28.4,
-      27.3,
-      26.2,
-      25.5,
-      25.2,
-      25.0,
-      24.9
+      27.6,
+      28.5,
+      28.8,
+      28.2,
+      26.6,
+      24.1,
+      21.7,
+      19.9,
+      18.8,
+      18.0,
+      17.2,
+      16.5,
+      16.4
      ]
     }
    }
@@ -8574,6 +8620,15 @@
      "approx": false,
      "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
      "origin": "manual"
+    },
+    {
+     "date": "2026-11-27",
+     "firm": "AtlasIntel",
+     "approve": 48.0,
+     "disapprove": 49.2,
+     "approx": true,
+     "origin": "news",
+     "source": "https://revistaoeste.com/politica/pesquisa-atlas-intel-bloomberg-mostra-que-492-desaprovam-lula/"
     }
    ],
    "country": "Brazil",
@@ -8637,7 +8692,9 @@
       "2026-10-23",
       "2026-10-30",
       "2026-11-06",
-      "2026-11-09"
+      "2026-11-13",
+      "2026-11-20",
+      "2026-11-27"
      ],
      "values": [
       39.6,
@@ -8695,7 +8752,9 @@
       46.0,
       46.5,
       47.1,
-      47.3
+      47.6,
+      48.1,
+      48.5
      ]
     },
     "disapprove": {
@@ -8755,7 +8814,9 @@
       "2026-10-23",
       "2026-10-30",
       "2026-11-06",
-      "2026-11-09"
+      "2026-11-13",
+      "2026-11-20",
+      "2026-11-27"
      ],
      "values": [
       49.0,
@@ -8811,9 +8872,11 @@
       49.4,
       49.2,
       49.0,
-      48.8,
+      48.7,
       48.5,
-      48.4
+      48.3,
+      48.2,
+      48.1
      ]
     }
    }
@@ -10806,6 +10869,6 @@
    }
   }
  },
- "updated": "2026-12-02T08:53:39Z",
+ "updated": "2026-12-03T13:19:26Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }

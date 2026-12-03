@@ -1,16 +1,16 @@
-run 2026-12-02 08:53 UTC · 7 new poll(s)
+run 2026-12-03 13:19 UTC · 6 new poll(s)
 
 CL Chile        208 polls  manual 12, news 78, pollster 14, wikipedia 104
 BO Bolivia       25 polls  manual 13, news 12
-PE Peru          27 polls  manual 13, news 14
-CO Colombia      12 polls  manual 8, news 4
+PE Peru          28 polls  manual 13, news 15
+CO Colombia      13 polls  manual 8, news 5
 VE Venezuela     16 polls  manual 13, news 3
-MX Mexico       103 polls  manual 20, news 36, news-ranking 1, wikipedia 46
+MX Mexico       104 polls  manual 20, news 36, news-ranking 1, wikipedia 47
 EC Ecuador       36 polls  manual 11, news 11, wikipedia 14
-SV El Salvador   31 polls  manual 17, news 7, pollster 1, wikipedia 6
+SV El Salvador   32 polls  manual 17, news 7, pollster 1, wikipedia 7
 PA Panama        14 polls  manual 14
 GT Guatemala     15 polls  manual 13, wikipedia 2
-BR Brazil       145 polls  manual 14, news 131
+BR Brazil       146 polls  manual 14, news 132
 HN Honduras       9 polls  manual 9
 UY Uruguay       52 polls  manual 9, news 13, wikipedia 30
 PY Paraguay      12 polls  manual 12
@@ -22,27 +22,28 @@ log:
   · CL Cadem: 2 new wave(s) from 2 unread PDF(s)
   · CL Criteria: listing failed (401 Client Error: Unauthorized for url: https://www.criteria.cl/wp-json/wp/v2/media?search=Agenda_Criteria&per_page=100&page=1&mime_type=application%2Fpdf&after=2026-03-11T00%3A00%3A00)
   · CL Criteria: 0 new wave(s) from 0 unread PDF(s)
-  + CL CEP ≈2026-11-17: 21.0/69.0 [wikipedia]
-  · MX Wikipedia Opinion_polling_on_the_Sheinbaum_presidency: 53 rows
-  + MX El Financiero ≈2026-11-23: 68.0/32.0 [wikipedia]
+  · MX Wikipedia Opinion_polling_on_the_Sheinbaum_presidency: 54 rows
+  + MX AtlasIntel ≈2026-11-27: 63.8/28.8 [wikipedia]
   · EC Wikipedia (es) Segundo_gobierno_de_Daniel_Noboa: 14 rows
-  · SV Wikipedia Opinion_polling_on_the_Nayib_Bukele_presidency: 25 rows
+  · SV Wikipedia Opinion_polling_on_the_Nayib_Bukele_presidency: 26 rows
+  + SV LPG Datos ≈2026-11-19: 88.1/8.7 [wikipedia]
   · GT Wikipedia (es) Bernardo_Arévalo: 3 rows
   · UY Wikipedia (es) Gobierno_de_Yamandú_Orsi: 30 rows
   · CID Gallup SV 2026-10-27: 94.0%
   · CID Gallup CR 2026-08-17: 74.0%
-  · Google News: 2573 unique articles read
-  · articles CO: 1 read, 0 poll reading(s)
-  · articles SV: 1 read, 0 poll reading(s)
-  · articles MX: 6 read, 1 poll reading(s)
-  · articles BR: 4 read, 0 poll reading(s)
-  · articles CL: skipped CEP 69.0% (far from recent median 35.5)
-  · articles CL: skipped CEP 69.0% (far from recent median 35.5)
-  · articles CL: 6 read, 2 poll reading(s)
-  · articles: 13 articles read in 24s
-  + BR Datafolha ≈2026-05-13: 45.0/51.0 [news]
-  + BR Datafolha ≈2026-05-14: 30.0/None [news]
-  + BR Datafolha ≈2026-05-19: 38.0/None [news]
+  · Google News: 2514 unique articles read
+  · articles CO: 6 read, 3 poll reading(s)
+  · articles CR: 4 read, 0 poll reading(s)
+  · articles VE: 4 read, 0 poll reading(s)
+  · articles PE: 1 read, 0 poll reading(s)
+  · articles SV: skipped LPG Datos 59.0% (far from recent median 89.05)
+  · articles SV: 3 read, 0 poll reading(s)
+  · articles MX: 6 read, 2 poll reading(s)
+  · articles BR: 6 read, 5 poll reading(s)
+  · articles CL: 6 read, 5 poll reading(s)
+  · articles: 34 articles read in 34s
+  + CO AtlasIntel ≈2026-11-29: 49.7/None [news]
+  + BR AtlasIntel ≈2026-11-27: 48.0/None [news]
+  + PE Ipsos ≈2026-11-02: 57.0/None [news]
   + EC Pollster not named (press) ≈2026-11-06: 49.0/None [news]
-  + CL CEP ≈2026-11-27: 69.0/None [news]
   · Google News queries failed: 0
