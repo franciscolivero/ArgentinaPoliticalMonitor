@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:41:59Z",
+ "updated": "2026-12-03T10:43:41Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -54,6 +54,20 @@
    "p": 0.555
   },
   {
+   "iso": "AR",
+   "country": "Argentina",
+   "president": "Javier Milei",
+   "approval": 36.7,
+   "approval_asof": "2026-12-03",
+   "next_election": "2027-10-24",
+   "date_precision": "exact",
+   "president_running": 1,
+   "years_to_election": 0.9,
+   "p_model": 0.523,
+   "weight_model": 1.0,
+   "p": 0.523
+  },
+  {
    "iso": "CR",
    "country": "Costa Rica",
    "president": "Laura Fernández",
@@ -66,20 +80,6 @@
    "p_model": 0.552,
    "weight_model": 0.59,
    "p": 0.51
-  },
-  {
-   "iso": "AR",
-   "country": "Argentina",
-   "president": "Javier Milei",
-   "approval": 35.5,
-   "approval_asof": "2026-12-02",
-   "next_election": "2027-10-24",
-   "date_precision": "exact",
-   "president_running": 1,
-   "years_to_election": 0.9,
-   "p_model": 0.474,
-   "weight_model": 1.0,
-   "p": 0.474
   },
   {
    "iso": "DO",
