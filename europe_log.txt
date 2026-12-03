@@ -1,9 +1,9 @@
-run 2026-12-02 09:23 UTC · 0 new poll(s)
+run 2026-12-03 13:49 UTC · 3 new poll(s)
 
-GB United Kingdom   94 polls  manual 4, wikipedia 90
-FR France          196 polls  manual 14, news 5, wikipedia 177
+GB United Kingdom   95 polls  manual 4, wikipedia 91
+FR France          197 polls  manual 14, news 6, wikipedia 177
 DE Germany          57 polls  manual 27, news 29, pollster 1
-IT Italy           169 polls  manual 14, news 6, wikipedia 149
+IT Italy           170 polls  manual 14, news 6, wikipedia 150
 ES Spain            80 polls  manual 14, news 5, wikipedia 61
 PL Poland           50 polls  manual 1, news 1, wikipedia 48
 PT Portugal         42 polls  news 1, wikipedia 41
@@ -15,18 +15,21 @@ SK Slovakia          1 polls  news 1
 HR Croatia           1 polls  manual 1
 
 log:
-  · GB Wikipedia Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election: 162 rows
+  · GB Wikipedia Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election: 163 rows
+  + GB More in Common ≈2026-12-01: 39.0/32.0 [wikipedia]
   · FR Wikipedia Opinion_polling_on_the_Emmanuel_Macron_presidency: 673 rows
-  · IT Wikipedia Opinion_polling_for_the_next_Italian_general_election: 150 rows
+  · IT Wikipedia Opinion_polling_for_the_next_Italian_general_election: 151 rows
+  + IT Quorum ≈2026-11-30: 35.0/61.0 [wikipedia]
   · ES Wikipedia Leadership_opinion_polling_for_the_2026_Spanish_general_election: 78 rows
   · PL Wikipedia Opinion_polling_on_the_incumbent_Tusk_government: 48 rows
   · PT Wikipedia Opinion_polling_for_the_next_Portuguese_legislative_election: 41 rows
   · DeutschlandTrend: 2 new readings
-  · backfill Google News DE: 375 new headlines since 2025-05-06
-  · backfill Google News NO: 85 new headlines since 2024-12-02
-  · backfill Google News FI: 17 new headlines since 2024-12-02
+  · backfill Google News DE: 359 new headlines since 2025-05-06
+  · backfill Google News NO: 76 new headlines since 2024-12-03
+  · backfill Google News FI: 16 new headlines since 2024-12-03
   · backfill Google News IS: 1 new headlines since 2024-12-21
-  · backfill Google News CH: 28 new headlines since 2026-01-01
-  · backfill Google News SK: 62 new headlines since 2024-12-02
-  · backfill Google News HR: 0 new headlines since 2024-12-02
-  · Google News: 3202 unique articles read
+  · backfill Google News CH: 38 new headlines since 2026-01-01
+  · backfill Google News SK: 58 new headlines since 2024-12-03
+  · backfill Google News HR: 0 new headlines since 2024-12-03
+  · Google News: 3181 unique articles read
+  + FR Pollster not named (press) ≈2026-10-07: 54.0/None [news]
