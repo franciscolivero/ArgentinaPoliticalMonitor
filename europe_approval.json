@@ -4204,6 +4204,24 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWEtalVtYURZYnY4OTZHbTkySWtPNW9hYlYzamRacWRWNmRzY3VldmRFZWZwQnRYLUpyc2VfS3gwUHRTbXd2S1Z5TnlfQlpBc3FHN3puU1Jha182V0I0dVFNN0xnSHhweXdCSzN3amNFVExOdG5TNi10RXE3a2hXOGZCVDVjSVBQYkwxS2dnOFo4SDU5M0o3WlFOdlpmcXh4eFNKSzNnMFh5eHNtSEFYeXNJY3NuLTBqSTMxSTl5OE9rdw?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-11-29",
+     "firm": "Pollster not named (press)",
+     "approve": 27.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXNHdUlFWklYSEM1bkUwYU9uVXYtUk1xNWVFSnJZWXlYYXZxUGpZWFhFYXJKUGU4TTZvTXUtRWR0OUlmaUtEcF94VFBFQldsNXhlM3J3MjFFZGxtcmFMUDdGLWowLXJwWVVfRFNDLUstYmJJa0U0ek9pNnI5MUZuOGJWdVFmNnNhY2NLVEhNRzhpNkhyeXVTaURicFlodlJa?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Infratest dimap",
+     "approve": null,
+     "disapprove": 89.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHJVNW9BdExTLUVFSUgwbTVCTWV2WkJtRzJHV2JKYW81R2k2UXlqVF9TWWRMckY3T3hlRGhpZkxBZ2xyMWZyV1pHUjlRUTYwUzNyQmFnRUtCRnFsZDVLSllIMzJQQjgwOWVnLUFWaU15dklaZ3RwSkdqc3hzV2xLVE5CWVN4T251SE80aC12RWhOUGtTWUkwY2ZPbTlHZk9oM20yNw?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Germany",
@@ -4290,7 +4308,9 @@
       "2026-10-30",
       "2026-11-06",
       "2026-11-13",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-27",
+      "2026-11-29"
      ],
      "values": [
       43.6,
@@ -4362,15 +4382,17 @@
       15.1,
       14.7,
       14.1,
-      13.5,
+      13.6,
       13.0,
-      12.6,
-      12.5,
-      12.5,
-      12.6,
       12.7,
       12.7,
-      12.8
+      12.8,
+      13.1,
+      13.5,
+      13.9,
+      14.3,
+      14.9,
+      15.1
      ]
     },
     "disapprove": {
@@ -4452,7 +4474,9 @@
       "2026-10-30",
       "2026-11-06",
       "2026-11-13",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-27",
+      "2026-11-30"
      ],
      "values": [
       35.9,
@@ -4526,13 +4550,15 @@
       82.0,
       82.7,
       83.5,
-      84.2,
-      84.8,
-      85.2,
+      84.3,
+      85.0,
       85.5,
-      85.7,
       85.9,
-      86.2
+      86.2,
+      86.6,
+      86.9,
+      87.3,
+      87.4
      ]
     }
    }
@@ -5204,6 +5230,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+    },
+    {
+     "date": "2026-02-07",
+     "firm": "YouTrend",
+     "approve": 62.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdzRZTk9uZGR4eUxHbWx2RUFTVW05QU9YcUFvMS1ydVg5UmhCbmtxdHBqOUJfOEk1YTk1Sjc2SzJWWGVRenM5LS1aT0pUMzFVNGFNd0R1ODYwb29sakUteXNyM0ZjdzlFUnFyNXZPOHRZV3U2TF9uMVpPdU9oVFhQSUpZUzJCdzRST0NwMm50RzU2VVdvY0l0VkVkb2FyTTFKRXdYQ3BxZHUyVThSanZmNGJWYy04YzllQ0FVNW9pSzVxZjZNR2w5SlpQYkhXLWRUZEI1anRIRDFhZHpZekdsQWpHOHnSAd4BQVVfeXFMTUFfVldEWFFjdnlTdXQ3dEhHdHBRcmxkU3lqaHJtNDNNY2dRc3VnR2FYRzVZRFhid0xFT0otSnJBeUFEOHBYcmNHTUdVZ2VCemlqYkVRMHhQdFZYdGxRRmFjTkdwbUVJQ0FtVXp0Mkl4SEtsTUJZRWVZRkJrMnlxVi1tS0lLeUVsTEVHYlRZV3Jmcm5DZEdTZ1hnbGc1cWtlcnY1cUg5aENuS2ExQndQSFotZDJqaHNxQzhIUUFuUkFEWVFGVl9zQng3SjM4cFlzU1dmOVRMSk9mVVJQU0tR?oc=5",
+     "origin": "news"
     },
     {
      "date": "2026-02-09",
@@ -6068,6 +6103,33 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Piepoli",
+     "approve": 41.0,
+     "disapprove": 55.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "EMG",
+     "approve": 36.0,
+     "disapprove": 64.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Termometro Politico",
+     "approve": 39.6,
+     "disapprove": 59.9,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
     }
    ],
    "country": "Italy",
@@ -6182,7 +6244,7 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-11-30"
+      "2026-12-04"
      ],
      "values": [
       39.8,
@@ -6239,24 +6301,24 @@
       35.6,
       35.4,
       35.3,
-      35.2,
-      35.3,
-      35.5,
-      35.8,
-      36.1,
+      35.4,
+      35.7,
       36.3,
-      36.4,
-      36.4,
-      36.4,
-      36.3,
-      36.3,
-      36.3,
-      36.4,
-      36.5,
-      36.7,
-      36.8,
-      36.9,
+      37.2,
+      38.2,
+      39.2,
+      39.9,
+      40.4,
+      40.5,
+      40.4,
+      40.0,
+      39.3,
+      38.6,
+      37.9,
+      37.4,
+      37.1,
       37.0,
+      37.1,
       37.1,
       37.3,
       37.4,
@@ -6283,14 +6345,14 @@
       36.0,
       36.2,
       36.3,
-      36.3,
       36.4,
-      36.4,
-      36.4,
-      36.4,
-      36.4,
-      36.4,
-      36.4
+      36.5,
+      36.6,
+      36.7,
+      36.9,
+      37.1,
+      37.3,
+      37.5
      ]
     },
     "disapprove": {
@@ -6400,7 +6462,7 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-11-30"
+      "2026-12-04"
      ],
      "values": [
       53.9,
@@ -6500,15 +6562,15 @@
       59.9,
       60.1,
       60.3,
-      60.5,
+      60.4,
+      60.6,
       60.7,
-      60.9,
-      61.0,
-      61.1,
-      61.2,
-      61.3,
-      61.3,
-      61.4
+      60.7,
+      60.6,
+      60.5,
+      60.4,
+      60.2,
+      60.0
      ]
     }
    }
@@ -9281,10 +9343,28 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
     },
     {
+     "date": "2026-11-10",
+     "firm": "Aximage",
+     "approve": 23.0,
+     "disapprove": 74.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
+    },
+    {
      "date": "2026-11-13",
      "firm": "Pitagórica",
      "approve": 33.0,
      "disapprove": 62.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "Intercampus",
+     "approve": 19.0,
+     "disapprove": 51.5,
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
@@ -9469,18 +9549,18 @@
       27.1,
       26.6,
       26.3,
-      26.1,
-      25.9,
-      25.5,
-      25.0,
-      24.4,
-      23.8,
+      26.0,
+      25.7,
+      25.2,
+      24.6,
+      23.9,
       23.2,
-      22.7,
-      22.4,
-      22.3,
-      22.3,
-      22.4
+      22.6,
+      22.1,
+      21.8,
+      21.7,
+      21.6,
+      21.6
      ]
     },
     "disapprove": {
@@ -9618,21 +9698,21 @@
       48.8,
       51.1,
       54.3,
-      57.1,
+      57.2,
       59.0,
-      59.9,
-      60.5,
-      61.0,
-      61.4,
-      61.8,
-      62.0,
-      61.8,
+      60.0,
+      60.7,
       61.2,
-      60.3,
-      59.2,
-      58.1,
-      57.1,
-      56.8
+      61.8,
+      62.4,
+      62.7,
+      62.6,
+      62.1,
+      61.4,
+      60.5,
+      59.6,
+      58.8,
+      58.5
      ]
     }
    }
@@ -9826,6 +9906,6 @@
    }
   }
  },
- "updated": "2026-12-03T13:49:17Z",
+ "updated": "2026-12-04T19:53:35Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
