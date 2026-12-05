@@ -1450,6 +1450,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-10-15",
+     "firm": "Cadem",
+     "approve": 60.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcnBTU2pNbmQyZVBuU2ZtU2FWcG1MQ3N2YVk2UmpFY09TNjBWb2VOTzJKa0tqUVE3bEQyNjUtOFJvYUdfQ05lZ0p3R0ZxYWhqbk52THdnOFNVWkp4eHZ0N1d6LW42ZUlyRmtfcndJbmh0MGVLeHN4Z3lOMF80VlkzRDNESGJRWWhEdEpjRmJWVFNVZVZNZFpLd3JaT0lmcGVYVEk4Sk83Rm5PdUo3T1VGYWtsR1Vad3FoVW1v?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-10-16",
      "firm": "Cadem",
      "approve": 30,
@@ -1965,13 +1974,13 @@
       42.4,
       42.1,
       41.4,
-      40.3,
+      40.4,
       39.2,
       38.1,
-      37.0,
-      36.1,
-      35.4,
-      34.8,
+      37.1,
+      36.2,
+      35.5,
+      34.9,
       34.4,
       34.2,
       34.2,
@@ -10889,6 +10898,6 @@
    }
   }
  },
- "updated": "2026-12-04T19:42:42Z",
+ "updated": "2026-12-05T19:14:28Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }

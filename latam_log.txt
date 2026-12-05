@@ -1,6 +1,6 @@
-run 2026-12-04 19:42 UTC · 3 new poll(s)
+run 2026-12-05 19:14 UTC · 2 new poll(s)
 
-CL Chile        209 polls  manual 12, news 79, pollster 14, wikipedia 104
+CL Chile        210 polls  manual 12, news 80, pollster 14, wikipedia 104
 BO Bolivia       25 polls  manual 13, news 12
 PE Peru          28 polls  manual 13, news 15
 CO Colombia      13 polls  manual 8, news 5
@@ -29,17 +29,10 @@ log:
   · UY Wikipedia (es) Gobierno_de_Yamandú_Orsi: 30 rows
   · CID Gallup SV 2026-10-27: 94.0%
   · CID Gallup CR 2026-08-17: 74.0%
-  · Google News: 2592 unique articles read
-  · articles CO: 9 read, 4 poll reading(s)
-  · articles PE: 1 read, 0 poll reading(s)
-  · articles SV: 6 read, 0 poll reading(s)
-  · articles UY: 2 read, 1 poll reading(s)
-  · articles MX: 6 read, 2 poll reading(s)
-  · articles BR: 1 read, 0 poll reading(s)
-  · articles CL: skipped CEP 69.0% (far from recent median 35.0)
-  · articles CL: 6 read, 1 poll reading(s)
-  · articles: 28 articles read in 29s
-  + CL Black White ≈2026-11-29: 29.0/None [news]
+  · Google News: 3145 unique articles read
+  · articles SV: 5 read, 0 poll reading(s)
+  · articles CL: 6 read, 3 poll reading(s)
+  · articles: 9 articles read in 36s
+  + CL Cadem ≈2026-10-15: 60.0/None [news]
   + EC Pollster not named (press) ≈2026-11-06: 49.0/None [news]
-  + SV Pollster not named (press) ≈2026-11-30: 88.0/None [news]
   · Google News queries failed: 0
