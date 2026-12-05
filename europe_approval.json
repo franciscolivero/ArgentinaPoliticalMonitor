@@ -840,6 +840,24 @@
      "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
+     "date": "2026-11-27",
+     "firm": "Survation",
+     "approve": 45.0,
+     "disapprove": 38.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
+    {
+     "date": "2026-11-27",
+     "firm": "Survation",
+     "approve": 43.0,
+     "disapprove": 33.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
+    {
      "date": "2026-11-30",
      "firm": "Deltapoll",
      "approve": 49.0,
@@ -896,19 +914,19 @@
       40.3,
       40.9,
       41.6,
-      42.2,
+      42.1,
       42.6,
       42.9,
+      43.1,
       43.2,
+      43.3,
       43.3,
       43.4,
       43.5,
+      43.6,
       43.7,
       43.8,
-      44.0,
-      44.2,
-      44.3,
-      44.3
+      43.9
      ]
     },
     "disapprove": {
@@ -952,11 +970,11 @@
       33.9,
       34.2,
       34.4,
-      34.5,
+      34.6,
       34.7,
       34.9,
-      35.1,
-      35.1
+      35.2,
+      35.2
      ]
     }
    }
@@ -2735,6 +2753,24 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRGJlNnZwSzJEN3ZqRVVsQ3ZxeGhHWHpwaEVzZTJyTUN6Q2cwZzdmTXJoRWdRRGo5LV9DeTBMLXVDTWx5VEhEeFJILWZadUxPSlBuSnh1bTloQ3o3d0c0Z2k4bW9tTUs1NTNKOGF4c3d4dDhfQzRtVE9mRElSa0RibEhDd2paUHhHQktoeFJ6c0hpOXNTNnlSZXU1TDczeDZOMzNZN0R6dFJvQ2RxZ3o5OC1uWWNXcU1YdHhCZFRteml1UUFodmV1N25TQlBLQ0VpaWprcGVwLTNzRkdnS1RVQ3cxcmdjLTdaMWxIbDlsbllqaTNpMjdDRjRFMlJYbmhnaG1nNVBzTXotQzUtdHVMM052V09kQzRMaHIwcHNqdTdFOF9DR1E?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Pollster not named (press)",
+     "approve": null,
+     "disapprove": 13.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOa0JBNno2b1VzU2dhVWdvM3ZoME5GZmplOXZYaTlZSVhZdXdvRVdHeHZtc2tROGJRRTZDeklIcHppQVQ5UlM4WDhTUzNMZ1RrbFh6d2ZGdXlXOEdFaGp5VE5Udm5SNWNuUUJiTUE2TjhfbjJIeGlIWmt4YVBjaWlZWEc2bHRkQzFOYklhMlVEMlFLNjB4aU5TY01zSWVIRno0VC1UQzJWMG9Yb3BZVG94MEdtS0lfcUYzVmtWOEVoQl9YeGhQLVNWcXZnWDMtdWcxckwyMFFCTWxYc0lXNWdLUjhBN0dOb0pHbzMyTW94S25TNXNxM0F3SWRjcTdUNzJETE5lTHh2Z2VfQm53eGdId0p3REFzcHhmNXU2VWxfWFRXTE9NWjh0ckNiZmJXZDQtS2dwQ2F2UXl3cC1VcmtWdjhfZ0t6WGZsNnp3V3F1WV9QYzFEMHEwWEZR?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Pollster not named (press)",
+     "approve": null,
+     "disapprove": 84.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY29lYkR1V1dDLW9wNjNNOC0xZkZBcE5RX0lvWHBZRTgwa0J3NGVGU0plMUFUNENDRkFkM0tlUWkxd2g0aU0zX0NmUTdTOG44RVBqdXE3OTlKalhzQklqSHQ1dUlmcjJvbW9rODF4UHYzb05ob1Nxd1g4UkE2ZnV6bGhzQUk2MnlTbVJtS2lJNTEzc3dYTDd4azRxczlCSDVhUWhxVTRzTTdsZ1MyT3N6RmVLWjQ?oc=5",
+     "origin": "news"
     }
    ],
    "country": "France",
@@ -3450,7 +3486,12 @@
       "2026-10-08",
       "2026-10-15",
       "2026-10-22",
-      "2026-10-25"
+      "2026-10-29",
+      "2026-11-05",
+      "2026-11-12",
+      "2026-11-19",
+      "2026-11-26",
+      "2026-12-01"
      ],
      "values": [
       57.6,
@@ -3676,16 +3717,21 @@
       74.6,
       74.6,
       74.8,
-      75.2,
-      75.7,
-      76.5,
-      77.5,
-      78.6,
-      79.8,
-      80.9,
-      81.9,
-      82.7,
-      83.0
+      75.1,
+      75.6,
+      76.2,
+      76.7,
+      77.0,
+      76.8,
+      76.2,
+      75.1,
+      73.7,
+      72.3,
+      71.2,
+      70.7,
+      71.1,
+      72.5,
+      73.9
      ]
     }
    }
@@ -5502,6 +5548,15 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
     },
     {
+     "date": "2026-05-18",
+     "firm": "Pollster not named (press)",
+     "approve": 66.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6YW1zVlZKX3R2WUNzaHBOU3I1NHdaUy13c1hMV2hmNGxNOXQzR1UtRlA5MlFOd25PY0l2NU5La2JtU0hsbVdiQ0ZRUjJkc2tMYmF2UG82WWxObm9LWnhjUHVKY2d5RW90UFg5UF9sakhZTGU1Rk5mSlVrbDBIUQ?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-05-19",
      "firm": "EMG",
      "approve": 36.0,
@@ -6316,25 +6371,25 @@
       38.6,
       37.9,
       37.4,
-      37.1,
-      37.0,
-      37.1,
-      37.1,
-      37.3,
-      37.4,
-      37.6,
-      37.7,
-      37.6,
-      37.4,
       37.2,
-      36.9,
+      37.3,
+      37.5,
+      37.9,
+      38.4,
+      39.0,
+      39.5,
+      39.9,
+      39.9,
+      39.6,
+      38.9,
+      38.2,
+      37.5,
+      37.0,
       36.7,
+      36.6,
+      36.6,
       36.5,
       36.5,
-      36.5,
-      36.5,
-      36.5,
-      36.4,
       36.3,
       36.1,
       35.9,
@@ -9906,6 +9961,6 @@
    }
   }
  },
- "updated": "2026-12-04T19:53:35Z",
+ "updated": "2026-12-05T19:29:44Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
