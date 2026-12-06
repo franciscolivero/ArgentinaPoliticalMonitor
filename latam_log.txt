@@ -1,6 +1,6 @@
-run 2026-12-05 19:14 UTC · 2 new poll(s)
+run 2026-12-06 19:15 UTC · 5 new poll(s)
 
-CL Chile        210 polls  manual 12, news 80, pollster 14, wikipedia 104
+CL Chile        212 polls  manual 12, news 81, pollster 14, wikipedia 105
 BO Bolivia       25 polls  manual 13, news 12
 PE Peru          28 polls  manual 13, news 15
 CO Colombia      13 polls  manual 8, news 5
@@ -10,18 +10,19 @@ EC Ecuador       36 polls  manual 11, news 11, wikipedia 14
 SV El Salvador   33 polls  manual 17, news 8, pollster 1, wikipedia 7
 PA Panama        14 polls  manual 14
 GT Guatemala     15 polls  manual 13, wikipedia 2
-BR Brazil       146 polls  manual 14, news 132
+BR Brazil       147 polls  manual 14, news 133
 HN Honduras       9 polls  manual 9
-UY Uruguay       52 polls  manual 9, news 13, wikipedia 30
+UY Uruguay       53 polls  manual 9, news 14, wikipedia 30
 PY Paraguay      12 polls  manual 12
 CR Costa Rica    13 polls  manual 11, news 1, pollster 1
 DO Dominican Republic  20 polls  manual 14, news 5, pollster 1
 
 log:
-  · CL Wikipedia (es) Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast: 149 rows
+  · CL Wikipedia (es) Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast: 150 rows
   · CL Cadem: 2 new wave(s) from 2 unread PDF(s)
   · CL Criteria: listing failed (401 Client Error: Unauthorized for url: https://www.criteria.cl/wp-json/wp/v2/media?search=Agenda_Criteria&per_page=100&page=1&mime_type=application%2Fpdf&after=2026-03-11T00%3A00%3A00)
   · CL Criteria: 0 new wave(s) from 0 unread PDF(s)
+  + CL Criteria ≈2026-12-04: 22.0/70.0 [wikipedia]
   · MX Wikipedia Opinion_polling_on_the_Sheinbaum_presidency: 54 rows
   · EC Wikipedia (es) Segundo_gobierno_de_Daniel_Noboa: 14 rows
   · SV Wikipedia Opinion_polling_on_the_Nayib_Bukele_presidency: 26 rows
@@ -29,10 +30,15 @@ log:
   · UY Wikipedia (es) Gobierno_de_Yamandú_Orsi: 30 rows
   · CID Gallup SV 2026-10-27: 94.0%
   · CID Gallup CR 2026-08-17: 74.0%
-  · Google News: 3145 unique articles read
-  · articles SV: 5 read, 0 poll reading(s)
+  · Google News: 3110 unique articles read
+  · articles SV: 1 read, 0 poll reading(s)
+  · articles UY: 1 read, 1 poll reading(s)
+  · articles BR: 3 read, 3 poll reading(s)
+  · articles CL: skipped Criteria 74.0% (far from recent median 35.0)
   · articles CL: 6 read, 3 poll reading(s)
-  · articles: 9 articles read in 36s
-  + CL Cadem ≈2026-10-15: 60.0/None [news]
+  · articles: 10 articles read in 24s
+  + UY Factum ≈2026-10-24: 22.0/None [news]
+  + BR Datafolha ≈2026-11-27: 49.0/None [news]
+  + CL CEP ≈2026-12-04: 21.0/69.0 [news]
   + EC Pollster not named (press) ≈2026-11-06: 49.0/None [news]
   · Google News queries failed: 0
