@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-07T22:48:17Z",
+ "updated": "2026-12-07T22:44:27Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
   "loo": {
-   "brier": 0.1506,
-   "logloss": 0.4805,
+   "brier": 0.1504,
+   "logloss": 0.4819,
    "accuracy": 0.8333,
    "brier_baseline": 0.2474
   },
   "coef": {
-   "intercept": -3.011933690165834,
+   "intercept": -3.045525105117522,
    "slopes": [
-    0.05441831659920175,
-    -6.491552207180453,
-    0.18515121218838843
+    0.0551595554371434,
+    -2.8402564368012517,
+    0.10752090705746697
    ]
   },
-  "lambda": 0.03,
+  "lambda": 0.1,
   "features": [
    "approval",
    "running",
@@ -36,7 +36,6 @@
    "president_running": 1,
    "years_to_election": 0.2,
    "p_model": 0.97,
-   "model_logit_sd": 0.0,
    "weight_model": 1.0,
    "p": 0.97
   },
@@ -50,40 +49,9 @@
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.5,
-   "p_model": 0.653,
-   "model_logit_sd": 0.61,
+   "p_model": 0.652,
    "weight_model": 0.53,
-   "p": 0.558
-  },
-  {
-   "iso": "CR",
-   "country": "Costa Rica",
-   "president": "Laura Fernández",
-   "approval": 59.0,
-   "approval_asof": "2026-11-09",
-   "next_election": "2030-02-03",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 3.2,
-   "p_model": 0.556,
-   "model_logit_sd": 0.46,
-   "weight_model": 0.6,
-   "p": 0.513
-  },
-  {
-   "iso": "DO",
-   "country": "Dominican Republic",
-   "president": "Luis Abinader",
-   "approval": 52.4,
-   "approval_asof": "2026-11-19",
-   "next_election": "2028-05-21",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 1.5,
-   "p_model": 0.464,
-   "model_logit_sd": 0.36,
-   "weight_model": 0.91,
-   "p": 0.463
+   "p": 0.557
   },
   {
    "iso": "AR",
@@ -95,10 +63,37 @@
    "date_precision": "exact",
    "president_running": 1,
    "years_to_election": 0.9,
-   "p_model": 0.439,
-   "model_logit_sd": 2.03,
+   "p_model": 0.523,
    "weight_model": 1.0,
-   "p": 0.439
+   "p": 0.523
+  },
+  {
+   "iso": "CR",
+   "country": "Costa Rica",
+   "president": "Laura Fernández",
+   "approval": 59.0,
+   "approval_asof": "2026-11-09",
+   "next_election": "2030-02-03",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 3.2,
+   "p_model": 0.552,
+   "weight_model": 0.6,
+   "p": 0.51
+  },
+  {
+   "iso": "DO",
+   "country": "Dominican Republic",
+   "president": "Luis Abinader",
+   "approval": 52.4,
+   "approval_asof": "2026-11-19",
+   "next_election": "2028-05-21",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 1.5,
+   "p_model": 0.461,
+   "weight_model": 0.91,
+   "p": 0.46
   },
   {
    "iso": "CO",
@@ -110,8 +105,7 @@
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.5,
-   "p_model": 0.415,
-   "model_logit_sd": 0.33,
+   "p_model": 0.414,
    "weight_model": 0.54,
    "p": 0.43
   },
@@ -125,10 +119,23 @@
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.8,
-   "p_model": 0.409,
-   "model_logit_sd": 0.32,
+   "p_model": 0.408,
    "weight_model": 0.47,
    "p": 0.43
+  },
+  {
+   "iso": "BO",
+   "country": "Bolivia",
+   "president": "Rodrigo Paz",
+   "approval": 33.5,
+   "approval_asof": "2026-11-09",
+   "next_election": "2030-08-18",
+   "date_precision": "approx",
+   "president_running": 1,
+   "years_to_election": 3.7,
+   "p_model": 0.393,
+   "weight_model": 0.49,
+   "p": 0.421
   },
   {
    "iso": "PE",
@@ -140,10 +147,23 @@
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.358,
-   "model_logit_sd": 0.32,
+   "p_model": 0.359,
    "weight_model": 0.37,
    "p": 0.415
+  },
+  {
+   "iso": "HN",
+   "country": "Honduras",
+   "president": "Nasry Asfura",
+   "approval": 45.5,
+   "approval_asof": "2026-11-09",
+   "next_election": "2029-11-25",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 3.0,
+   "p_model": 0.369,
+   "weight_model": 0.63,
+   "p": 0.399
   },
   {
    "iso": "EC",
@@ -156,39 +176,8 @@
    "president_running": 0,
    "years_to_election": 2.2,
    "p_model": 0.383,
-   "model_logit_sd": 0.32,
    "weight_model": 0.78,
    "p": 0.398
-  },
-  {
-   "iso": "HN",
-   "country": "Honduras",
-   "president": "Nasry Asfura",
-   "approval": 45.5,
-   "approval_asof": "2026-11-09",
-   "next_election": "2029-11-25",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 3.0,
-   "p_model": 0.368,
-   "model_logit_sd": 0.32,
-   "weight_model": 0.63,
-   "p": 0.398
-  },
-  {
-   "iso": "BO",
-   "country": "Bolivia",
-   "president": "Rodrigo Paz",
-   "approval": 33.5,
-   "approval_asof": "2026-11-09",
-   "next_election": "2030-08-18",
-   "date_precision": "approx",
-   "president_running": 1,
-   "years_to_election": 3.7,
-   "p_model": 0.327,
-   "model_logit_sd": 2.2,
-   "weight_model": 0.49,
-   "p": 0.389
   },
   {
    "iso": "CL",
@@ -200,10 +189,9 @@
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.225,
-   "model_logit_sd": 0.44,
+   "p_model": 0.227,
    "weight_model": 0.63,
-   "p": 0.307
+   "p": 0.308
   },
   {
    "iso": "PA",
@@ -215,10 +203,9 @@
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.4,
-   "p_model": 0.245,
-   "model_logit_sd": 0.4,
+   "p_model": 0.248,
    "weight_model": 0.74,
-   "p": 0.299
+   "p": 0.301
   },
   {
    "iso": "UY",
@@ -231,7 +218,6 @@
    "president_running": 0,
    "years_to_election": 2.9,
    "p_model": 0.178,
-   "model_logit_sd": 0.54,
    "weight_model": 0.65,
    "p": 0.274
   },
@@ -245,10 +231,9 @@
    "date_precision": "exact",
    "president_running": 0,
    "years_to_election": 0.6,
-   "p_model": 0.209,
-   "model_logit_sd": 0.47,
+   "p_model": 0.211,
    "weight_model": 1.0,
-   "p": 0.209
+   "p": 0.211
   },
   {
    "iso": "PY",
@@ -261,7 +246,6 @@
    "president_running": 0,
    "years_to_election": 1.4,
    "p_model": 0.177,
-   "model_logit_sd": 0.54,
    "weight_model": 0.93,
    "p": 0.196
   }
