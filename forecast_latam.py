@@ -49,6 +49,13 @@ NEXT = {
 }
 FEATURES = ["approval", "running", "approval_x_running"]
 P_FLOOR = 0.03
+# the leave-one-out optimum used to sit at the bottom of the old grid (0.1), so the grid reaches lower
+LAMBDA_GRID = (0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30)
+# Bootstrap: the model is refitted on N_BOOT resamples of the elections (same penalty). Predictions
+# are the average over the refits ("bagging"), and their spread on the log-odds scale says how well
+# the data pin down a given case. forecast_ar.py uses both: a case far from the training data (few
+# similar elections) gets a wide spread and, with it, less weight.
+N_BOOT, BOOT_SEED = 400, 2027
 
 
 def feats(approval, running):
@@ -128,7 +135,7 @@ def main():
     rows = load_training()
     X = np.array([feats(r["approval"], r["running"]) for r in rows], float)
     y = np.array([r["won"] for r in rows], float)
-    lam, grid = choose_lambda(X, y)
+    lam, grid = choose_lambda(X, y, grid=LAMBDA_GRID)
     cv = loo(X, y, lam)
     model = RidgeLogit(lam).fit(X, y)
     a, b = model.coef_original_scale()
@@ -136,8 +143,26 @@ def main():
     for r, p in zip(rows, cv["p"]):
         r["p_loo"] = round(p, 3)
 
+    rng = np.random.default_rng(BOOT_SEED)
+    boot = []
+    while len(boot) < N_BOOT:
+        i = rng.integers(0, len(y), len(y))
+        if y[i].min() == y[i].max():
+            continue
+        ba, bb = RidgeLogit(lam).fit(X[i], y[i]).coef_original_scale()
+        boot.append([round(ba, 6)] + [round(v, 6) for v in bb])
+    B = np.array(boot)
+
+    def boot_logits(x):
+        z = B[:, 0] + B[:, 1:] @ np.asarray(x, float)
+        return np.clip(z, -7, 7)
+    ref_sd = float(np.median([boot_logits(x).std() for x in X]))
+
     meta = {
         "updated": datetime.date.today().isoformat(),
+        "bootstrap": {"n": N_BOOT, "seed": BOOT_SEED, "coefs": boot, "ref_logit_sd": round(ref_sd, 4),
+                      "note": "intercept + slopes (original scale) of each refit; ref_logit_sd is the median "
+                              "spread of the refits' log-odds over the training elections"},
         "features": FEATURES, "lambda": lam, "lambda_grid_logloss": {str(k): round(v, 4) for k, v in grid.items()},
         "coef": {"intercept": a, "slopes": b},
         "n": len(rows), "base_rate": round(base, 3),
@@ -156,12 +181,15 @@ def main():
         years = (datetime.date.fromisoformat(date) - today).days / 365.25
         w = float(np.clip(1 - 0.75 * (years - 1) / 4, 0.25, 1))
         # 78 elections cannot support certainty either way
-        p_model = float(np.clip(model.predict_proba([feats(appr, running)])[0], P_FLOOR, 1 - P_FLOOR))
+        # bagged: the average over the bootstrap refits (forecast_ar.py uses the same for Argentina)
+        z = boot_logits(feats(appr, running))
+        p_model = float(np.clip(np.mean(1 / (1 + np.exp(-z))), P_FLOOR, 1 - P_FLOOR))
         p = w * p_model + (1 - w) * base
         preds.append({"iso": code, "country": country, "president": pres, "approval": round(appr, 1),
                       "approval_asof": asof, "next_election": date, "date_precision": prec,
                       "president_running": running, "years_to_election": round(years, 1),
-                      "p_model": round(p_model, 3), "weight_model": round(w, 2), "p": round(p, 3)})
+                      "p_model": round(p_model, 3), "model_logit_sd": round(float(z.std()), 2),
+                      "weight_model": round(w, 2), "p": round(p, 3)})
     preds.sort(key=lambda r: -r["p"])
     out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "model": {k: meta[k] for k in ("n", "base_rate", "loo", "coef", "lambda", "features")},
