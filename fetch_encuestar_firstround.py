@@ -48,10 +48,19 @@ HEAD_KEY = "headToHead2026"          # the block inside data.json the forecast r
 # (Cristina + Kicillof) that would otherwise bias the average. If EncuestAR's label doesn't name
 # both candidates, --list-carreras will show it and you loosen this one line (e.g. drop the
 # name requirement) — better than silently over-capturing. BALLOTAGE_RE is a redundant guard.
+#
+# Checked against the live page on 2026-12-07: the explicit "Presidencial 2027: escenario Milei
+# vs. Kicillof" label only ever had 2 rows, so the scrape never reached its 3-poll minimum and
+# data.json stopped updating in June. EncuestAR files most first-round polls under "Intención de
+# voto a presidente por candidato" (plus an "(escenario alternativo)" variant), so those labels
+# are kept too. Split-Peronism rows are dropped by SPLIT_PJ_RE on the results instead.
 FIRSTROUND_RE = re.compile(
-    r"(milei\s*vs\.?\s*kicillof|kicillof\s*vs\.?\s*milei)", re.I)
+    r"(milei\s*vs\.?\s*kicillof|kicillof\s*vs\.?\s*milei|a\s+presidente\s+por\s+candidato)", re.I)
 BALLOTAGE_RE = re.compile(
     r"ballotage|balotaje|segunda\s+vuelta|2[ªa]\.?\s*vuelta", re.I)
+# A second major Peronist on the same ballot splits Kicillof's vote (e.g. Kicillof 14.7 with
+# Cristina at 15.2), which is a different scenario from the one the forecast models.
+SPLIT_PJ_RE = re.compile(r"Cristina|Fern[aá]ndez\s+de\s+Kirchner|Sergio\s+Massa", re.I)
 
 MILEI_RE = re.compile(r"Javier\s+Milei\s+(\d+(?:[.,]\d+)?)", re.I)
 KICI_RE  = re.compile(r"Axel\s+Kicillof\s+(\d+(?:[.,]\d+)?)", re.I)
@@ -111,7 +120,7 @@ def make_poll(consultora, carrera, n_cell, resultados, url=None):
     if not is_firstround(carrera):
         return None
     mm, kk = MILEI_RE.search(resultados or ""), KICI_RE.search(resultados or "")
-    if not (mm and kk):
+    if not (mm and kk) or SPLIT_PJ_RE.search(resultados or ""):
         return None
     date = parse_date(consultora or "")
     if not date:
@@ -261,14 +270,21 @@ def main():
               f"leaving {out_path} untouched.", file=sys.stderr)
         return
 
-    block = build_block(polls)
-
     # read-modify-write: replace only headToHead2026 {polls, avg}; keep the rest of data.json
     try:
         data = json.loads(pathlib.Path(out_path).read_text(encoding="utf-8"))
     except FileNotFoundError:
         data = {}
     head = data.get(HEAD_KEY, {}) if isinstance(data.get(HEAD_KEY), dict) else {}
+
+    # The page only lists recent rows, so keep earlier polls already in data.json. A stored poll
+    # is dropped if a scraped one within 30 days has the same figures (the same poll, re-labelled).
+    def same_poll(a, b):
+        gap = abs((datetime.date.fromisoformat(a["date"]) - datetime.date.fromisoformat(b["date"])).days)
+        return gap <= 30 and abs(a["milei"] - b["milei"]) <= 0.2 and abs(a["kicillof"] - b["kicillof"]) <= 0.2
+    kept = [{**p, "archived": False} for p in head.get("polls", [])
+            if not any(same_poll(p, q) for q in polls)]
+    block = build_block(polls + kept)
     head["polls"] = block["polls"]
     head["avg"] = block["avg"]
     data[HEAD_KEY] = head
