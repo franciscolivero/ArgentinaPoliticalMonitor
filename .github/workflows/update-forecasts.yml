@@ -8,6 +8,7 @@ on:
   schedule:
     - cron: "25 11 * * *"     # daily, 11:25 UTC (fallback)
   push:
+    branches: [main]          # a push to a feature branch must not commit forecasts there
     paths:
       - "forecast_ar.py"
       - "forecast_sim.py"

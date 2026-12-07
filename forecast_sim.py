@@ -145,13 +145,40 @@ def first_round_polls():
     return L, P, PRO
 
 
-def runoff_polls():
-    H = load("encuestas_history.json")
-    out = []
+def _same_poll(a, b):
+    """Two Milei–Kicillof readings are the same poll when they are within 10 days and both figures
+    agree to 0.6 points (aggregators and the press often credit the same poll to different names)."""
+    return abs((a[0] - b[0]).days) <= 10 and abs(a[1] - b[1]) <= 0.6 and abs(a[2] - b[2]) <= 0.6
+
+
+def runoff_polls(with_source=False):
+    """Every Milei–Kicillof runoff poll the repo holds, as (date, firm, Milei's two-way share):
+    EncuestAR's ballotage table (encuestas_history.json) plus the Kicillof matchups found in the press
+    (runoff_matchups.csv, updated daily by fetch_runoff_matchups.py). EncuestAR can go weeks without
+    adding polls, so the press rows keep the average current. A press row that repeats an EncuestAR
+    poll, or another press row, is dropped. Both forecast models read this function."""
+    import csv
+    rows = []                                         # (date, milei, kicillof, firm, source)
+    H = load("encuestas_history.json") or {"polls": []}
     for p in H["polls"]:
         if p.get("milei") and p.get("kicillof"):
-            out.append((datetime.date.fromisoformat(p["date"]), p["firm"],
-                        100 * p["milei"] / (p["milei"] + p["kicillof"])))
+            rows.append((datetime.date.fromisoformat(p["date"]), float(p["milei"]), float(p["kicillof"]),
+                         p["firm"], "encuestar"))
+    f = HERE / "runoff_matchups.csv"
+    if f.exists():
+        with open(f, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("opponent") != "Kicillof":
+                    continue
+                try:
+                    x = (datetime.date.fromisoformat(r["end_date"]), float(r["milei"]),
+                         float(r["opponent_share"]), r["firm"], "press")
+                except (ValueError, KeyError):
+                    continue
+                if x[1] > 0 and x[2] > 0 and not any(_same_poll(x, y) for y in rows):
+                    rows.append(x)
+    rows.sort()
+    out = [(d, firm, 100 * m / (m + k)) + ((src,) if with_source else ()) for d, m, k, firm, src in rows]
     return out
 
 

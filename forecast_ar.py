@@ -6,7 +6,10 @@ Writes forecast_ar.json. (The Simulation model is forecast_sim.py.)
 A hybrid model in the sense of Pasek (2015): three independent reads, combined with weights that
 shift toward the polls as the election approaches.
 
-1. Polls. Milei's two-way share in the Milei–Kicillof runoff average (encuestas_history.json).
+1. Polls. Milei's two-way share in the Milei–Kicillof runoff average: the same polls and the same
+   average as the Simulation model (forecast_sim.runoff_polls / average: EncuestAR's table plus the
+   press matchups in runoff_matchups.csv, house effects removed, weighted by pollster rating and
+   recency), so both models always read the latest poll available.
    Election-day uncertainty has two parts:
      * the polls' own error on election day — SD 5.2 points of two-way share, the root-mean-square
        error of the final-month poll average in the eight national contests of 2015–2023
@@ -26,8 +29,10 @@ shift toward the polls as the election approaches.
 
 Combination (averaged on the log-odds scale): the market gets a fixed 20%; the remaining 80% is
 split between polls and fundamentals, with the polls' share = 1 − d/(d + 180), d = days to the
-first round. A year out the fundamentals weigh about two-thirds of that 80%; on election eve the
-polls weigh almost all of it.
+first round. A year out the fundamentals would weigh about two-thirds of that 80%; on election eve
+the polls weigh almost all of it. The fundamentals' share is then multiplied by their reliability
+(see fundamentals_model): when the training elections say little about a president in Milei's
+position, the bootstrap refits disagree, the reliability falls and the polls take that weight.
 
 The series is recomputed for every day since the runoff average starts, using only data available
 on that day, so the chart shows how the forecast would have looked in real time.
@@ -71,46 +76,72 @@ def p_polls(share, days):
 
 
 def fundamentals_model():
+    """f(approval) -> (probability, reliability) from the Latin American model, or None if it has not
+    been trained. The probability is the average over the bootstrap refits (bagging), which is far more
+    stable than a single fit where the training data are thin. Reliability = (typical spread / this
+    case's spread)², capped at 1: the inverse-variance weight relative to a typical training case. With
+    approval where few elections are like Milei's, the refits disagree and the reliability falls."""
     m = load("forecast_latam_model.json")
     if not m or "coef" not in m:
         return None
-    a, b = m["coef"]["intercept"], m["coef"]["slopes"]
     feats = m["features"]
+    boot = (m.get("bootstrap") or {}).get("coefs")
+    ref = (m.get("bootstrap") or {}).get("ref_logit_sd")
+
+    def x_of(approval, running):
+        x = {"approval": approval, "running": running, "approval_x_running": approval * running}
+        return np.array([x[k] for k in feats], float)
+
+    if not boot or not ref:                         # older model file: single fit, full reliability
+        a, b = m["coef"]["intercept"], m["coef"]["slopes"]
+
+        def f(approval, running=1):
+            z = a + float(np.dot(b, x_of(approval, running)))
+            return min(0.97, max(0.03, 1 / (1 + math.exp(-z)))), 1.0
+        return f
+    B = np.array(boot, float)
 
     def f(approval, running=1):
-        x = {"approval": approval, "running": running, "approval_x_running": approval * running}
-        z = a + sum(bi * x[k] for bi, k in zip(b, feats))
-        return min(0.97, max(0.03, 1 / (1 + math.exp(-z))))
+        z = np.clip(B[:, 0] + B[:, 1:] @ x_of(approval, running), -7, 7)
+        p = float(np.mean(1 / (1 + np.exp(-z))))
+        rel = min(1.0, (ref / max(float(z.std()), 1e-6)) ** 2)
+        return min(0.97, max(0.03, p)), rel
     return f
 
 
 def main():
-    ro = load("encuestas_history.json")["avg"]
+    import forecast_sim as S
+    ratings = load("pollster_ratings.json")
+    runoff = S.runoff_polls()                 # EncuestAR + press, the same polls as the Simulation model
     ap = load("approval_history.json")["avg"]
     pm = load("polymarket_history.json") or {"candidates": []}
     mil = next((c for c in pm["candidates"] if "Milei" in c["name"]), None)
     fund = fundamentals_model()
 
-    start = datetime.date.fromisoformat(ro["dates"][0])
+    start = min(p[0] for p in runoff)
     today = datetime.date.today()
     rows = []
     d = start
     while d <= today:
         iso = d.isoformat()
-        m, k = at(ro["dates"], ro["milei"], iso), at(ro["dates"], ro["kicillof"], iso)
+        share, _ = S.average(runoff, d, ratings)      # house-effect-adjusted, rating- and recency-weighted
+        if share is None:                              # fewer than three polls so far
+            d += datetime.timedelta(days=1)
+            continue
         days = (FIRST_ROUND - d).days
-        share = 100 * m / (m + k)
         pp, sd = p_polls(share, days)
         appr = at(ap["dates"], ap["approve"], iso)
-        pf = fund(appr) if (fund and appr is not None) else None
+        pf, rel = fund(appr) if (fund and appr is not None) else (None, 0.0)
         pmk = None
         if mil:
             v = at([p[0] for p in mil["points"]], [p[1] for p in mil["points"]], iso)
             pmk = v / 100 if v is not None else None
         w_poll_share = 1 - days / (days + HALF_LIFE)
-        comps = [(pp, (1 - W_MARKET) * w_poll_share)]
+        # the fundamentals' scheduled weight is scaled by their reliability; what they give up goes to the polls
+        w_fund = (1 - W_MARKET) * (1 - w_poll_share) * (rel if pf is not None else 0.0)
+        comps = [(pp, (1 - W_MARKET) - w_fund)]
         if pf is not None:
-            comps.append((pf, (1 - W_MARKET) * (1 - w_poll_share)))
+            comps.append((pf, w_fund))
         if pmk is not None:
             comps.append((pmk, W_MARKET))
         wsum = sum(w for _, w in comps)
@@ -120,8 +151,9 @@ def main():
                      "p_fund": None if pf is None else round(pf, 3),
                      "p_market": None if pmk is None else round(pmk, 3),
                      "share": round(share, 1), "sd": round(sd, 1), "approval": appr,
+                     "fund_reliability": round(rel, 3) if pf is not None else None,
                      "weights": {"polls": round(comps[0][1] / wsum, 2),
-                                 "fundamentals": round((1 - W_MARKET) * (1 - w_poll_share) / wsum, 2) if pf is not None else 0,
+                                 "fundamentals": round(w_fund / wsum, 2) if pf is not None else 0,
                                  "market": round(W_MARKET / wsum, 2) if pmk is not None else 0}})
         d += datetime.timedelta(days=1)
 
