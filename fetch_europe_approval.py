@@ -38,7 +38,7 @@ from email.utils import parsedate_to_datetime
 from xml.etree import ElementTree as ET
 
 import latam_sources as ls
-from fetch_latam_approval import key, average, add as _add_latam, UNNAMED
+from fetch_latam_approval import key, average, add as _add_latam, UNNAMED, screen, prune_implausible
 
 HERE = pathlib.Path(__file__).parent
 OUT = HERE / "europe_approval.json"
@@ -207,6 +207,10 @@ BACKFILL_ALWAYS = {"DE"}      # many German pollsters, few in Wikipedia: read th
 
 def add(code, p, store, log):
     """The Latin America merge rules, extended to polls that report only the disapproval share."""
+    why = screen(p, store[code])
+    if why:
+        log.append(f"  · {code} {p['firm']} ≈{p['date']}: skipped press reading ({why})")
+        return 0
     if p.get("approve") is not None and all(q.get("approve") is not None for q in store[code]):
         return _add_latam(code, p, store, log)
     t = datetime.date.fromisoformat(p["date"])
@@ -737,6 +741,98 @@ def src_eurotrack(have, log):
     return out
 
 
+# ------------------------------------------------------------------------------ full-text articles
+# Most press reports give the figure only inside the article. The Google News items gathered for the
+# headline parser are opened (link decoded with googlenewsdecoder) and read sentence by sentence with
+# the same multilingual reader; the pollster must be named in the sentence or the 400 characters
+# before it. Thinnest countries first; each article is read once (europe_articles_seen.json).
+ART_SEEN = HERE / "europe_articles_seen.json"
+ART_LOOKBACK, ART_CAP, ART_CAP_DENSE, ART_BUDGET, ART_KEEP = 60, 12, 5, 8 * 60, 400
+POLL_WORD = re.compile(r"poll|survey|sondage|barom[eè]tre|umfrage|deutschlandtrend|politbarometer|sondaggio|"
+                       r"encuesta|sondeo|sondagem|sondaż|badani|peiling|felmérés|kutatás|průzkum|prieskum|måling|"
+                       r"mätning|kysely|könnun|anket|istraživan|опитуван|δημοσκόπ", re.I)
+
+
+def harvest_articles(pool, store, log):
+    """[(code, poll)] read from the body of recent press articles not read before."""
+    import latam_articles as la
+    try:
+        seen = json.loads(ART_SEEN.read_text(encoding="utf-8"))
+    except Exception:
+        seen = {}
+    today = datetime.date.today()
+    seen = {u: d for u, d in seen.items() if (today - datetime.date.fromisoformat(d)).days <= ART_KEEP}
+    have = {p.get("source") for v in store.values() for p in v}
+    t0, out, total = time.time(), [], 0
+    for code in sorted(LEADERS, key=lambda c: len(store.get(c, []))):
+        if time.time() - t0 > ART_BUDGET:
+            log.append("  · articles: time budget reached; the rest will be read on the next run")
+            break
+        country, leader, office, toks, since, hl, firms = LEADERS[code]
+        lg = lang(code)
+        cands = [it for it in pool
+                 if (today - it["pub"]).days <= ART_LOOKBACK and it["pub"].isoformat() >= since
+                 and it["link"] not in seen and it["link"] not in have
+                 and has_name(it["title"], toks, code)
+                 and (POLL_WORD.search(it["title"]) or re.search(A_WORDS[lg], it["title"], re.I)
+                      or re.search(D_WORDS[lg], it["title"], re.I))
+                 and not any(has_name(it["title"], v[3], c) for c, v in LEADERS.items() if c != code)]
+        cands.sort(key=lambda it: it["pub"], reverse=True)
+        cap = ART_CAP_DENSE if len(store.get(code, [])) >= 60 else ART_CAP
+        n_read = n_new = tries = 0
+        for it in cands:
+            if n_read >= cap or tries >= 2 * cap or time.time() - t0 > ART_BUDGET:
+                break
+            tries += 1
+            seen[it["link"]] = today.isoformat()
+            url = la._decode(it["link"])
+            if not url or url in have:
+                continue
+            try:
+                text = it["title"] + "\n" + la._text(url)
+            except Exception:
+                continue
+            n_read += 1
+            done = set()
+            for pos, sent in la._sentences(text):
+                if not PCT.search(sent) or SUBGROUP.search(sent) or OFF_TOPIC.search(sent):
+                    continue
+                if any(r in sent.lower() for r in RIVALS.get(code, [])):
+                    continue
+                if any(has_name(sent, v[3], c) for c, v in LEADERS.items() if c != code):
+                    continue
+                if not (has_name(sent, toks, code) or re.search(r"(?<!\w)(?:" + GOV[lg] + r")", sent, re.I)):
+                    continue
+                ap, dp = readings(sent, lg)
+                if ap is not None and not 3 <= ap <= 97:
+                    ap = None
+                if dp is not None and not 2 <= dp <= 97:
+                    dp = None
+                if ap is None and dp is None:
+                    continue
+                if ap is not None and dp is not None and ap + dp > 101.5:
+                    dp = None
+                firm = find_firm(text[max(0, pos - 400):pos + len(sent)], firms + REGIONAL)
+                if not firm or firm in done:
+                    continue
+                done.add(firm)
+                end = it["pub"] - datetime.timedelta(days=4)
+                if end.isoformat() < since:
+                    continue
+                out.append((code, {"date": end.isoformat(), "firm": firm, "approve": ap, "disapprove": dp,
+                                   "approx": True, "source": url, "origin": "news"}))
+                n_new += 1
+        total += n_read
+        if cands:
+            log.append(f"  · articles {code}: {n_read} read, {n_new} poll reading(s)")
+    try:
+        ART_SEEN.write_text(json.dumps(seen, indent=0, sort_keys=True), encoding="utf-8")
+    except Exception:
+        pass
+    log.append(f"  · articles: {total} read in {time.time() - t0:.0f}s")
+    return out
+
+
 def _safe(fn, label, log, *a):
     try:
         return fn(*a)
@@ -826,7 +922,12 @@ def main():
                 p = parse_item(it, code)
                 if p:
                     added += add(code, p, store, log)
+        # full text of the press articles behind the headlines (polls described only in the body)
+        for code, p in _safe(harvest_articles, "articles", log, pool, store, log):
+            added += add(code, p, store, log)
 
+    for code in store:
+        prune_implausible(code, store[code], log)
     print("\n".join(log))
     from collections import Counter
     rep = [f"run {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC · {added} new poll(s)", ""]

@@ -22,6 +22,10 @@ module downloads the articles and reads their body.
 
 Budget: at most 12 new articles per country (6 for Brazil, Chile and Mexico, already well covered)
 and 8 minutes per run; anything left is read the next day.
+
+Daily, the articles behind the day's Google News headlines are read too (backfill() with
+recent_days=60): Bing returns little for the smaller countries, while Google News carries their
+local press. Links are decoded with googlenewsdecoder.
 """
 
 import json, re, time, html, datetime, pathlib, statistics
@@ -200,16 +204,19 @@ def _decode(link):
         return link
     try:
         from googlenewsdecoder import gnewsdecoder
-        d = gnewsdecoder(link)
-        return d.get("decoded_url") if d.get("status") else None
+        d = gnewsdecoder(link, interval=0.5)
+        # the library reports success as "status" in old versions and "success" in current ones
+        return d.get("decoded_url") if (d.get("success") or d.get("status")) else None
     except Exception:
         return None
 
 
 def backfill(presidents, store, log, pool, codes, key, find_firm, first, approve, disapprove, regional,
-             cap=40, budget=30 * 60):
+             cap=40, budget=30 * 60, recent_days=None, label="backfill articles"):
     """History: read the articles behind Google News items from past months (pool) for `codes`.
-    Google links are decoded one by one, so each country is capped at `cap` articles."""
+    Google links are decoded one by one, so each country is capped at `cap` articles (an int, or a
+    function of the country code). With recent_days, only items published in that window are read:
+    that is the daily run, which reads the articles behind the day's Google News headlines."""
     from fetch_runoff_matchups import fieldwork_end
     seen = {}
     try:
@@ -221,22 +228,28 @@ def backfill(presidents, store, log, pool, codes, key, find_firm, first, approve
     t0, results, read = time.time(), [], 0
     for code in sorted(codes, key=lambda c: len(store.get(c, []))):
         if time.time() - t0 > budget:
-            log.append("  · backfill articles: time budget reached")
+            log.append(f"  · {label}: time budget reached")
             break
         tokens, since = presidents[code][2], presidents[code][3]
+        lim = cap(code) if callable(cap) else cap
         cands = []
         for it in pool:
             kt = " " + key(it["title"]) + " "
             if it["pub"].isoformat() < since or not any(f" {key(t)} " in kt for t in tokens):
                 continue
+            if recent_days is not None and (today - it["pub"]).days > recent_days:
+                continue
+            if any(f" {key(t)} " in kt for c, v in presidents.items() if c != code for t in v[2]):
+                continue
             if not TITLE_OK.search(it["title"]) or it["link"] in seen or it["link"] in have:
                 continue
             cands.append(it)
         cands.sort(key=lambda it: it["pub"], reverse=True)
-        n_new, n_read = 0, 0
+        n_new, n_read, tries = 0, 0, 0
         for it in cands:
-            if n_read >= cap or time.time() - t0 > budget:
+            if n_read >= lim or tries >= 2 * lim or time.time() - t0 > budget:
                 break
+            tries += 1
             seen[it["link"]] = today.isoformat()
             url = _decode(it["link"])
             if not url or url in have:
@@ -257,10 +270,11 @@ def backfill(presidents, store, log, pool, codes, key, find_firm, first, approve
                 p["source"] = url
                 results.append((code, p))
                 n_new += 1
-        log.append(f"  · backfill articles {code}: {n_read} read, {n_new} poll reading(s)")
+        if cands:
+            log.append(f"  · {label} {code}: {n_read} read, {n_new} poll reading(s)")
     try:
         SEEN.write_text(json.dumps(seen, indent=0, sort_keys=True), encoding="utf-8")
     except Exception:
         pass
-    log.append(f"  · backfill articles: {read} read in {time.time() - t0:.0f}s")
+    log.append(f"  · {label}: {read} read in {time.time() - t0:.0f}s")
     return results
