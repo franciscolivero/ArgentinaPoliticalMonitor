@@ -25,13 +25,13 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests numpy beautifulsoup4 lxml pypdf
+      - run: pip install requests numpy beautifulsoup4 lxml pypdf googlenewsdecoder
 
       - name: Read pollsters, Wikipedia and Google News; rebuild averages
         run: python fetch_europe_approval.py
@@ -44,8 +44,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain europe_approval.json europe_log.txt)" ]; then
-            git add europe_approval.json europe_log.txt
+          if [ -n "$(git status --porcelain europe_approval.json europe_log.txt europe_articles_seen.json)" ]; then
+            git add europe_approval.json europe_log.txt; git add europe_articles_seen.json 2>/dev/null || true
             git commit -m "Update Europe approval ($(date -u +%Y-%m-%d))"
             git pull --rebase
             git push

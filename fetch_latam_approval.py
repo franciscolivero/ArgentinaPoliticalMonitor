@@ -428,10 +428,68 @@ def average(polls, key_):
 
 
 RANK = {"manual": 3, "pollster": 2, "wikipedia": 2, "news": 1, "news-ranking": 1}
+# A press reading is checked against the other polls of the same country within ±90 days (at least 3):
+# more than 18 points from their median is a misread (a subgroup, a disapproval figure, a party's
+# vote share, a typo); for a reading that names no pollster the limit is 10 points.
+PLAUS_DAYS, PLAUS_NAMED, PLAUS_UNNAMED, PLAUS_MIN = 90, 18.0, 10.0, 3
+
+
+def implausible(p, polls):
+    """{figure: reason} for each figure of a press reading that is out of line with the country's
+    other polls (empty if none). Only press origins are checked; each figure (approval, disapproval)
+    against its own neighbours."""
+    bad = {}
+    if p.get("origin") not in ("news", "news-ranking"):
+        return bad
+    t = datetime.date.fromisoformat(p["date"])
+    lim = PLAUS_UNNAMED if p["firm"] == UNNAMED else PLAUS_NAMED
+    for k in ("approve", "disapprove"):
+        if p.get(k) is None:
+            continue
+        near = sorted(q[k] for q in polls if q is not p and q.get(k) is not None and
+                      abs((datetime.date.fromisoformat(q["date"]) - t).days) <= PLAUS_DAYS)
+        if len(near) < PLAUS_MIN:
+            continue
+        n = len(near)
+        med = near[n // 2] if n % 2 else (near[n // 2 - 1] + near[n // 2]) / 2
+        if abs(p[k] - med) > lim:
+            bad[k] = f"{k} {p[k]} vs median {med:.1f} of {n} polls"
+    return bad
+
+
+def screen(p, polls):
+    """Apply implausible(): a bad approval figure rejects the reading (returns the reason); a bad
+    disapproval figure alone is blanked and the approval kept. Returns None if the reading stays."""
+    bad = implausible(p, polls)
+    if "approve" in bad or (p.get("approve") is None and "disapprove" in bad):
+        return "; ".join(bad.values())
+    if "disapprove" in bad:
+        p["disapprove"] = None
+    return None
+
+
+def prune_implausible(code, polls, log):
+    """Re-check stored press readings against the rest every run, so a misread kept when a country
+    had few polls is removed once enough polls arrive."""
+    keep = []
+    for p in polls:
+        had_d = p.get("disapprove")
+        why = screen(p, polls)
+        if why:
+            log.append(f"  - {code} {p['firm']} {p['date']}: dropped press reading ({why})")
+            continue
+        if had_d is not None and p.get("disapprove") is None:
+            log.append(f"  - {code} {p['firm']} {p['date']}: dropped its disapproval figure {had_d} (out of line)")
+        keep.append(p)
+    polls[:] = keep
 
 
 def add(code, p, store, log):
     polls = store[code]
+    why = screen(p, polls)
+    if why:
+        log.append(f"  · {code} {p['firm']} ≈{p['date']}: skipped press reading ({why})")
+        return 0
     d = is_dup(p, polls)
     if d is None and p["firm"] == UNNAMED:
         # an unattributed headline about a poll we already hold from a named firm
@@ -537,6 +595,18 @@ def main():
                         added += add(code, p, store, log)
             except Exception as e:
                 log.append(f"  · backfill articles: failed ({e})")
+        # full text of the articles behind the recent Google News headlines, every day, thinnest first
+        try:
+            import latam_articles
+            dense = {c for c, v in store.items() if len(v) >= 60}
+            for code, p in latam_articles.backfill(PRESIDENTS, store, log, pool, list(PRESIDENTS), key, find_firm,
+                                                   first, APPROVE, DISAPPROVE, REGIONAL,
+                                                   cap=lambda c: 4 if c in dense else 12, budget=10 * 60,
+                                                   recent_days=60, label="google articles"):
+                if p["date"] >= PRESIDENTS[code][3]:
+                    added += add(code, p, store, log)
+        except Exception as e:
+            log.append(f"  · google articles: failed ({e})")
         # full-text reading of press articles (polls described inside the article, not in the headline)
         try:
             import latam_articles
@@ -555,6 +625,8 @@ def main():
                     p = parse_item(it, code)
                     if p:
                         added += add(code, p, store, log)
+    for code in store:
+        prune_implausible(code, store[code], log)
     print("\n".join(log))
     # run report committed next to the data, so a thin country can be diagnosed from the repo
     from collections import Counter

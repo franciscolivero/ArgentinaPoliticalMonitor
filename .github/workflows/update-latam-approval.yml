@@ -24,7 +24,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,7 +32,7 @@ jobs:
           python-version: "3.12"
       - name: OCR tools (CB Global Data prints this month's figures inside an image)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr poppler-utils
-      - run: pip install requests numpy beautifulsoup4 lxml pypdf
+      - run: pip install requests numpy beautifulsoup4 lxml pypdf googlenewsdecoder
 
       - name: Read pollsters, Wikipedia and Google News; rebuild averages
         run: python fetch_latam_approval.py
