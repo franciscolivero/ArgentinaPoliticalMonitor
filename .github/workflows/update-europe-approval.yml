@@ -9,6 +9,7 @@ on:
   schedule:
     - cron: "37 11 * * *"     # daily, 11:37 UTC
   push:
+    branches: [main]          # pushes to feature branches must not commit data there
     paths:
       - "fetch_europe_approval.py"
       - "europe_seed.json"
