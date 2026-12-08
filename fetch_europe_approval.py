@@ -78,8 +78,6 @@ LEADERS = {
            ["gallup", "maskina", "maskína", "prosent", "prósent"]),
     "CH": ("Switzerland", "Guy Parmelin", "President of the Confederation", ["parmelin", "bundesrat", "conseil federal"],
            "2026-01-01", "de-CH", ["gfs.bern", "gfs bern", "sotomo", "leewas", "tamedia", "yougov", "srg"]),
-    "SK": ("Slovakia", "Robert Fico", "Prime minister", ["fico"], "2023-10-25", "sk-SK",
-           ["ako", "focus", "median", "ipsos", "nms"]),
     "HR": ("Croatia", "Andrej Plenković", "Prime minister", ["plenkovic"], "2024-05-17", "hr-HR",
            ["crobarometar", "ipsos", "promocija plus", "2x1 komunikacije", "hrejting"]),
 }
