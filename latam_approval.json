@@ -2237,19 +2237,10 @@
      "firm": "IEP",
      "approve": 37,
      "disapprove": 49,
-     "n": null,
      "approx": false,
+     "origin": "manual",
      "source": "https://elnuevodiario.com.do/aprobacion-de-fujimori-cae-18-puntos-en-su-primer-mes/",
-     "origin": "manual"
-    },
-    {
-     "date": "2026-09-10",
-     "firm": "IEP",
-     "approve": 42.0,
-     "disapprove": null,
-     "approx": false,
-     "origin": "news",
-     "source": "https://www.lagaceta.com.ar/nota/1154625/mundo/aprobacion-keiko-fujimori-cayo-18-puntos-mes-52porciento-dice-gobierno-mas-lo-mismo.html"
+     "n": null
     },
     {
      "date": "2026-09-10",
@@ -2471,12 +2462,12 @@
      ],
      "values": [
       54.3,
-      53.2,
-      51.9,
-      50.6,
+      53.3,
+      52.0,
+      50.7,
       49.3,
       48.0,
-      46.7,
+      46.8,
       45.5,
       44.3,
       43.2,
@@ -2570,6 +2561,15 @@
     },
     {
      "date": "2026-09-11",
+     "firm": "CB Consultora",
+     "approve": 41.6,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://www.boyacaradio.com/noticia.php?id=64323"
+    },
+    {
+     "date": "2026-09-11",
      "firm": "CB Consultora (imagen positiva)",
      "approve": 53.6,
      "disapprove": 41.6,
@@ -2577,15 +2577,6 @@
      "approx": false,
      "source": "CB Global Data, Ranking de Presidentes de Latinoamérica, Septiembre 2026 (cifras publicadas por Bloomberg Línea / La República)",
      "origin": "manual"
-    },
-    {
-     "date": "2026-09-11",
-     "firm": "CB Consultora",
-     "approve": 41.6,
-     "disapprove": null,
-     "approx": false,
-     "origin": "news",
-     "source": "https://www.boyacaradio.com/noticia.php?id=64323"
     },
     {
      "date": "2026-09-30",
@@ -7692,6 +7683,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-08-07",
+     "firm": "Futura",
+     "approve": 49.9,
+     "disapprove": 49.9,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXJVMjZvYlhRWmszYmU3eXM4OG9oa3FPOXBzNTA4ZGJrcW9rdDczWEdrRXFGRzdOQUlIMVJTTFUtbUhHZWYwXzd5TGs4WkR0WkxzRDRSMXdCdGE4RGFFWGZWVTM4TENTRDcxMUFkSjdSZVQ3VzNqaWZ1UXZzdUVjVU1mc28yYnM5VjlzWER0Q3FKMXFrOVRkUjh6eEZoOG9kc2FZMm44bmk?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-08-09",
      "firm": "PoderData",
      "approve": 43.0,
@@ -8375,14 +8375,14 @@
       46.5,
       46.7,
       46.9,
-      47.0,
+      47.1,
+      47.4,
+      47.6,
+      47.9,
+      48.1,
+      48.0,
+      47.8,
       47.3,
-      47.5,
-      47.7,
-      47.9,
-      47.9,
-      47.7,
-      47.2,
       46.7,
       46.1,
       45.6,
@@ -10450,6 +10450,6 @@
    }
   }
  },
- "updated": "2026-12-08T20:49:28Z",
+ "updated": "2026-12-08T22:21:11Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
