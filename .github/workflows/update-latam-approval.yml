@@ -8,6 +8,7 @@ on:
   schedule:
     - cron: "07 11 * * *"     # daily, 11:07 UTC
   push:
+    branches: [main]          # pushes to feature branches must not commit data there
     paths:
       - "fetch_latam_approval.py"
       - "latam_seed.json"

@@ -10,6 +10,7 @@ on:
   schedule:
     - cron: "52 8 * * *"     # daily, 08:52 UTC, after the other EncuestAR scrapes
   push:
+    branches: [main]          # pushes to feature branches must not commit data there
     paths:
       - "approval_polls.csv"
       - "build_approval.py"
