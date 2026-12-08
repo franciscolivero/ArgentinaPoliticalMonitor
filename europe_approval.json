@@ -4179,6 +4179,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-11-03",
+     "firm": "INSA",
+     "approve": 13.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://www.aol.com/articles/friedrich-merz-umfrage-frust-kanzler-133002000.html",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-04",
      "firm": "Infratest dimap",
      "approve": 12,
@@ -4382,12 +4391,12 @@
       14.1,
       13.5,
       13.0,
+      12.7,
       12.6,
-      12.5,
-      12.5,
       12.6,
       12.7,
-      12.7,
+      12.8,
+      12.8,
       12.8
      ]
     },
@@ -8374,6 +8383,15 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
     },
     {
+     "date": "2026-10-12",
+     "firm": "IBRiS",
+     "approve": 42.1,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://www.eska.pl/news/polityka/polacy-ocenili-rzad-donalda-tuska-zaskakujace-wyniki-nowego-sondazu-ibris-aa-Dott-8dYd-4EcL.html",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-09",
      "firm": "United Surveys",
      "approve": 34.9,
@@ -8672,22 +8690,22 @@
       33.3,
       33.3,
       33.7,
-      34.3,
+      34.4,
       35.1,
-      35.6,
       35.7,
-      35.7,
-      35.6,
-      35.5,
-      35.4,
-      35.4,
-      35.3,
-      35.4,
-      35.4,
-      35.3,
-      35.3,
-      35.2,
-      35.2
+      35.9,
+      36.0,
+      36.1,
+      36.2,
+      36.4,
+      36.6,
+      36.8,
+      37.0,
+      37.1,
+      37.1,
+      36.9,
+      36.6,
+      36.6
      ]
     },
     "disapprove": {
@@ -9875,6 +9893,6 @@
    }
   }
  },
- "updated": "2026-12-08T20:33:28Z",
+ "updated": "2026-12-08T22:38:51Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
