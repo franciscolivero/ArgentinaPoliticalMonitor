@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:52:14Z",
+ "updated": "2026-12-08T00:38:10Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180453,
-    0.18515121218838843
+    -6.491552207180458,
+    0.18515121218838854
    ]
   },
   "lambda": 0.03,
@@ -44,16 +44,16 @@
    "iso": "MX",
    "country": "Mexico",
    "president": "Claudia Sheinbaum",
-   "approval": 66.6,
+   "approval": 66.9,
    "approval_asof": "2026-11-27",
    "next_election": "2030-06-02",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.5,
-   "p_model": 0.653,
-   "model_logit_sd": 0.61,
+   "p_model": 0.656,
+   "model_logit_sd": 0.62,
    "weight_model": 0.53,
-   "p": 0.558
+   "p": 0.56
   },
   {
    "iso": "CR",
@@ -82,7 +82,7 @@
    "years_to_election": 1.5,
    "p_model": 0.464,
    "model_logit_sd": 0.36,
-   "weight_model": 0.91,
+   "weight_model": 0.92,
    "p": 0.463
   },
   {
@@ -104,13 +104,13 @@
    "iso": "CO",
    "country": "Colombia",
    "president": "Abelardo de la Espriella",
-   "approval": 48.9,
+   "approval": 48.8,
    "approval_asof": "2026-11-29",
    "next_election": "2030-05-26",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.5,
-   "p_model": 0.415,
+   "p_model": 0.413,
    "model_logit_sd": 0.33,
    "weight_model": 0.54,
    "p": 0.43
@@ -134,31 +134,16 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 44.7,
-   "approval_asof": "2026-11-22",
+   "approval": 43.0,
+   "approval_asof": "2026-11-20",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.358,
+   "p_model": 0.336,
    "model_logit_sd": 0.32,
    "weight_model": 0.37,
-   "p": 0.415
-  },
-  {
-   "iso": "EC",
-   "country": "Ecuador",
-   "president": "Daniel Noboa",
-   "approval": 46.6,
-   "approval_asof": "2026-11-09",
-   "next_election": "2029-02-11",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 2.2,
-   "p_model": 0.383,
-   "model_logit_sd": 0.32,
-   "weight_model": 0.78,
-   "p": 0.398
+   "p": 0.407
   },
   {
    "iso": "HN",
@@ -176,34 +161,34 @@
    "p": 0.398
   },
   {
+   "iso": "EC",
+   "country": "Ecuador",
+   "president": "Daniel Noboa",
+   "approval": 46.6,
+   "approval_asof": "2026-11-09",
+   "next_election": "2029-02-11",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 2.2,
+   "p_model": 0.383,
+   "model_logit_sd": 0.32,
+   "weight_model": 0.78,
+   "p": 0.397
+  },
+  {
    "iso": "BO",
    "country": "Bolivia",
    "president": "Rodrigo Paz",
-   "approval": 33.5,
+   "approval": 33.4,
    "approval_asof": "2026-11-09",
    "next_election": "2030-08-18",
    "date_precision": "approx",
    "president_running": 1,
    "years_to_election": 3.7,
-   "p_model": 0.327,
-   "model_logit_sd": 2.2,
+   "p_model": 0.324,
+   "model_logit_sd": 2.21,
    "weight_model": 0.49,
-   "p": 0.389
-  },
-  {
-   "iso": "CL",
-   "country": "Chile",
-   "president": "José Antonio Kast",
-   "approval": 33.0,
-   "approval_asof": "2026-12-04",
-   "next_election": "2029-11-18",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 2.9,
-   "p_model": 0.225,
-   "model_logit_sd": 0.44,
-   "weight_model": 0.63,
-   "p": 0.307
+   "p": 0.387
   },
   {
    "iso": "PA",
@@ -224,16 +209,31 @@
    "iso": "UY",
    "country": "Uruguay",
    "president": "Yamandú Orsi",
-   "approval": 27.5,
+   "approval": 26.0,
    "approval_asof": "2026-11-09",
    "next_election": "2029-10-28",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.178,
-   "model_logit_sd": 0.54,
+   "p_model": 0.167,
+   "model_logit_sd": 0.57,
    "weight_model": 0.65,
-   "p": 0.274
+   "p": 0.267
+  },
+  {
+   "iso": "CL",
+   "country": "Chile",
+   "president": "José Antonio Kast",
+   "approval": 24.4,
+   "approval_asof": "2026-12-04",
+   "next_election": "2029-11-18",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 2.9,
+   "p_model": 0.156,
+   "model_logit_sd": 0.6,
+   "weight_model": 0.64,
+   "p": 0.263
   },
   {
    "iso": "GT",
