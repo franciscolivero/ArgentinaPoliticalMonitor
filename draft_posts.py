@@ -37,6 +37,124 @@ def trend_word(d, small=1.0):
     return "en alza" if d > 0 else "en baja"
 
 
+def ylist(xs):
+    """'a, b y c' (Spanish list with 'y' before the last item)."""
+    xs = list(xs)
+    if not xs:
+        return ""
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " y " + xs[-1]
+
+
+def month_span(a, b):
+    """'entre febrero y noviembre de 2026' (year once when both months share it). a, b: 'YYYY-MM'."""
+    fa, fb = P.fmonth(a + "-15"), P.fmonth(b + "-15")
+    if a[:4] == b[:4]:
+        fa = fa.replace(f" de {a[:4]}", "")
+    return f"entre {fa} y {fb}"
+
+
+def month_only(m, today):
+    """'noviembre' if the month is in the current year, else 'noviembre de 2025'. m: 'YYYY-MM'."""
+    s = P.fmonth(m + "-15")
+    return s.replace(f" de {today.year}", "") if m[:4] == str(today.year) else s
+
+
+def poll_source(firm):
+    """(name for the text, whether the figure is 'imagen positiva' rather than approval).
+    Pollster labels in the data are partly in English and carry the metric in parentheses."""
+    fav = False
+    for tag in (" (imagen positiva)", " (favourability)"):
+        if tag in firm:
+            firm, fav = firm.replace(tag, ""), True
+    if firm.startswith("Pollster not named"):
+        return "una encuesta citada por la prensa", fav
+    return firm, fav
+
+
+# Women leaders (for 'lo'/'la' and 'la presidenta'); Europe adds its own in post_data.FEMALE
+FEMALE = {"Claudia Sheinbaum", "Laura Fernández", "Keiko Fujimori", "Delcy Rodríguez", "Dina Boluarte",
+          "Xiomara Castro", "Giorgia Meloni", "Mette Frederiksen", "Kristrún Frostadóttir"} | set(getattr(P, "FEMALE", ()))
+
+
+def pts(x):
+    """'1 punto' / '2,3 puntos' for a positive number of percentage points."""
+    t = P.num(x, 1)
+    return "1 punto" if t == "1,0" else f"{t.replace(',0', '')} puntos"
+
+
+def country_paragraph(r, label=None, i=0):
+    """One paragraph per leader, worded from what the numbers show: the 30-day move leads, the
+    disapproval is mentioned only when it is consistent with the approval figure, and the latest
+    poll is singled out when it sits well away from the average or when nothing new came in.
+    label: how to name the leader in the first sentence (defaults to the name).
+    i: position in the list; rotates the wording so consecutive countries don't read the same."""
+    a, d, a30 = r["approve"], r["disapprove"], r["approve_30"]
+    pron = "la" if r["president"] in FEMALE else "lo"
+    Pron = pron.capitalize()
+    name = label or r["president"]
+    chg = None if a30 is None else a - a30
+    A = P.pct(a)
+    if chg is None:
+        s = f"{name} promedia {A} de aprobación."
+    elif abs(chg) < 1:
+        s = [f"{name} se mantiene en {A} de aprobación, prácticamente igual que hace un mes.",
+             f"{name} sigue en {A} de aprobación, sin cambios de peso en el último mes.",
+             f"{name} promedia {A} de aprobación, estable respecto de hace un mes.",
+             f"{name} conserva {A} de aprobación, casi lo mismo que hace un mes."][i % 4]
+    elif chg >= 3:
+        s = f"{name} sube {pts(chg)} en un mes y llega a {A} de aprobación."
+    elif chg > 0:
+        s = f"{name} mejora levemente: {A} de aprobación, {pts(chg)} más que hace un mes."
+    elif chg <= -3:
+        s = f"{name} cae {pts(-chg)} en un mes y queda en {A} de aprobación."
+    else:
+        s = f"{name} retrocede levemente: {A} de aprobación, {pts(-chg)} menos que hace un mes."
+    if d is not None and a + d <= 102:
+        if d >= 60:
+            s += [f" El rechazo es alto: {P.pct(d)} {pron} desaprueba.",
+                  f" Pesa más el rechazo: {pron} desaprueba el {P.pct(d)}.",
+                  f" La desaprobación llega al {P.pct(d)}."][i % 3]
+        elif d > a:
+            s += [f" {Pron} desaprueba más gente de la que {pron} aprueba: {P.pct(d)}.",
+                  f" La desaprobación ({P.pct(d)}) supera a la aprobación."][i % 2]
+        else:
+            s += f" {Pron} desaprueba el {P.pct(d)}."
+
+    lp = r["last"]
+    firm, fav = poll_source(lp["firm"])
+    press = firm.startswith("una ")
+    what = "de imagen positiva" if fav else "de aprobación"
+    when = P.fdate(lp["date"])
+    gap = lp["approve"] - a if lp.get("approve") is not None else 0
+    if r["n_30"] == 0:
+        src = "citada por la prensa" if press else f"de {firm}"
+        s += f" No hubo encuestas nuevas en el último mes; la más reciente, {src}, es del {when}."
+    elif abs(gap) >= 8:
+        src = "citada por la prensa" if press else f"de {firm}"
+        s += (f" La encuesta más reciente, {src} ({when}), {pron} ubica bastante "
+              f"{'por encima' if gap > 0 else 'por debajo'} del promedio, con {P.pct(lp['approve'])} {what}.")
+    else:
+        tail = (f" y {P.pct(lp['disapprove'])} {'de imagen negativa' if fav else 'de desaprobación'}"
+                if lp.get("disapprove") is not None else "")
+        src = "Una encuesta citada por la prensa" if press else f"{firm}"
+        s += f" {src} ({when}) {'le da' if not fav else 'le mide'} {P.pct(lp['approve'])} {what}{tail}."
+    return s
+
+
+def movers(rows):
+    """Sentence naming the biggest 30-day rise and fall, or '' if nobody moved a full point."""
+    ch = [(r["approve"] - r["approve_30"], r) for r in rows if r.get("approve_30") is not None]
+    if not ch:
+        return ""
+    up, down = max(ch, key=lambda x: x[0]), min(ch, key=lambda x: x[0])
+    bits = []
+    if up[0] >= 1:
+        bits.append(f"la mayor suba del último mes es la de {up[1]['president']} (+{pts(up[0])})")
+    if down[0] <= -1:
+        bits.append(f"la mayor caída, la de {down[1]['president']} (−{pts(-down[0])})")
+    return (" " + "; ".join(bits)[0].upper() + "; ".join(bits)[1:] + ".") if bits else ""
+
+
 PAGES = "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/"
 MONITOR_AR = PAGES + "index.html"
 MONITOR_LATAM = "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html"
@@ -47,6 +165,9 @@ MONITOR_EUROPE = PAGES + "europe.html"
 #   * state the number, the change and nothing else: no methodological caveats, no
 #     rhetorical flourishes ("todavía no tiene dueño", "conviene leerlo como un techo")
 #   * one interpretive sentence is allowed where the data invite it (a technical tie in the runoff)
+#   * country-by-country paragraphs (Latin America, Europe) are worded from the data: the 30-day move
+#     leads, the wording rotates so consecutive countries don't read the same, and the latest poll is
+#     singled out only when it sits 8+ points from the average (country_paragraph)
 #   * close with the link to the monitor and "F.M.O., <fecha>"
 
 
@@ -114,7 +235,7 @@ def argentina(today, state):
                    f"Simula {FS['n_sims']:,}".replace(",", ".") + " veces la elección con sus dos vueltas: "
                    f"Milei gana en primera vuelta en el {P.pct(100 * L0['p_first_round_win'])} de los casos y hay "
                    f"ballotage en el {P.pct(100 * L0['p_runoff'])}"
-                   + (f", que gana en el {P.pct(100 * L0['p_win_runoff_if_held'])} de esos casos"
+                   + (f"; de esos ballotages, gana el {P.pct(100 * L0['p_win_runoff_if_held'])}"
                       if L0.get("p_win_runoff_if_held") is not None else "")
                    + f". Si LLA y el PRO compitieran juntos, su chance "
                    f"subiría a {P.pct(100 * L0['p_alliance'])}.")
@@ -137,15 +258,22 @@ def argentina(today, state):
 
     w("## La aprobación de Milei")
     w("")
+    move = a_now - a_30 if a_30 is not None else None
+    if move is None:
+        then = ""
+    elif abs(move) < 1:
+        then = f" Hace un mes estaba en {P.pct(a_30, 1)}: prácticamente sin cambios."
+    else:
+        then = (f" Hace un mes estaba en {P.pct(a_30, 1)}: {'sube' if move > 0 else 'baja'} "
+                f"{P.num(abs(move), 1)} puntos.")
     w(f"El promedio ubica la aprobación de la gestión en {P.pct(a_now, 1)} y la desaprobación en "
-      f"{P.pct(d_now, 1)}, un saldo neto de {P.num(a_now - d_now, 1)} puntos. Hace un mes la aprobación era "
-      f"{P.pct(a_30, 1)}: la serie está {trend_word(a_now - a_30 if a_30 is not None else None)}.")
+      f"{P.pct(d_now, 1)}, un saldo neto de {P.num(a_now - d_now, 1)} puntos.{then}")
     w("")
     w(embed("ar-approval", state))
     w("")
     if new_polls:
-        lst = "; ".join(f"{p['firm']} ({P.pct(p['approve'])}"
-                        + (f"/{P.pct(p['disapprove'])}" if p.get("disapprove") is not None else "") + ")"
+        lst = "; ".join(f"{poll_source(p['firm'])[0]} ({P.pct(p['approve'])} aprueba"
+                        + (f", {P.pct(p['disapprove'])} desaprueba" if p.get("disapprove") is not None else "") + ")"
                         for p in new_polls[-6:])
         n = len(new_polls)
         w(f"{'Entró 1 encuesta' if n == 1 else f'Entraron {n} encuestas'} en los últimos 30 días: {lst}.")
@@ -155,10 +283,10 @@ def argentina(today, state):
     w("")
     gap = m_now - k_now
     txt = (f"En un ballotage hipotético el promedio da {P.pct(m_now, 1)} a {P.pct(k_now, 1)}, una diferencia de "
-           f"{P.num(abs(gap), 1)} puntos. Hace un mes era {P.pct(m_30, 1)} a {P.pct(k_30, 1)}.")
+           f"{P.num(abs(gap), 1)} puntos. " + ("No cambió en el último mes." if (m_30, k_30) == (m_now, k_now)
+           else f"Hace un mes era {P.pct(m_30, 1)} a {P.pct(k_30, 1)}."))
     if abs(gap) < 3:
-        txt += (" Con una brecha de este tamaño, la diferencia entre el oficialismo y la oposición está en un "
-                "empate técnico.")
+        txt += " Es un empate técnico."
     w(txt)
     w("")
     w(embed("ar-runoff", state))
@@ -201,19 +329,27 @@ def argentina(today, state):
     others = {k: v for k, v in at_m.items() if k != "Milei"}
     above = sorted(k for k, v in others.items() if v > at_m.get("Milei", 0))
     below = sorted(set(others) - set(above))
-    w(f"Comparado con sus antecesores en el mismo mes de gestión (el {maxm}), Milei está en "
-      f"{P.num(at_m.get('Milei'))}: por encima de {', '.join(below) or 'ninguno'} y por debajo de "
-      f"{', '.join(above) or 'ninguno'}.")
+    if below and above:
+        rel = f"por encima de {ylist(below)}, y por debajo de {ylist(above)}"
+    elif below:
+        rel = f"por encima de todos sus antecesores ({ylist(below)})"
+    else:
+        rel = f"por debajo de todos sus antecesores ({ylist(above)})"
+    w(f"En su mes {maxm} de gestión, Milei está en {P.num(at_m.get('Milei'))}: {rel} en el mismo punto de "
+      f"sus mandatos.")
     w("")
     w(embed("ar-icg-pres", state))
     w("")
     alliance = esv("Alianza LLA+PRO")
     refs = [x for x in (alliance, a_now) if x is not None]
     if refs and all(abs(reg["fitted"] - x) <= 4 for x in refs):
-        cmp = ("Números similares a lo que muestra el agregado de intención de voto por espacio (LLA+PRO) "
-               "y la aprobación presidencial.")
+        cmp = ("Son números parecidos a los del bloque LLA+PRO en la intención de voto y a la aprobación "
+               "presidencial.")
     elif refs and all(reg["fitted"] > x for x in refs):
-        cmp = (f"Por encima de lo que muestran el agregado LLA+PRO ({P.pct(alliance, 1)}) y la aprobación "
+        cmp = (f"Es más de lo que hoy muestran el bloque LLA+PRO ({P.pct(alliance, 1)}) y la aprobación "
+               f"presidencial ({P.pct(a_now, 1)}).")
+    elif refs and all(reg["fitted"] < x for x in refs):
+        cmp = (f"Es menos de lo que hoy muestran el bloque LLA+PRO ({P.pct(alliance, 1)}) y la aprobación "
                f"presidencial ({P.pct(a_now, 1)}).")
     else:
         cmp = (f"Para comparar, el agregado LLA+PRO está en {P.pct(alliance, 1)} y la aprobación presidencial "
@@ -234,8 +370,7 @@ def argentina(today, state):
             pts = c["points"]
             old = P.at([p[0] for p in pts], [p[1] for p in pts], t30)
             bits.append(f"{c['name']} {P.pct(pts[-1][1])} ({P.delta(pts[-1][1], old, 0)})")
-        w("En Polymarket: " + "; ".join(bits) + ". Es un mercado chico, así que los saltos de un día dicen "
-          "poco; importa la tendencia.")
+        w("En Polymarket, la probabilidad de ganar en 2027 (y su cambio en 30 días): " + "; ".join(bits) + ".")
         w("")
         w(embed("ar-polymarket", state))
         w("")
@@ -251,8 +386,8 @@ def argentina(today, state):
         w("")
         w(f"En el ranking de CB de {str(gmonth).lower().replace(' 20', ' de 20')}, la imagen positiva promedio de los "
           f"{len(govs)} gobernadores es {P.pct(avg, 1)} ({P.delta(avg, pavg)}). Arriba están " +
-          ", ".join(f"{g['gov']} ({g['prov']}, {P.pct(g['pos'], 1)})" for g in top) + "; abajo, " +
-          ", ".join(f"{g['gov']} ({g['prov']}, {P.pct(g['pos'], 1)})" for g in reversed(bot)) + ".")
+          ylist(f"{g['gov']} ({g['prov']}, {P.pct(g['pos'], 1)})" for g in top) + "; abajo, " +
+          ylist(f"{g['gov']} ({g['prov']}, {P.pct(g['pos'], 1)})" for g in reversed(bot)) + ".")
         w("")
         w(embed("ar-governors", state))
         w("")
@@ -277,15 +412,15 @@ def argentina(today, state):
         ch = sorted(((D[(b, "Milei", q)][0] - D[(a, "Milei", q)][0]), q) for q in provs if (a, "Milei", q) in D)
         fell = sum(1 for d, _ in ch if d < -0.05)
         mlong = lambda m: P.fmonth(m + "-15")
-        ylist = lambda xs: ", ".join(xs[:-1]) + (" y " if len(xs) > 1 else "") + xs[-1] if xs else ""
         w("## Milei, Kicillof y Bullrich en las provincias")
         w("")
-        w(f"CB mide la imagen de los principales dirigentes nacionales en cada provincia. Entre {mlong(a)} y "
-          f"{mlong(b)}, la imagen positiva de Milei bajó en {fell} de los {len(provs)} distritos; en promedio pasó de "
+        w(f"CB mide la imagen de los principales dirigentes nacionales en cada provincia. "
+          f"{month_span(a, b)[0].upper() + month_span(a, b)[1:]}, la imagen positiva de Milei bajó en {fell} de los "
+          f"{len(provs)} distritos; en promedio pasó de "
           f"{P.pct(f['Milei'], 1)} a {P.pct(l['Milei'], 1)}, mientras la de Kicillof se mantuvo cerca de "
           f"{P.pct(l['Kicillof'], 1)}. Las caídas más fuertes de Milei fueron en " +
           ylist([f"{P.PROV_SHORT.get(q, q)} ({P.num(d, 1)} pp)" for d, q in ch[:3]]) + "." +
-          (f" Casi toda esa baja se produjo antes de {mlong(S[1]['month'])}: desde entonces su promedio se movió "
+          (f" Casi toda esa baja se produjo antes de {month_only(S[1]['month'], today)}: desde entonces su promedio se movió "
            f"{P.delta(l['Milei'], S[1]['Milei'])}." if len(S) > 2 and abs(l["Milei"] - S[1]["Milei"]) < 2 else ""))
         w("")
         w(f"![Imagen positiva de Milei, Kicillof y Bullrich, provincia por provincia]({PAGES}post_images/"
@@ -293,8 +428,8 @@ def argentina(today, state):
         w("")
         w(embed("ar-prov-shift", state))
         w("")
-        line = (f"En {mlong(a)} Milei tenía mejor imagen que Kicillof en {f['milei_ahead']} de los {f['n']} distritos; "
-                f"en {mlong(b)}, en {l['milei_ahead']}.")
+        line = (f"En {month_only(a, today)} Milei tenía mejor imagen que Kicillof en {f['milei_ahead']} de los "
+                f"{f['n']} distritos; en {month_only(b, today)}, en {l['milei_ahead']}.")
         if l.get("Bullrich") is not None:
             better = [q for q in provs if (b, "Bullrich", q) in D and D[(b, "Bullrich", q)][0] > D[(b, "Milei", q)][0]]
             line += (f" Patricia Bullrich, medida por primera vez, promedia {P.pct(l['Bullrich'], 1)} y supera a Milei en "
@@ -323,7 +458,8 @@ def latam(today, state):
         pos_ar = next((i + 1 for i, r in enumerate(rows) if r["code"] == "AR"), None)
         w(f"{best['president']} encabeza el ranking con {P.pct(best['approve'])} y {worst['president']} lo "
           f"cierra con {P.pct(worst['approve'])}."
-          + (f" Milei está en el puesto {pos_ar} de {len(rows)}." if pos_ar else ""))
+          + (f" Milei está en el puesto {pos_ar} de {len(rows)}." if pos_ar else "")
+          + movers([r for r in rows if r["code"] != "AR"]))
         w("")
     _, FL = P.forecast_latam()
     if FL and FL.get("forecasts"):
@@ -341,23 +477,13 @@ def latam(today, state):
         w("")
     w("## País por país")
     w("")
-    for r in rows:
-        if r["code"] == "AR":
-            continue
+    for i, r in enumerate(x for x in rows if x["code"] != "AR"):
         lp = r["last"]
         w(f"### {r['country']}")
         w("")
         w(embed(f"latam-{r['code'].lower()}", state))
         w("")
-        txt = (f"{r['president']} promedia {P.pct(r['approve'])} de aprobación"
-               + (f" y {P.pct(r['disapprove'])} de desaprobación" if r["disapprove"] is not None else "")
-               + (f" ({P.delta(r['approve'], r['approve_30'])} en 30 días)" if r["approve_30"] is not None else "")
-               + f". La última medición es de {lp['firm']} ({P.fdate(lp['date'])}): {P.pct(lp['approve'])}"
-               + (f" aprueba y {P.pct(lp['disapprove'])} desaprueba" if lp.get("disapprove") is not None else "")
-               + ".")
-        if r["n_30"] == 0:
-            txt += " No hubo encuestas nuevas en los últimos 30 días."
-        w(txt)
+        w(country_paragraph(r, i=i))
         w("")
     w(f"Los datos completos, con cada encuesta y su fuente, están en [el monitor]({MONITOR_LATAM}).")
     w("")
@@ -381,28 +507,18 @@ def europe(today, state):
     w("")
     best, worst = rows[0], rows[-1]
     w(f"{best['president']} encabeza el ranking con {P.pct(best['approve'])} y {worst['president']} lo "
-      f"cierra con {P.pct(worst['approve'])}.")
+      f"cierra con {P.pct(worst['approve'])}." + movers(rows))
     w("")
     w("## País por país")
     w("")
-    for r in rows:
-        lp = r["last"]
-        fav = "favourability" in lp["firm"]
-        firm = lp["firm"].replace(" (favourability)", "")
+    for i, r in enumerate(rows):
         w(f"### {r['country']}")
         w("")
         w(embed(f"europe-{r['code'].lower()}", state))
         w("")
-        yes, no = ("tiene imagen favorable", "desfavorable") if fav else ("aprueba", "desaprueba")
-        txt = (f"{r['president']} ({r['office']}) promedia {P.pct(r['approve'])} de aprobación"
-               + (f" y {P.pct(r['disapprove'])} de desaprobación" if r["disapprove"] is not None else "")
-               + (f" ({P.delta(r['approve'], r['approve_30'])} en 30 días)" if r["approve_30"] is not None else "")
-               + f". La última medición es de {firm} ({P.fdate(lp['date'])}): {P.pct(lp['approve'])} {yes}"
-               + (f" y {P.pct(lp['disapprove'])} {no}" if lp.get("disapprove") is not None else "")
-               + ".")
-        if r["n_30"] == 0:
-            txt += " No hubo encuestas nuevas en los últimos 30 días."
-        w(txt)
+        # name the office on first mention: "El canciller Friedrich Merz ..."
+        art = "La" if r["office"].endswith("a") else "El"
+        w(country_paragraph(r, label=f"{art} {r['office']} {r['president']}", i=i))
         w("")
     w(f"Los datos completos, con cada encuesta y su fuente, están en [el monitor]({MONITOR_EUROPE}).")
     w("")
