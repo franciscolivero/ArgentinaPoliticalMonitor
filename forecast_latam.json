@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:54:50Z",
+ "updated": "2026-12-08T20:56:13Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -90,7 +90,7 @@
    "country": "Argentina",
    "president": "Javier Milei",
    "approval": 36.7,
-   "approval_asof": "2026-12-07",
+   "approval_asof": "2026-12-08",
    "next_election": "2027-10-24",
    "date_precision": "exact",
    "president_running": 1,
