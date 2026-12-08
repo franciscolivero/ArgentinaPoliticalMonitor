@@ -9830,50 +9830,6 @@
     }
    }
   },
-  "SK": {
-   "polls": [
-    {
-     "date": "2026-11-24",
-     "firm": "Pollster not named (press)",
-     "approve": 50.0,
-     "disapprove": null,
-     "approx": true,
-     "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEU2R25zcHlFOVNVMHlsNkstQ1hJc2VYaWt1ZEhRdTVzX1J5WHgwbjlONWgyR0NPZHJ4TFJjODZiUGphNm5NeWE4ckh6aWQxNnpMdnpYc0pvQVpxbnZhN083V3l4eDNER3dXNUFFSldOZThRQUxlbXlBd1J5V2VNSEJhMEFPdnI2b0FkVldscWNQRm5lZTFwbU5FZGNUdVhLRDZ4MUdneHB6OF8wWmJPZk9rbFJkcV9yRWloQ0dhZGFvTWk0cDN3Ng?oc=5",
-     "origin": "news"
-    },
-    {
-     "date": "2026-11-29",
-     "firm": "Focus",
-     "approve": null,
-     "disapprove": 52.0,
-     "approx": true,
-     "source": "https://news.refresher.sk/217273-Vacsina-Slovakov-neveri-Ficovmu-vysvetleniu-o-sukromnych-letoch-do-Chorvatska-U-volicov-Smeru-je-to-naopak",
-     "origin": "news"
-    }
-   ],
-   "country": "Slovakia",
-   "leader": "Robert Fico",
-   "office": "Prime minister",
-   "since": "2023-10-25",
-   "avg": {
-    "approve": {
-     "dates": [
-      "2026-11-24"
-     ],
-     "values": [
-      50.0
-     ]
-    },
-    "disapprove": {
-     "dates": [
-      "2026-11-29"
-     ],
-     "values": [
-      52.0
-     ]
-    }
-   }
-  },
   "HR": {
    "polls": [
     {
