@@ -3945,6 +3945,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-05-08",
+     "firm": "Pollster not named (press)",
+     "approve": null,
+     "disapprove": 87.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1dLNkhDM3lUaWlLTVBfTHlpNEFVSk9TSmV3am5mRDEzcHFvNmlMN2JQSVZhZEFZUmJacEgwZDFZNF9BYml4ZVMzVDdtQ0V5Y3J5eHJwLTRCeG5DU3JDWTAwMGhwdWtET2YyZVJJRFdKaEpXd2FUMlJHT19SVzRBdll1RUhmTHY5N0x3?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-05-11",
      "firm": "YouGov",
      "approve": 15,
@@ -4509,23 +4518,23 @@
       75.2,
       76.1,
       76.5,
+      76.6,
       76.5,
-      76.4,
+      76.3,
       76.1,
-      75.8,
-      75.6,
-      75.5,
-      75.8,
-      76.2,
-      77.0,
-      77.9,
-      78.8,
-      79.5,
-      79.8,
-      79.6,
+      75.9,
+      75.9,
+      76.0,
+      76.4,
+      76.9,
+      77.5,
+      78.3,
+      78.9,
       79.2,
-      78.8,
-      78.5,
+      79.2,
+      78.9,
+      78.6,
+      78.4,
       78.5,
       78.8,
       79.3,
@@ -5957,6 +5966,15 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
     },
     {
+     "date": "2026-10-31",
+     "firm": "BiDiMedia",
+     "approve": 39.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://www.secoloditalia.it/2026/11/il-sondaggio-che-gela-la-sinistra-fdi-cresce-e-la-fiducia-in-giorgia-meloni-aumenta-vannacci-ancora-piu-giu-i-dati/",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-03",
      "firm": "EMG",
      "approve": 35.0,
@@ -6312,16 +6330,16 @@
       35.8,
       36.0,
       36.2,
-      36.4,
-      36.7,
-      36.9,
+      36.5,
+      36.8,
       37.0,
-      37.0,
-      37.0,
-      37.1,
       37.2,
       37.3,
-      37.4
+      37.3,
+      37.4,
+      37.4,
+      37.5,
+      37.6
      ]
     },
     "disapprove": {
@@ -9364,6 +9382,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Pitagórica",
+     "approve": 36.0,
+     "disapprove": 59.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
     }
    ],
    "country": "Portugal",
@@ -9445,7 +9472,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-11-30"
+      "2026-12-04",
+      "2026-12-07"
      ],
      "values": [
       26.5,
@@ -9516,11 +9544,12 @@
       23.9,
       23.2,
       22.6,
+      22.2,
+      22.0,
+      22.0,
       22.1,
-      21.8,
-      21.7,
-      21.6,
-      21.6
+      22.5,
+      22.7
      ]
     },
     "disapprove": {
@@ -9597,7 +9626,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-11-30"
+      "2026-12-04",
+      "2026-12-07"
      ],
      "values": [
       41.2,
@@ -9672,7 +9702,8 @@
       60.5,
       59.6,
       58.8,
-      58.5
+      58.1,
+      57.9
      ]
     }
    }
@@ -9879,6 +9910,6 @@
    }
   }
  },
- "updated": "2026-12-07T23:01:38Z",
+ "updated": "2026-12-08T00:47:31Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
