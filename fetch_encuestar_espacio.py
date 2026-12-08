@@ -31,7 +31,7 @@ Usage:
     python fetch_encuestar_espacio.py --out other.json    # write somewhere else (testing)
 """
 
-import re, sys, json, datetime, pathlib
+import re, sys, json, html, datetime, pathlib
 from collections import Counter, defaultdict
 
 SRC_URL = "https://encuestas-argentinas.com/carrera/voto-nacional-espacio/"
@@ -83,6 +83,7 @@ def _variants(text):
 
 def parse_points(text, known_firms=()):
     """Return {space: [(date, firm, value), ...]} from every tooltip string in the page."""
+    import html as _html     # firm names can arrive double-escaped ("D&amp;#39;Alessio")
     series = defaultdict(list)
     raw, stripped = _variants(text)
     raw_hits = POINT_RE.findall(raw)
@@ -98,7 +99,7 @@ def parse_points(text, known_firms=()):
             hits.append((f, space, val, date))
     for firm, space, val, date in hits:
         space = re.sub(r"\s+", " ", space).strip()
-        firm  = re.sub(r"\s+", " ", firm).strip(" ·-–—")
+        firm  = re.sub(r"\s+", " ", _html.unescape(_html.unescape(firm))).strip(" ·-–—")
         if space not in SPACES:
             continue
         try:
@@ -118,14 +119,15 @@ def parse_headline(text):
     return out
 
 
-def smoothed_average(points):
-    """points: list of (date, firm, value). Returns {dates, values} on a weekly grid."""
+def smoothed_average(points, start=None, end=None):
+    """points: list of (date, firm, value). Returns {dates, values} on a weekly grid from start to
+    end (default: the first and last poll), so every space can share one grid."""
     import numpy as np
     pts = sorted(points, key=lambda p: p[0])
     if len(pts) < 2:
         return {"dates": [], "values": []}
-    d0 = datetime.date.fromisoformat(pts[0][0])
-    d1 = datetime.date.fromisoformat(pts[-1][0])
+    d0 = datetime.date.fromisoformat(start or pts[0][0])
+    d1 = datetime.date.fromisoformat(end or pts[-1][0])
     xs = np.array([(datetime.date.fromisoformat(p[0]) - d0).days for p in pts], float)
     ys = np.array([p[2] for p in pts], float)
     grid, d = [], d0
@@ -145,13 +147,18 @@ def smoothed_average(points):
 
 
 def build(series, headline):
-    """Assemble the espacio_history.json payload from parsed per-space points."""
-    spaces_out = {}
+    """Assemble the espacio_history.json payload from parsed per-space points.
+
+    Every space is averaged on one shared weekly grid. The alliance line is the day-by-day SUM of
+    the LLA and PRO averages, as the dashboard says: averaging the aggregator's per-poll alliance
+    figures instead would use a different set of polls (only those that report PRO separately)
+    and no longer equal LLA + PRO."""
+    uniqs = {}
     for space in SPACES:
         pts = series.get(space, [])
         if not pts:
             continue
-        # de-dupe on (firm, date), keep last
+        # de-dupe on (firm, date), keep first
         seen, uniq = set(), []
         for date, firm, v in pts:
             key = (firm.lower(), date)
@@ -159,10 +166,20 @@ def build(series, headline):
                 continue
             seen.add(key); uniq.append((date, firm, v))
         uniq.sort(key=lambda p: p[0])
-        spaces_out[space] = {
-            "polls": [{"date": d, "firm": f, "value": v} for d, f, v in uniq],
-            "avg": smoothed_average(uniq),
-        }
+        uniqs[space] = uniq
+    if not uniqs:
+        return None
+    start = min(u[0][0] for u in uniqs.values())
+    end = max(u[-1][0] for u in uniqs.values())
+    spaces_out = {space: {"polls": [{"date": d, "firm": f, "value": v} for d, f, v in uniq],
+                          "avg": smoothed_average(uniq, start, end)}
+                  for space, uniq in uniqs.items()}
+    lla, pro = spaces_out.get("La Libertad Avanza"), spaces_out.get("PRO")
+    if lla and pro and lla["avg"]["dates"] == pro["avg"]["dates"]:
+        alliance = spaces_out.setdefault(ALLIANCE, {"polls": []})
+        alliance["avg"] = {"dates": lla["avg"]["dates"],
+                           "values": [round(a + b, 1) for a, b in
+                                      zip(lla["avg"]["values"], pro["avg"]["values"])]}
     return {
         "updated": datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z"),
         "source": SRC_URL,
@@ -221,8 +238,10 @@ def main():
         for space, blk in (prev.get("spaces") or {}).items():
             seen = {(f.lower(), d) for d, f, _ in series.get(space, [])}
             for p in blk.get("polls", []):
-                if (p["firm"].lower(), p["date"]) not in seen:
-                    series[space].append((p["date"], p["firm"], p["value"]))
+                firm = html.unescape(html.unescape(p["firm"]))
+                if (firm.lower(), p["date"]) not in seen:
+                    seen.add((firm.lower(), p["date"]))
+                    series[space].append((p["date"], firm, p["value"]))
     except (OSError, ValueError, KeyError):
         pass
 
