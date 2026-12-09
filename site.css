@@ -5,7 +5,7 @@
   --ground:#F3F6F9;
   --ink:#0F2238;
   --muted:#5B6B7C;
-  --faint:#8C99A7;
+  --faint:#6E7C8A;
   --rule:#DDE3EA;
   --celeste:#75AADB;
   --celeste-deep:#2F6FA8;
@@ -44,6 +44,13 @@ a:focus-visible, button:focus-visible{outline:2px solid var(--celeste-deep); out
 .nav-group a.out::after{content:" ↗"; color:var(--faint); font-size:12px}
 .rail-foot{margin-top:auto; font-size:12.5px; color:var(--muted); line-height:1.45}
 
+/* ---------- language switch (ES | EN) ---------- */
+.lang-switch{display:inline-flex; align-items:center; gap:2px; align-self:flex-start; font-size:12.5px; font-weight:600; color:var(--muted); white-space:nowrap}
+.lang-switch a{display:inline-block; padding:4px 7px; border-radius:4px; color:var(--muted); text-decoration:none; letter-spacing:.04em}
+.lang-switch a:hover{color:var(--celeste-deep)}
+.lang-switch a[aria-current="true"]{color:var(--ink); background:#fff; box-shadow:inset 0 0 0 1px var(--rule)}
+.lang-switch span{color:var(--rule)}
+
 main{padding:0 clamp(16px,5vw,64px) 80px; max-width:1040px}
 
 /* ---------- hero ---------- */
@@ -57,6 +64,19 @@ main{padding:0 clamp(16px,5vw,64px) 80px; max-width:1040px}
 .count{display:flex; align-items:baseline; gap:12px; margin-top:28px}
 .count .num{font-stretch:62%; font-weight:700; font-size:44px; line-height:1; color:var(--celeste-deep)}
 .count .lbl{font-size:15px; color:var(--muted)}
+
+/* ---------- hero KPI: chance Milei wins (index) ---------- */
+.kpi{display:flex; align-items:center; flex-wrap:wrap; gap:6px 18px; margin-top:26px}
+.kpi-num{font-stretch:62%; font-weight:800; font-size:64px; line-height:1; color:var(--celeste-deep); letter-spacing:-.01em; min-width:2ch}
+.kpi-txt{display:flex; flex-direction:column; gap:3px; max-width:34ch}
+.kpi-lbl{font-size:16px; font-weight:600; color:var(--ink); line-height:1.3}
+.kpi-meta{font-size:13.5px; color:var(--muted); line-height:1.4}
+.kpi-delta{font-weight:600}
+.kpi-delta.up{color:#1E6E47} .kpi-delta.down{color:#A63A30}
+.hero-upd{display:none; margin:14px 0 0; font-size:13.5px; color:var(--muted)}
+.fc-cta{margin:10px 0 0; font-size:14.5px; font-weight:600}
+.fc-cta a{text-decoration:none}
+.fc-cta a:hover{text-decoration:underline}
 
 /* ---------- chart blocks ---------- */
 .block{padding:44px 0 8px; border-bottom:1px solid var(--rule); scroll-margin-top:12px}
@@ -94,6 +114,13 @@ main{padding:0 clamp(16px,5vw,64px) 80px; max-width:1040px}
   .hero .stand{font-size:17px}
   .block{padding-top:34px; scroll-margin-top:58px}
   .block h2{font-size:19px}
+  .rail .lang-switch{align-self:center}
+  .hero-upd{display:block}
+}
+@media (max-width:600px){
+  .hero h1{font-size:40px; line-height:.95}
+  .kpi{margin-top:20px}
+  .kpi-num{font-size:52px}
 }
 
 /* forecast summary line */
