@@ -9,68 +9,135 @@
      and posts its height to the parent page so the iframe can resize itself.
    - Deep links: page.html#<section-id> briefly highlights that section.
 
-   All user-facing text is in STR, so the page can be translated in one place. */
+   All user-facing text is in STRS (Spanish and English); window.LANG from i18n.js picks one.
+   Every link it builds carries ?lang= so a shared chart opens in the sharer's language. */
 (function(){
   'use strict';
 
   // ------------------------------------------------------------------ strings
-  var STR = {
-    locale: 'en-US',
-    siteName: 'Argentina 2027 Monitor',
-    siteLong: 'Argentina 2027 Political Monitor',
-    siteHost: 'franciscolivero.github.io/ArgentinaPoliticalMonitor',
-    author: 'Francisco M. Olivero',
-    authorApa: 'Olivero, F. M.',
-    newsletter: 'La Gente Pide',
-    license: 'CC BY 4.0',
-    shareLabel: 'Share',
-    shareNative: 'Share…',
-    x: 'X', whatsapp: 'WhatsApp', linkedin: 'LinkedIn', telegram: 'Telegram', email: 'Email',
-    copyLink: 'Copy link', linkCopied: 'Link copied',
-    copyPrompt: 'Copy this:',
-    more: 'More',
-    moreLabel: 'More options for this chart',
-    pngX: 'Download image for X (1200×675)',
-    pngSquare: 'Download square image (1080×1080)',
-    pngWorking: 'Preparing image…',
-    pngFailed: 'Could not create the image. Try again after the chart loads.',
-    data: 'Download data',
-    embed: 'Embed this chart',
-    cite: 'Cite this chart',
-    close: 'Close',
-    copy: 'Copy', copied: 'Copied',
-    embedTitle: 'Embed this chart',
-    embedHelp: 'Paste this code into your site or CMS (HTML block). The chart stays up to date and resizes itself. Please keep the credit line.',
-    citeTitle: 'Cite this chart',
-    citeApa: 'APA',
-    citePlain: 'For news stories',
-    citeHelp: 'Data and charts are free to reuse under CC BY 4.0 with credit to the monitor and the newsletter La Gente Pide.',
-    via: 'via',
-    latest: 'latest',
-    top: 'top',
-    approve: 'approve', disapprove: 'disapprove',
-    pts: ' pts',
-    modelEstimate: 'model estimate',
-    milei: 'Milei',
-    apaType: 'Data set and chart',
-    retrieved: function(d, url){ return 'Retrieved ' + d + ', from ' + url; },
-    plainCite: function(title, d, url){
-      return 'Source: ' + STR.siteName + ' (Francisco M. Olivero, newsletter La Gente Pide), "' + title + '", ' + url + ', accessed ' + d + '.';
+  // Both languages; window.LANG (set by i18n.js) picks one, English if it is missing.
+  var STRS = {
+    en: {
+      locale: 'en-US',
+      siteName: 'Argentina 2027 Monitor',
+      siteLong: 'Argentina 2027 Political Monitor',
+      siteHost: 'franciscolivero.github.io/ArgentinaPoliticalMonitor',
+      author: 'Francisco M. Olivero',
+      authorApa: 'Olivero, F. M.',
+      newsletter: 'La Gente Pide',
+      license: 'CC BY 4.0',
+      shareLabel: 'Share',
+      shareNative: 'Share…',
+      x: 'X', whatsapp: 'WhatsApp', linkedin: 'LinkedIn', telegram: 'Telegram', email: 'Email',
+      copyLink: 'Copy link', linkCopied: 'Link copied',
+      copyPrompt: 'Copy this:',
+      more: 'More',
+      moreLabel: 'More options for this chart',
+      pngX: 'Download image for X (1200×675)',
+      pngSquare: 'Download square image (1080×1080)',
+      pngWorking: 'Preparing image…',
+      pngFailed: 'Could not create the image. Try again after the chart loads.',
+      data: 'Download data',
+      embed: 'Embed this chart',
+      cite: 'Cite this chart',
+      close: 'Close',
+      copy: 'Copy', copied: 'Copied',
+      embedTitle: 'Embed this chart',
+      embedHelp: 'Paste this code into your site or CMS (HTML block). The chart stays up to date and resizes itself. Please keep the credit line.',
+      embedSource: 'Source:', embedBy: 'by',
+      citeTitle: 'Cite this chart',
+      citeApa: 'APA',
+      citePlain: 'For news stories',
+      citeHelp: 'Data and charts are free to reuse under CC BY 4.0 with credit to the monitor and the newsletter La Gente Pide.',
+      via: 'via',
+      latest: 'latest',
+      top: 'top',
+      approve: 'approve', disapprove: 'disapprove',
+      pts: ' pts',
+      modelEstimate: 'model estimate',
+      milei: 'Milei',
+      apaType: 'Data set and chart',
+      countryTitle: function(country, leader){ return country + ': ' + leader + ' approval'; },
+      retrieved: function(d, url){ return 'Retrieved ' + d + ', from ' + url; },
+      plainCite: function(title, d, url){
+        return 'Source: ' + STR.siteName + ' (Francisco M. Olivero, newsletter La Gente Pide), "' + title + '", ' + url + ', accessed ' + d + '.';
+      },
+      shareText: function(title, headline){
+        return title + (headline ? ' (' + headline + ')' : '') + ' | ' + STR.siteName;
+      },
+      imgFooter1: 'Argentina 2027 Monitor · franciscolivero.github.io/ArgentinaPoliticalMonitor · Newsletter: La Gente Pide',
+      imgFooter2: function(d){ return 'By Francisco M. Olivero · ' + d + ' · Free to share with credit (CC BY 4.0)'; },
+      creditMonitor: 'Argentina 2027 Monitor',
+      creditSeeFull: 'See full monitor ↗',
+      embedMissing: 'This chart is not available. Open the monitor',
+      nlTitle: 'Get the monitor in your inbox',
+      nlText: 'Every week: the 2027 forecast, the new polls and what moved, in one short email from <b>La Gente Pide</b>. Free.',
+      nlFrameTitle: 'Subscribe to La Gente Pide',
+      nlAlt: 'Or subscribe on Substack',
+      nlAria: 'Newsletter'
     },
-    shareText: function(title, headline){
-      return title + (headline ? ' (' + headline + ')' : '') + ' | ' + STR.siteName;
-    },
-    imgFooter1: 'Argentina 2027 Monitor · franciscolivero.github.io/ArgentinaPoliticalMonitor · Newsletter: La Gente Pide',
-    imgFooter2: function(d){ return 'By Francisco M. Olivero · ' + d + ' · Free to share with credit (CC BY 4.0)'; },
-    creditMonitor: 'Argentina 2027 Monitor',
-    creditSeeFull: 'See full monitor ↗',
-    embedMissing: 'This chart is not available. Open the monitor',
-    nlTitle: 'Get the monitor in your inbox',
-    nlText: 'Every week: the 2027 forecast, the new polls and what moved, in one short email from <b>La Gente Pide</b>. Free.',
-    nlFrameTitle: 'Subscribe to La Gente Pide',
-    nlAlt: 'Or subscribe on Substack',
-    nlAria: 'Newsletter'
+    es: {
+      locale: 'es-AR',
+      siteName: 'Monitor Argentina 2027',
+      siteLong: 'Monitor político Argentina 2027',
+      siteHost: 'franciscolivero.github.io/ArgentinaPoliticalMonitor',
+      author: 'Francisco M. Olivero',
+      authorApa: 'Olivero, F. M.',
+      newsletter: 'La Gente Pide',
+      license: 'CC BY 4.0',
+      shareLabel: 'Compartir',
+      shareNative: 'Compartir…',
+      x: 'X', whatsapp: 'WhatsApp', linkedin: 'LinkedIn', telegram: 'Telegram', email: 'Correo',
+      copyLink: 'Copiar enlace', linkCopied: 'Enlace copiado',
+      copyPrompt: 'Copiá esto:',
+      more: 'Más',
+      moreLabel: 'Más opciones para este gráfico',
+      pngX: 'Descargar imagen para X (1200×675)',
+      pngSquare: 'Descargar imagen cuadrada (1080×1080)',
+      pngWorking: 'Preparando la imagen…',
+      pngFailed: 'No se pudo crear la imagen. Probá de nuevo cuando termine de cargar el gráfico.',
+      data: 'Descargar datos',
+      embed: 'Insertar este gráfico',
+      cite: 'Citar este gráfico',
+      close: 'Cerrar',
+      copy: 'Copiar', copied: 'Copiado',
+      embedTitle: 'Insertar este gráfico',
+      embedHelp: 'Pegá este código en tu sitio o CMS (bloque HTML). El gráfico se mantiene actualizado y ajusta su tamaño solo. Por favor, conservá la línea de crédito.',
+      embedSource: 'Fuente:', embedBy: 'de',
+      citeTitle: 'Citar este gráfico',
+      citeApa: 'APA',
+      citePlain: 'Para notas periodísticas',
+      citeHelp: 'Los datos y los gráficos se pueden reutilizar libremente bajo licencia CC BY 4.0, citando al monitor y al newsletter La Gente Pide.',
+      via: 'vía',
+      latest: 'último dato',
+      top: 'primero',
+      approve: 'aprueba', disapprove: 'desaprueba',
+      pts: ' pts',
+      modelEstimate: 'estimación del modelo',
+      milei: 'Milei',
+      apaType: 'Conjunto de datos y gráfico',
+      countryTitle: function(country, leader){ return country + ': aprobación de ' + leader; },
+      retrieved: function(d, url){ return 'Recuperado el ' + d + ', de ' + url; },
+      plainCite: function(title, d, url){
+        return 'Fuente: ' + STR.siteName + ' (Francisco M. Olivero, newsletter La Gente Pide), "' + title + '", ' + url + ', consultado el ' + d + '.';
+      },
+      shareText: function(title, headline){
+        return title + (headline ? ' (' + headline + ')' : '') + ' | ' + STR.siteName;
+      },
+      imgFooter1: 'Monitor Argentina 2027 · franciscolivero.github.io/ArgentinaPoliticalMonitor · Newsletter: La Gente Pide',
+      imgFooter2: function(d){ return 'Por Francisco M. Olivero · ' + d + ' · Libre para compartir citando la fuente (CC BY 4.0)'; },
+      creditMonitor: 'Monitor Argentina 2027',
+      creditSeeFull: 'Ver el monitor completo ↗',
+      embedMissing: 'Este gráfico no está disponible. Abrí el monitor',
+      nlTitle: 'Recibí el monitor en tu correo',
+      nlText: 'Cada semana: el pronóstico 2027, las encuestas nuevas y qué se movió, en un correo breve de <b>La Gente Pide</b>. Gratis.',
+      nlFrameTitle: 'Suscribite a La Gente Pide',
+      nlAlt: 'O suscribite en Substack',
+      nlAria: 'Newsletter'
+    }
   };
+  var LANG = window.LANG === 'es' ? 'es' : 'en';
+  var STR = STRS[LANG];
 
   // ------------------------------------------------------------------ config
   var SUB = 'https://lagentepide.substack.com';
@@ -78,6 +145,8 @@
   var file = location.pathname.split('/').pop() || 'index.html';
   var page = file.replace(/\.html$/, '') || 'index';
   var pageUrl = page === 'index' ? BASE : BASE + file;
+  // pageUrl + query string that keeps the language: q('embed=x') -> ...?embed=x&lang=es
+  function urlWith(query){ return pageUrl + '?' + (query ? query + '&' : '') + 'lang=' + LANG; }
 
   // Data behind each chart: page -> section id -> file (relative to the site root).
   // Country sections on latam/europe ("c-xx") are resolved by DATA_PATTERN.
@@ -144,7 +213,7 @@
     // share row
     + '.am-share{position:relative; display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; margin:12px 0 0; padding-top:9px; border-top:1px solid #EEF1F5; font-family:Archivo,"Helvetica Neue",Arial,sans-serif; font-size:13px; line-height:1.4; color:#5B6B7C}'
     + '.am-share b{font-weight:600; color:#0F2238}'
-    + '.am-share a,.am-share button{font:inherit; color:#2F6FA8; background:none; border:0; padding:2px 0; cursor:pointer; text-decoration:none; border-radius:2px}'
+    + '.am-share a,.am-share button{font:inherit; color:#2F6FA8; background:none; border:0; padding:6px 4px; cursor:pointer; text-decoration:none; border-radius:2px}'
     + '.am-share a:hover,.am-share button:hover{text-decoration:underline; text-underline-offset:3px}'
     + '.am-share a:focus-visible,.am-share button:focus-visible,.am-panel button:focus-visible,.am-panel textarea:focus-visible{outline:2px solid #2F6FA8; outline-offset:2px}'
     + '.am-share .am-native{color:#fff; background:#2F6FA8; padding:4px 12px; border-radius:999px; font-weight:600}'
@@ -158,7 +227,7 @@
     + '.am-menu [role=menuitem]:hover,.am-menu [role=menuitem]:focus{background:#F3F6F9; text-decoration:none !important; outline:none}'
     + '.am-menu [role=menuitem]:focus-visible{box-shadow:inset 3px 0 0 #75AADB}'
     + '.am-menu hr{border:0; border-top:1px solid #DDE3EA; margin:6px 0}'
-    + '.am-menu small{color:#8C99A7; font-size:12px}'
+    + '.am-menu small{color:#6B7178; font-size:12px}'
     + '.am-status{flex-basis:100%; font-size:12.5px; color:#5B6B7C; min-height:0}'
     + '.am-status:empty{display:none}'
     // panel (embed, cite)
@@ -221,11 +290,11 @@
     var span = h.querySelector('span');
     if(span){
       var lead = clean(h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : '');
-      if(lead) return lead + ': ' + clean(span.textContent).replace(/\s*·.*$/, '') + ' approval';
+      if(lead) return STR.countryTitle(lead, clean(span.textContent).replace(/\s*·.*$/, ''));
     }
     return clean(h.textContent);
   }
-  function sectionUrl(id){ return pageUrl + '#' + id; }
+  function sectionUrl(id){ return urlWith('') + '#' + id; }
   function today(){ return new Date().toLocaleDateString(STR.locale, {year:'numeric', month:'long', day:'numeric'}); }
   function isoDay(){ return new Date().toISOString().slice(0, 10); }
   function copyText(text, onDone, field){
@@ -256,11 +325,11 @@
     cands = cands.filter(function(c){ return c.w === maxW; }).slice(0, 2);
     if(!cands.length) return '';
     var suf = opts.suffix != null ? opts.suffix : ((lay.yaxis && lay.yaxis.ticksuffix) || '');
-    var approval = cands.length === 2 && !cands[0].t.name && opts.title && /approv/i.test(opts.title);
+    var approval = cands.length === 2 && !cands[0].t.name && opts.title && /approv|aprob/i.test(opts.title);
     var parts = cands.map(function(c, i){
       var v = fmtNum(lastNum(c.t.y), suf);
       if(approval) return v + ' ' + (i ? STR.disapprove : STR.approve);
-      var nm = clean(String(c.t.name || '').replace(/<[^>]+>/g, '')).replace(/\s+avg$/i, '');
+      var nm = clean(String(c.t.name || '').replace(/<[^>]+>/g, '')).replace(/\s+(avg|\(promedio\))$/i, '');
       return nm ? nm + ' ' + v : v;
     });
     if(!approval && cands.length === 2 && !cands[0].t.name) parts = parts.slice(0, 1);
@@ -269,6 +338,7 @@
   function fmtNum(v, suffix){
     var s = suffix === '%' || Math.abs(v) >= 20 ? String(Math.round(v)) : (Math.abs(v) < 10 ? v.toFixed(2) : v.toFixed(1));
     if(suffix && suffix !== '%' && Math.abs(v) < 10) s = v.toFixed(1);
+    if(LANG === 'es') s = s.replace('.', ',');
     return s.replace(/^-/, '−') + (suffix || '');
   }
   function headlineOf(sec){
@@ -385,11 +455,11 @@
   // ------------------------------------------------------------------ embed / cite text
   function embedCode(sec){
     var id = sec.id, fid = 'am-' + page + '-' + id;
-    var src = pageUrl + '?embed=' + encodeURIComponent(id);
+    var src = urlWith('embed=' + encodeURIComponent(id));
     var h = Math.max(320, Math.round(sec.getBoundingClientRect().height) - 20);
-    var link = pageUrl + '?utm_source=embed&utm_medium=credit&utm_campaign=' + encodeURIComponent(id) + '#' + id;
+    var link = urlWith('utm_source=embed&utm_medium=credit&utm_campaign=' + encodeURIComponent(id)) + '#' + id;
     return '<iframe id="' + fid + '" src="' + src + '" title="' + esc(titleOf(sec)) + ' | ' + STR.siteName + '" width="100%" height="' + h + '" style="border:0;width:100%;max-width:100%" loading="lazy"></iframe>\n'
-      + '<p style="font:13px/1.4 sans-serif;margin:4px 0 0">' + 'Source: <a href="' + link + '">' + STR.siteName + '</a> by ' + STR.author
+      + '<p style="font:13px/1.4 sans-serif;margin:4px 0 0">' + STR.embedSource + ' <a href="' + link + '">' + STR.siteName + '</a> ' + STR.embedBy + ' ' + STR.author
       + ' · Newsletter: <a href="' + subUrl('embed-' + id, 'embed') + '">' + STR.newsletter + '</a></p>\n'
       + '<script>window.addEventListener("message",function(e){var d=e.data,f=document.getElementById("' + fid + '");'
       + 'if(f&&d&&d.type==="am-embed-height"&&e.source===f.contentWindow)f.style.height=d.height+"px";});<\/script>';
@@ -604,7 +674,7 @@
     }
     var credit = document.createElement('div');
     credit.className = 'am-credit';
-    var back = pageUrl + '?utm_source=embed&utm_medium=iframe&utm_campaign=' + encodeURIComponent(EMBED) + '#' + EMBED;
+    var back = urlWith('utm_source=embed&utm_medium=iframe&utm_campaign=' + encodeURIComponent(EMBED)) + '#' + EMBED;
     credit.innerHTML = '<span><a class="am-brand" href="' + back + '" target="_blank" rel="noopener">' + STR.creditMonitor + '</a> — '
       + '<a href="' + subUrl('embed-' + EMBED, 'embed') + '" target="_blank" rel="noopener">' + STR.newsletter + '</a></span>'
       + '<a href="' + back + '" target="_blank" rel="noopener">' + STR.creditSeeFull + '</a>';
@@ -630,7 +700,7 @@
     setTimeout(function(){
       if(embedDone) return;
       main.innerHTML = '<p style="padding:20px;font:15px Archivo,Arial,sans-serif">' + STR.embedMissing
-        + ' <a href="' + pageUrl + '" target="_blank" rel="noopener">' + STR.siteName + ' ↗</a></p>';
+        + ' <a href="' + urlWith('') + '" target="_blank" rel="noopener">' + STR.siteName + ' ↗</a></p>';
       document.documentElement.classList.add('am-ready');
       postHeight();
     }, 12000);

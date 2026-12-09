@@ -17,7 +17,7 @@
     category: 'Comments',
     categoryId: 'REPLACE_WITH_CATEGORY_ID',    // looks like "DIC_kwDO..."
     theme: 'light',                            // giscus theme name or https URL of a theme CSS
-    lang: (document.documentElement.lang || 'en').slice(0, 2),  // giscus UI language
+    lang: window.LANG === 'es' ? 'es' : 'en',  // giscus UI language, follows the site language (i18n.js)
     reactions: true,
     inputPosition: 'top',
     // Optional: URL of a GitHub Discussions poll for "who wins 2027". Empty = link to Discussions.
@@ -30,47 +30,92 @@
 
   // ===================== STR: every user-facing string =====================
   // {name} placeholders are filled in by fmt(). Translate the values, keep the keys.
-  var STR = {
-    discussChart: 'Discuss this chart',
-    hideDiscussion: 'Hide discussion',
-    loading: 'Loading comments…',
-    commentsNote: 'Comments use a free GitHub account and are public.',
-    fallbackLead: 'Comments are opening soon. Meanwhile:',
-    joinGithub: 'Join the discussion on GitHub',
-    commentSubstack: 'Comment on the latest La Gente Pide post',
-    pageTalkTitle: 'Talk about this page',
-    pageTalkSub: 'Questions, corrections, a poll we missed, a read on what the numbers mean. Say it here.',
-    partTitle: 'Be part of it',
-    partSub: 'This monitor is built in the open. Help it get better.',
-    partPoll: 'Spotted a new poll? Send it',
-    partPollNote: 'pollster, dates, sample and a link',
-    partChart: 'Suggest a chart',
-    partChartNote: 'or a fix, or a data source',
-    partNews: 'Get the weekly email',
-    partNewsNote: 'La Gente Pide, free',
-    predTitle: 'Who do you think wins in 2027?',
-    predSub: 'Make your call. Your pick stays on this device: we do not collect or count votes.',
-    predOptions: { milei: 'Milei', kicillof: 'Kicillof', massa: 'Massa', other: 'Someone else' },
-    predYour: 'Your pick: <b>{pick}</b>.',
-    predModelMilei: 'The model gives Milei <b>{p}%</b> today, so you are <b>{side}</b> it.',
-    predModelOther: 'The model gives Milei <b>{p}%</b> today, which leaves <b>{q}%</b> for any rival.',
-    predWith: 'with',
-    predAgainst: 'against',
-    predModelSource: '{model}, {date}.',
-    predModelSim: 'Simulation model',
-    predModelBlend: 'Blend model',
-    predNoModel: 'The model’s current estimate is in the chart above.',
-    predShareLead: 'Share your call:',
-    predShareTextMilei: 'I think Milei wins 2027. The model says {p}%. What do you think?',
-    predShareTextOther: 'I think {pick} wins 2027. The model gives Milei {p}%. What do you think?',
-    predShareTextNoModel: 'I think {pick} wins 2027. What do you think?',
-    predArgue: 'Argue your case',
-    predPoll: 'Vote in the public poll on GitHub',
-    predChange: 'Change my pick',
-    copyLink: 'Copy text',
-    copied: 'Copied',
-    copyPrompt: 'Copy this:'
+  // Both languages; window.LANG (set by i18n.js) picks one, English if it is missing.
+  var STRS = {
+    en: {
+      discussChart: 'Discuss this chart',
+      hideDiscussion: 'Hide discussion',
+      loading: 'Loading comments…',
+      commentsNote: 'Comments use a free GitHub account and are public.',
+      fallbackLead: 'Comments are opening soon. Meanwhile:',
+      joinGithub: 'Join the discussion on GitHub',
+      commentSubstack: 'Comment on the latest La Gente Pide post',
+      pageTalkTitle: 'Talk about this page',
+      pageTalkSub: 'Questions, corrections, a poll we missed, a read on what the numbers mean. Say it here.',
+      partTitle: 'Be part of it',
+      partSub: 'This monitor is built in the open. Help it get better.',
+      partPoll: 'Spotted a new poll? Send it',
+      partPollNote: 'pollster, dates, sample and a link',
+      partChart: 'Suggest a chart',
+      partChartNote: 'or a fix, or a data source',
+      partNews: 'Get the weekly email',
+      partNewsNote: 'La Gente Pide, free',
+      predTitle: 'Who do you think wins in 2027?',
+      predSub: 'Make your call. Your pick stays on this device: we do not collect or count votes.',
+      predOptions: { milei: 'Milei', kicillof: 'Kicillof', massa: 'Massa', other: 'Someone else' },
+      predYour: 'Your pick: <b>{pick}</b>.',
+      predModelMilei: 'The model gives Milei <b>{p}%</b> today, so you are <b>{side}</b> it.',
+      predModelOther: 'The model gives Milei <b>{p}%</b> today, which leaves <b>{q}%</b> for any rival.',
+      predWith: 'with',
+      predAgainst: 'against',
+      predModelSource: '{model}, {date}.',
+      predModelSim: 'Simulation model',
+      predModelBlend: 'Blend model',
+      predNoModel: 'The model’s current estimate is in the chart above.',
+      predShareLead: 'Share your call:',
+      predShareTextMilei: 'I think Milei wins 2027. The model says {p}%. What do you think?',
+      predShareTextOther: 'I think {pick} wins 2027. The model gives Milei {p}%. What do you think?',
+      predShareTextNoModel: 'I think {pick} wins 2027. What do you think?',
+      predArgue: 'Argue your case',
+      predPoll: 'Vote in the public poll on GitHub',
+      predChange: 'Change my pick',
+      copyLink: 'Copy text',
+      copied: 'Copied',
+      copyPrompt: 'Copy this:'
+    },
+    es: {
+      discussChart: 'Comentá este gráfico',
+      hideDiscussion: 'Ocultar comentarios',
+      loading: 'Cargando comentarios…',
+      commentsNote: 'Para comentar hace falta una cuenta gratuita de GitHub. Los comentarios son públicos.',
+      fallbackLead: 'Los comentarios se habilitan pronto. Mientras tanto:',
+      joinGithub: 'Sumate a la conversación en GitHub',
+      commentSubstack: 'Comentá el último post de La Gente Pide',
+      pageTalkTitle: 'Conversemos sobre esta página',
+      pageTalkSub: 'Preguntas, correcciones, una encuesta que se nos pasó, tu lectura de lo que dicen los números. Decilo acá.',
+      partTitle: 'Sumate',
+      partSub: 'Este monitor se construye a la vista de todos. Ayudanos a mejorarlo.',
+      partPoll: '¿Viste una encuesta nueva? Mandala',
+      partPollNote: 'encuestadora, fechas, muestra y un enlace',
+      partChart: 'Sugerí un gráfico',
+      partChartNote: 'o una corrección, o una fuente de datos',
+      partNews: 'Recibí el correo semanal',
+      partNewsNote: 'La Gente Pide, gratis',
+      predTitle: '¿Quién creés que gana en 2027?',
+      predSub: 'Jugate. Tu elección queda guardada en este dispositivo: no recolectamos ni contamos votos.',
+      predOptions: { milei: 'Milei', kicillof: 'Kicillof', massa: 'Massa', other: 'Otro candidato' },
+      predYour: 'Tu elección: <b>{pick}</b>.',
+      predModelMilei: 'Hoy el modelo le da a Milei un <b>{p}%</b>: <b>{side}</b>.',
+      predModelOther: 'Hoy el modelo le da a Milei un <b>{p}%</b>, lo que deja un <b>{q}%</b> para cualquier rival.',
+      predWith: 'coincidís con el modelo',
+      predAgainst: 'vas contra el modelo',
+      predModelSource: '{model}, {date}.',
+      predModelSim: 'Modelo de simulación',
+      predModelBlend: 'Modelo combinado',
+      predNoModel: 'La estimación actual del modelo está en el gráfico de arriba.',
+      predShareLead: 'Compartí tu pronóstico:',
+      predShareTextMilei: 'Creo que Milei gana en 2027. El modelo dice {p}%. ¿Vos qué pensás?',
+      predShareTextOther: 'Creo que {pick} gana en 2027. El modelo le da a Milei un {p}%. ¿Vos qué pensás?',
+      predShareTextNoModel: 'Creo que {pick} gana en 2027. ¿Vos qué pensás?',
+      predArgue: 'Defendé tu postura',
+      predPoll: 'Votá en la encuesta pública de GitHub',
+      predChange: 'Cambiar mi elección',
+      copyLink: 'Copiar texto',
+      copied: 'Copiado',
+      copyPrompt: 'Copiá esto:'
+    }
   };
+  var STR = STRS[CONFIG.lang] || STRS.en;
   // ============================================================
 
   var file = location.pathname.split('/').pop() || 'index.html';
@@ -105,7 +150,7 @@
     + '.am-disc-btn[aria-expanded="true"] .am-chev{transform:rotate(180deg)}'
     + '.am-disc-panel{margin:10px 0 6px; padding:14px 0 0; border-top:1px solid #DDE3EA}'
     + '.am-disc-panel[hidden]{display:none}'
-    + '.am-note{margin:0 0 8px; font-size:12.5px; color:#8C99A7}'
+    + '.am-note{margin:0 0 8px; font-size:12.5px; color:#6B7178}'
     + '.am-frame{display:block; width:100%; min-height:150px; border:0; color-scheme:light}'
     + '.am-fb{margin:0; font-size:14px; color:#5B6B7C; line-height:1.6}'
     + '.am-fb a{color:#2F6FA8; font-weight:600}'
@@ -132,13 +177,13 @@
     + '.am-pred-out{margin-top:16px; font-size:15px; line-height:1.55; max-width:62ch}'
     + '.am-pred-out[hidden]{display:none}'
     + '.am-pred-out p{margin:0 0 6px}'
-    + '.am-pred-out .am-src{font-size:12.5px; color:#8C99A7}'
+    + '.am-pred-out .am-src{font-size:12.5px; color:#6B7178}'
     + '.am-pred-acts{display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; margin-top:12px; font-size:13px; color:#5B6B7C}'
     + '.am-pred-acts b{font-weight:600}'
     + '.am-pred-acts a,.am-pred-acts button{font:inherit; color:#2F6FA8; background:none; border:0; padding:0; cursor:pointer; text-decoration:none}'
     + '.am-pred-acts a:hover,.am-pred-acts button:hover{text-decoration:underline}'
     + '.am-pred-acts .am-sep{width:1px; height:14px; background:#DDE3EA}'
-    + '.am-pred-acts .am-quiet{color:#8C99A7}';
+    + '.am-pred-acts .am-quiet{color:#6B7178}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   var ICON_CHAT = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>';
@@ -328,7 +373,7 @@
         html += esc(STR.predNoModel) + '</p>';
         text = fmt(STR.predShareTextNoModel, {pick: name});
       }
-      var url = CONFIG.site + '#predict';
+      var url = CONFIG.site + '?lang=' + CONFIG.lang + '#predict';
       var argue = CONFIG.pollUrl
         ? ext(CONFIG.pollUrl, esc(STR.predPoll))
         : (live ? '<button type="button" data-act="argue">' + esc(STR.predArgue) + '</button>' : ext(CONFIG.discussions, esc(STR.predArgue)));

@@ -2,9 +2,11 @@
    Runs a port of the Simulation model (forecast_sim.py) in the browser, plus the Blend model
    (forecast_ar.py) as a second opinion. Every default comes from forecast_sim.json, forecast_ar.json
    and forecast_latam_model.json at load time, so the page follows the daily updates.
-   All user-facing text is in STR below: translate it there. {name} marks a value filled in at run time. */
+   All user-facing text is in STRS below, in Spanish and English; window.LANG (set by i18n.js) picks
+   one, English if it is missing. {name} marks a value filled in at run time. */
 
-var STR = {
+var STRS = {};
+STRS.en = {
   byline: 'Political monitor by Francisco M. Olivero',
   railSubscribe: 'Weekly newsletter',
   railSubscribeNote: 'A weekly update of the monitor in your inbox, free.',
@@ -13,6 +15,8 @@ var STR = {
   navForecast: 'Forecast 2027',
   navScenario: 'Build your scenario',
   navHow: 'How this works',
+  navForecastPage: 'Explore the model',
+  navPollsters: 'Pollster ratings',
   railFoot: 'Official forecast updated',
   h1: 'Build your 2027 scenario',
   stand: 'Change the polls, confidence in the government and the Peronist nominee, and see what the monitor’s forecast model says about <b>Milei’s chance of winning</b>. Then share your take.',
@@ -122,10 +126,132 @@ var STR = {
   loadError: 'The forecast files could not be loaded. Reload the page to try again.'
 };
 
+STRS.es = {
+  byline: 'Monitor político de Francisco M. Olivero',
+  railSubscribe: 'Newsletter semanal',
+  railSubscribeNote: 'Una actualización semanal del monitor en tu correo, gratis.',
+  navRace: 'La carrera',
+  navBack: '← Volver al monitor',
+  navForecast: 'Pronóstico 2027',
+  navScenario: 'Armá tu escenario',
+  navHow: 'Cómo funciona',
+  navForecastPage: 'Explorá el modelo',
+  navPollsters: 'Ranking de encuestadoras',
+  railFoot: 'Pronóstico oficial actualizado el',
+  h1: 'Armá tu escenario 2027',
+  stand: 'Cambiá las encuestas, la confianza en el gobierno y el candidato peronista, y mirá qué dice el modelo de pronóstico del monitor sobre <b>la chance de que gane Milei</b>. Después, compartí tu escenario.',
+
+  presets: {
+    official: 'Pronóstico oficial de hoy',
+    econUp: 'Mejora la economía',
+    econDown: 'Empeora la economía',
+    oppUnites: 'Se une la oposición',
+    rightUnites: 'LLA y PRO juntos',
+    massa: 'Massa es el candidato'
+  },
+  presetNotes: {
+    official: 'Todos los valores tal como están en el pronóstico oficial de hoy.',
+    econUp: 'Confianza en el gobierno (ICG) +0,4, aprobación +5, Milei 2 puntos mejor en las encuestas (margen en el balotaje +4, LLA +2, peronismo −2).',
+    econDown: 'Confianza en el gobierno (ICG) −0,4, aprobación −5, Milei 2 puntos peor en las encuestas (margen en el balotaje −4, LLA −2, peronismo +2).',
+    oppUnites: 'La mitad del voto de primera vuelta de los partidos que no son LLA, peronismo ni PRO ({x} puntos) va al candidato peronista. El balotaje no cambia: el modelo ya supone que el voto anti-Milei se concentra ahí.',
+    rightUnites: 'LLA y PRO van en una misma boleta: el {x}% del PRO se suma a LLA en la primera vuelta, como en el escenario de “boleta conjunta” del modelo.',
+    massa: 'El candidato peronista es Sergio Massa, no Kicillof.'
+  },
+
+  groupRunoff: 'El balotaje',
+  groupFirst: 'La primera vuelta',
+  groupFund: 'La economía',
+  groupBlend: 'Solo el segundo modelo (combinado)',
+
+  ctl: {
+    m: { label: 'Balotaje: ventaja de Milei sobre Kicillof',
+         hint: 'Milei <b>{a}%</b> – Kicillof <b>{b}%</b> del voto entre los dos. Promedio oficial de encuestas: {off}.' },
+    opp: { label: 'Candidato peronista',
+           hint: 'El modelo oficial no sabe quién será: Kicillof en el 60% de los casos; si no, otro peronista. Contra Massa, las encuestas que midieron los dos cruces con la misma muestra ponen a Milei {nom} puntos mejor en el voto entre dos.',
+           options: { mix: 'Indefinido (modelo)', kicillof: 'Kicillof', massa: 'Massa' } },
+    lla: { label: 'Primera vuelta: La Libertad Avanza',
+           hint: 'Porcentaje del voto decidido. Promedio oficial de encuestas: {off}.' },
+    pj: { label: 'Primera vuelta: peronismo',
+          hint: 'Porcentaje del voto decidido. Promedio oficial de encuestas: {off}.' },
+    pro: { label: 'LLA y PRO en una misma boleta',
+           hint: 'Suma el {x}% del PRO a LLA en la primera vuelta. El balotaje no cambia: los votantes del PRO ya apoyan a Milei ahí.',
+           options: { '0': 'Por separado', '1': 'Boleta conjunta' } },
+    icg: { label: 'Confianza en el gobierno (ICG, Di Tella)',
+           hint: 'Escala de 0 a 5. Oficial: {off}. Desde 2005, el voto del oficialismo acompaña al índice: cada +0,1 suma unos {per} puntos al voto esperado de LLA, que el modelo combina con las encuestas.' },
+    appr: { label: 'Aprobación de Milei',
+            hint: 'Promedio de aprobación. Oficial: {off}. Solo mueve el modelo combinado, a través de su modelo latinoamericano de aprobación y reelección.' },
+    pm: { label: 'Precio de Milei en Polymarket',
+          hint: 'Oficial: {off}. Solo mueve el modelo combinado, donde el mercado tiene un peso fijo del 20%.' }
+  },
+
+  resultLabel: 'Chance de que gane Milei en tu escenario',
+  deltaSame: 'igual que el oficial',
+  deltaUp: '+{d} {u} vs. el oficial',
+  deltaDown: '−{d} {u} vs. el oficial',
+  pt: 'punto',
+  pts: 'puntos',
+  official: 'Pronóstico oficial: <b>{p}%</b> (modelo de simulación, {date}).',
+  paths: 'Gana en primera vuelta <b>{a}%</b> · hay balotaje <b>{b}%</b> · gana el balotaje, si lo hay, <b>{c}%</b>',
+  blend: 'El segundo modelo del monitor (combinado) en tu escenario: <b>{p}%</b> (oficial: {o}%).',
+  blendMissing: '',
+  chartRows: ['Oficial', 'Tu escenario'],
+  chartSegs: ['Milei gana en 1.ª vuelta', 'Milei gana el balotaje', 'Milei pierde el balotaje', 'Milei pierde en 1.ª vuelta'],
+
+  share: 'Compartir mi escenario',
+  image: 'Descargar imagen',
+  imageWorking: 'Dibujando…',
+  shareLead: 'Compartir:',
+  copy: 'Copiar enlace',
+  copied: 'Enlace copiado',
+  copyPrompt: 'Copiá este enlace:',
+  shareText: 'En mi escenario, Milei tiene un {p}% de chances de ganar en 2027 (pronóstico oficial: {o}%). Armá el tuyo:',
+  shareTitle: 'Mi escenario 2027',
+
+  ctaTitle: 'Recibí el pronóstico oficial cada semana',
+  ctaText: 'El pronóstico, las encuestas nuevas y qué se movió, en un correo breve de La Gente Pide. Gratis.',
+  ctaButton: 'Suscribite a La Gente Pide',
+
+  mbarLabel: 'Milei',
+  mbarShare: 'Compartir',
+
+  card: {
+    kicker: 'MI ESCENARIO 2027',
+    title: 'Chance de que Milei gane la elección de 2027',
+    official: 'Pronóstico oficial: {o}%  ·  {d}',
+    rows: { m: 'Ventaja en el balotaje vs. Kicillof', opp: 'Candidato peronista', lla: 'Primera vuelta, LLA', pj: 'Primera vuelta, peronismo',
+            pro: 'Boleta LLA + PRO', icg: 'Índice de confianza (ICG)', appr: 'Aprobación (modelo combinado)', pm: 'Polymarket (modelo combinado)' },
+    url: 'franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario',
+    newsletter: 'Newsletter: ',
+    newsletterName: 'La Gente Pide',
+    filename: 'mi-escenario-2027.png'
+  },
+
+  how: '<h2>Cómo funciona</h2>' +
+    '<p>Esta página corre en tu navegador el <b>modelo de simulación</b> del monitor, el pronóstico principal de la <a href="index.html#forecast">página de inicio</a>. Cada vez que movés un valor, repite <b>{n}</b> elecciones simuladas con las reglas argentinas: un candidato gana en primera vuelta con el 45% de los votos válidos, o con el 40% y 10 puntos de ventaja; si no, los dos primeros van al balotaje.</p>' +
+    '<ul>' +
+    '<li><b>Encuestas.</b> Los valores iniciales son los promedios oficiales de encuestas al {date} (sin el sesgo propio de cada encuestadora, ponderados por su calificación y por qué tan recientes son). Acá los reemplazás por los tuyos.</li>' +
+    '<li><b>Confianza en el gobierno.</b> En las once elecciones nacionales de 2005 a 2025, el voto del oficialismo acompaña al ICG de la Di Tella: voto esperado de LLA = {a} + {b} × ICG. Esa expectativa se combina con las encuestas de primera vuelta según su precisión (hoy las encuestas pesan un {w}%), y el desplazamiento se traslada al balotaje.</li>' +
+    '<li><b>Incertidumbre.</b> Los mismos tamaños de error que el modelo oficial, a {days} días de la elección: ±{sdm} puntos en el margen de primera vuelta y ±{sdr} puntos en el balotaje (un desvío estándar, t de Student de colas pesadas), con una correlación de 0,6 entre vueltas.</li>' +
+    '<li><b>El candidato.</b> Por defecto, Kicillof es el candidato peronista en el 60% de las simulaciones. Contra Massa, el porcentaje de Milei en el balotaje es el del cruce con Kicillof más {nom} puntos, con ±{nomsd} puntos de incertidumbre adicional ({npairs} encuestas midieron los dos cruces).</li>' +
+    '<li><b>El modelo combinado</b> (segundo número) promedia, en escala de log-odds, las encuestas de balotaje, un modelo latinoamericano de aprobación y reelección, y Polymarket. Hoy la aprobación lo mueve poco: hay pocas elecciones pasadas parecidas a la situación de Milei, así que esa parte recibe un peso bajo.</li>' +
+    '</ul>' +
+    '<p><b>¿Qué tan fiel es?</b> Con los valores de hoy, esta versión da <b>{raw}%</b> contra el <b>{off}%</b> publicado (combinado: {braw}% contra {boff}%). La diferencia es ruido de simulación y redondeo de los valores en los archivos publicados. La página la corrige desplazando todos los resultados en la misma pequeña cantidad en escala de log-odds, para que el valor por defecto coincida exactamente con el número oficial.</p>' +
+    '<p><b>Qué deja afuera.</b> El tiempo hasta la elección queda fijo en los {days} días de hoy; los promedios de encuestas se fijan directamente, en lugar de sumar encuestas; los partidos que no son LLA ni el peronismo nunca llegan al balotaje, como en el modelo oficial; el modelo combinado ignora la elección del candidato. Los escenarios predefinidos son ilustraciones, no pronósticos: sus cambios exactos se detallan cuando elegís uno.</p>',
+
+  sourcesTitle: 'Fuente',
+  sources: [
+    'El modelo y sus datos: <code>forecast_sim.py</code> y <code>forecast_ar.py</code>, con los resultados diarios <code>forecast_sim.json</code>, <code>forecast_ar.json</code> y <code>forecast_latam_model.json</code>. El método se explica completo en la <a href="index.html#sources">página principal</a>.',
+    'Encuestas: agregador EncuestAR y comunicados de las encuestadoras nacionales. ICG: Universidad Torcuato Di Tella. Mercado: Polymarket.'
+  ],
+  loadError: 'No se pudieron cargar los archivos del pronóstico. Recargá la página para intentar de nuevo.'
+};
+var STR = STRS[window.LANG] || STRS.en;
+
 (function () {
   'use strict';
 
   var PAGE = 'https://franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario.html';
+  var LANGQ = 'lang=' + (window.LANG === 'es' ? 'es' : 'en');   // shared links open in the same language
   var N = 100000;                // simulated elections per update
   // Constants of forecast_sim.py that are not written to forecast_sim.json. MUST match the Python.
   var BLOC_SD = 1.5, ICG_DRIFT_MONTH = 0.172, T_DF = 5;
@@ -133,7 +259,7 @@ var STR = {
     'https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js',
     'https://unpkg.com/plotly.js-dist-min@2.35.2/plotly.min.js'];
   var COL = { m1: '#4B2A9E', m2: '#8E6BE8', o2: '#8FC0E8', o1: '#2A8BD0', ink: '#0F2238', muted: '#5B6B7C', rule: '#DDE3EA' };
-  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var I = window.I18N || null, ES = window.LANG === 'es';
 
   function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k] != null ? o[k] : ''; }); }
   function $(id) { return document.getElementById(id); }
@@ -141,7 +267,10 @@ var STR = {
   function logit(p) { p = clamp(p, 1e-4, 1 - 1e-4); return Math.log(p / (1 - p)); }
   function inv(z) { return 1 / (1 + Math.exp(-z)); }
   function pct(p) { return Math.round(p * 100); }
-  function day(iso) { var p = iso.slice(0, 10).split('-'); return (+p[2]) + ' ' + MONTHS[+p[1] - 1] + ' ' + p[0]; }
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function day(iso) { if (I) return I.day(iso); var p = iso.slice(0, 10).split('-'); return (+p[2]) + ' ' + MONTHS[+p[1] - 1] + ' ' + p[0]; }
+  // v.toFixed(d) with the local decimal mark
+  function fx(v, d) { var t = (+v).toFixed(d); return ES ? t.replace('.', ',') : t; }
 
   // ---------- static text ----------
   [].forEach.call(document.querySelectorAll('[data-s]'), function (el) { el.innerHTML = STR[el.getAttribute('data-s')]; });
@@ -289,23 +418,23 @@ var STR = {
     // ---------- controls ----------
     var CTL = [
       { k: 'm', g: 'groupRunoff', min: -20, max: 20, step: 0.1, btn: 1,
-        show: function (v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + ' pts'; },
-        hint: function (v) { var a = 50 + v / 2; return { a: a.toFixed(1), b: (100 - a).toFixed(1), off: this.show(DEF.m) }; } },
+        show: function (v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + fx(Math.abs(v), 1) + ' pts'; },
+        hint: function (v) { var a = 50 + v / 2; return { a: fx(a, 1), b: fx(100 - a, 1), off: this.show(DEF.m) }; } },
       { k: 'opp', g: 'groupRunoff', seg: ['mix', 'kicillof', 'massa'],
-        hint: function () { return { nom: (NOM.mean >= 0 ? '+' : '') + NOM.mean.toFixed(1) }; } },
-      { k: 'lla', g: 'groupFirst', min: 20, max: 60, step: 0.1, btn: 1, show: function (v) { return v.toFixed(1) + '%'; },
-        hint: function () { return { off: DEF.lla.toFixed(1) + '%' }; } },
-      { k: 'pj', g: 'groupFirst', min: 20, max: 60, step: 0.1, btn: 1, show: function (v) { return v.toFixed(1) + '%'; },
-        hint: function () { return { off: DEF.pj.toFixed(1) + '%' }; } },
-      { k: 'pro', g: 'groupFirst', seg: ['0', '1'], hint: function () { return { x: DEF.proShare.toFixed(1) }; } },
-      { k: 'icg', g: 'groupFund', min: 1, max: 3.2, step: 0.01, btn: 0.1, show: function (v) { return v.toFixed(2); },
-        hint: function () { return { off: DEF.icg.toFixed(2), per: (FB * 0.1).toFixed(1) }; } }
+        hint: function () { return { nom: (NOM.mean >= 0 ? '+' : '') + fx(NOM.mean, 1) }; } },
+      { k: 'lla', g: 'groupFirst', min: 20, max: 60, step: 0.1, btn: 1, show: function (v) { return fx(v, 1) + '%'; },
+        hint: function () { return { off: fx(DEF.lla, 1) + '%' }; } },
+      { k: 'pj', g: 'groupFirst', min: 20, max: 60, step: 0.1, btn: 1, show: function (v) { return fx(v, 1) + '%'; },
+        hint: function () { return { off: fx(DEF.pj, 1) + '%' }; } },
+      { k: 'pro', g: 'groupFirst', seg: ['0', '1'], hint: function () { return { x: fx(DEF.proShare, 1) }; } },
+      { k: 'icg', g: 'groupFund', min: 1, max: 3.2, step: 0.01, btn: 0.1, show: function (v) { return fx(v, 2); },
+        hint: function () { return { off: fx(DEF.icg, 2), per: fx(FB * 0.1, 1) }; } }
     ];
     if (B) CTL.push(
-      { k: 'appr', g: 'groupBlend', min: 20, max: 65, step: 0.1, btn: 1, show: function (v) { return v.toFixed(1) + '%'; },
-        hint: function () { return { off: DEF.appr.toFixed(1) + '%' }; } },
-      { k: 'pm', g: 'groupBlend', min: 2, max: 98, step: 0.5, btn: 2, show: function (v) { return v.toFixed(1) + '¢'; },
-        hint: function () { return { off: DEF.pm.toFixed(1) + '¢' }; } });
+      { k: 'appr', g: 'groupBlend', min: 20, max: 65, step: 0.1, btn: 1, show: function (v) { return fx(v, 1) + '%'; },
+        hint: function () { return { off: fx(DEF.appr, 1) + '%' }; } },
+      { k: 'pm', g: 'groupBlend', min: 2, max: 98, step: 0.5, btn: 2, show: function (v) { return fx(v, 1) + '¢'; },
+        hint: function () { return { off: fx(DEF.pm, 1) + '¢' }; } });
     var BY = {}; CTL.forEach(function (c) { BY[c.k] = c; });
 
     var KEYS = ['m', 'opp', 'lla', 'pj', 'pro', 'icg', 'appr', 'pm'];   // URL parameters
@@ -388,7 +517,7 @@ var STR = {
       });
     }
     function query() {
-      var q = new URLSearchParams();
+      var q = new URLSearchParams(LANGQ);
       KEYS.forEach(function (k) { if (state[k] != null && (BY[k] || k === 'opp' || k === 'pro')) q.set(k, state[k]); });
       return q.toString();
     }
@@ -424,7 +553,7 @@ var STR = {
       [].forEach.call(ph.querySelectorAll('button'), function (b) {
         var on = b.getAttribute('data-p') === presetOn; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
       });
-      $('preset-note').textContent = presetOn ? fmt(STR.presetNotes[presetOn], { x: presetOn === 'rightUnites' ? DEF.proShare.toFixed(1) : (others / 2).toFixed(1) }) : '';
+      $('preset-note').textContent = presetOn ? fmt(STR.presetNotes[presetOn], { x: presetOn === 'rightUnites' ? fx(DEF.proShare, 1) : fx(others / 2, 1) }) : '';
 
       // result
       var r = run(state); last = r;
@@ -455,7 +584,7 @@ var STR = {
           textfont: { family: 'Archivo, sans-serif', size: 13, color: txt[i] },
           hovertemplate: name + ': %{x:.0f}%<extra></extra>' };
       });
-      Plotly.react('chart-paths', data, {
+      var L = {
         barmode: 'stack', bargap: 0.32, paper_bgcolor: 'rgba(0,0,0,0)', plot_bgcolor: 'rgba(0,0,0,0)',
         margin: { l: 102, r: 8, t: 2, b: 2 }, font: { family: 'Archivo, sans-serif', size: 12, color: COL.ink },
         xaxis: { range: [0, 100], visible: false, fixedrange: true },
@@ -463,7 +592,10 @@ var STR = {
         shapes: [{ type: 'line', x0: 50, x1: 50, y0: -0.5, y1: 1.5, line: { color: COL.ink, width: 1, dash: 'dot' } }],
         showlegend: false,
         hoverlabel: { bgcolor: '#fff', bordercolor: COL.rule, font: { family: 'Archivo, sans-serif', size: 13, color: COL.ink } }
-      }, { displayModeBar: false, responsive: true, staticPlot: false });
+      };
+      var CFG = { displayModeBar: false, responsive: true, staticPlot: false };
+      if (I) { L = I.plotLayout(L); CFG = I.plotCfg(CFG); CFG.displayModeBar = false; }
+      Plotly.react('chart-paths', data, L, CFG);
     }
     (function loadPlotly(i) {
       if (window.Plotly) { plotReady = true; if (last) drawChart(last); return; }
@@ -572,12 +704,12 @@ var STR = {
     window.__scenarioCard = drawCard;
 
     // ---------- method box, sources, rail ----------
-    var bRawTxt = bRaw0 == null ? '—' : (bRaw0 * 100).toFixed(1);
+    var bRawTxt = bRaw0 == null ? '—' : fx(bRaw0 * 100, 1);
     $('how-body').innerHTML = fmt(STR.how, {
-      n: N.toLocaleString('en-US'), date: day(Lt.date), a: FA.toFixed(1), b: FB.toFixed(1), w: Math.round(raw0.wPoll * 100),
-      days: days, sdm: raw0.sdM.toFixed(1), sdr: raw0.sdR.toFixed(1), nom: (NOM.mean >= 0 ? '+' : '') + NOM.mean.toFixed(1),
-      nomsd: NOM.sd.toFixed(1), npairs: NOM.n_pairs, raw: (raw0.p * 100).toFixed(1), off: (Lt.p * 100).toFixed(1),
-      braw: bRawTxt, boff: B ? (B.latest.p * 100).toFixed(1) : '—'
+      n: N.toLocaleString(ES ? 'es-AR' : 'en-US'), date: day(Lt.date), a: fx(FA, 1), b: fx(FB, 1), w: Math.round(raw0.wPoll * 100),
+      days: days, sdm: fx(raw0.sdM, 1), sdr: fx(raw0.sdR, 1), nom: (NOM.mean >= 0 ? '+' : '') + fx(NOM.mean, 1),
+      nomsd: fx(NOM.sd, 1), npairs: NOM.n_pairs, raw: fx(raw0.p * 100, 1), off: fx(Lt.p * 100, 1),
+      braw: bRawTxt, boff: B ? fx(B.latest.p * 100, 1) : '—'
     });
     $('sources-list').innerHTML = STR.sources.map(function (s) { return '<li>' + s + '</li>'; }).join('');
     $('updated').textContent = day(S.updated);
