@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0F2238">
 <title>Argentina 2027 — Political Monitor</title>
 <meta name="description" content="Polls, presidential approval, government confidence and prediction markets ahead of Argentina's 2027 general election. By Francisco M. Olivero.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +25,189 @@
 <meta name="twitter:description" content="Polls, presidential approval, government confidence and prediction markets ahead of Argentina's 2027 general election. By Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/index.png">
 <script src="share.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#website",
+   "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/",
+   "name": "Argentina 2027 Monitor",
+   "alternateName": "Argentina 2027 Political Monitor",
+   "description": "Polls, presidential approval, government confidence, prediction markets and a daily forecast ahead of Argentina's 2027 general election.",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "publisher": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author",
+   "name": "Francisco M. Olivero",
+   "url": "https://lagentepide.substack.com",
+   "sameAs": [
+    "https://lagentepide.substack.com"
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#dataset-polls",
+   "name": "Argentina 2027 presidential election polls and averages",
+   "description": "Runoff voting intention (Milei vs. Kicillof and other matchups) and national vote intention by political space in Argentina, compiled from published polls, with a polling average updated daily.",
+   "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#h2h",
+   "keywords": [
+    "Argentina",
+    "2027 election",
+    "polls",
+    "voting intention",
+    "Milei",
+    "Kicillof",
+    "encuestas"
+   ],
+   "temporalCoverage": "2026-03/..",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/charts_data/ar-runoff.csv"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/charts_data/ar-espacio.csv"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/charts_data/ar-alianza.csv"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/runoff_matchups.csv"
+    }
+   ],
+   "creator": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "publisher": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Argentina 2027 Monitor",
+    "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/"
+   },
+   "spatialCoverage": {
+    "@type": "Place",
+    "name": "Argentina"
+   },
+   "creditText": "Argentina 2027 Monitor by Francisco M. Olivero (newsletter La Gente Pide)",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#dataset-approval",
+   "name": "Javier Milei approval rating: polling average",
+   "description": "Approval and disapproval of President Javier Milei's government, a weighted average of published Argentine polls, with the individual polls behind it. Updated daily.",
+   "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#approval",
+   "keywords": [
+    "Argentina",
+    "Javier Milei",
+    "presidential approval",
+    "polls",
+    "aprobación"
+   ],
+   "temporalCoverage": "2025-12/..",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/charts_data/ar-approval.csv"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/approval_polls.csv"
+    }
+   ],
+   "creator": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "publisher": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Argentina 2027 Monitor",
+    "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/"
+   },
+   "spatialCoverage": {
+    "@type": "Place",
+    "name": "Argentina"
+   },
+   "creditText": "Argentina 2027 Monitor by Francisco M. Olivero (newsletter La Gente Pide)",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#dataset-forecast",
+   "name": "Argentina 2027 presidential election forecast",
+   "description": "Daily estimated probability that Javier Milei wins Argentina's 2027 presidential election, from a simulation model built on polls, approval and the government confidence index, compared with Polymarket odds.",
+   "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#forecast",
+   "keywords": [
+    "Argentina",
+    "2027 election",
+    "forecast",
+    "probability",
+    "Milei",
+    "Polymarket"
+   ],
+   "temporalCoverage": "2026-04/..",
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/csv",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/charts_data/ar-forecast.csv"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/forecast_history.json"
+    }
+   ],
+   "creator": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "publisher": {
+    "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Argentina 2027 Monitor",
+    "url": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/"
+   },
+   "spatialCoverage": {
+    "@type": "Place",
+    "name": "Argentina"
+   },
+   "creditText": "Argentina 2027 Monitor by Francisco M. Olivero (newsletter La Gente Pide)",
+   "inLanguage": "en"
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <div class="frame">
