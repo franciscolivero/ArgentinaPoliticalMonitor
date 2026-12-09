@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#191B20">
-<title>Pollster ratings — Argentina 2027 Monitor</title>
-<meta name="description" content="Which Argentine pollsters got recent elections right? Accuracy ratings, misses and a scorecard for every firm. By Francisco M. Olivero.">
+<title data-i18n="pol.title">Ranking de encuestadoras — Monitor Argentina 2027</title>
+<meta name="description" content="¿Qué encuestadoras argentinas acertaron en las últimas elecciones? Calificaciones de precisión, errores y una tabla de puntaje para cada consultora. Por Francisco M. Olivero." data-i18n-attr="content:pol.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
   :root{
     --paper:#F4F5F2; --panel:#FFFFFF; --ink:#191B20; --muted:#666C75;
     --line:#E4E5E0; --line-2:#EEEFEA;
-    --celeste:#3F86CF; --pos:#2E7D54; --neg:#C0473E; --amber:#C2872A; --slate:#33506B;
+    --celeste:#2F6FA8; --pos:#2E7D54; --neg:#C0473E; --amber:#C2872A; --slate:#33506B;
     --shadow:0 1px 2px rgba(20,22,28,.04), 0 8px 24px rgba(20,22,28,.05);
   }
   *{box-sizing:border-box}
@@ -46,7 +46,7 @@
   .legend-inline{display:flex; flex-wrap:wrap; gap:14px; padding:10px 22px 0; font-size:12.5px; color:var(--muted)}
   .swatch{display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:middle}
   .dot{display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; vertical-align:middle}
-  .dot.hollow{background:transparent!important; border:1.5px solid #9CA1A9}
+  .dot.hollow{background:transparent!important; border:1.5px solid #8A9099}
   .chart{padding:8px 10px 6px;}
   .ledger{display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px 22px 16px; border-top:1px solid var(--line-2);}
   .chip{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--slate); background:#F1F4F7; border:1px solid #DFE6ED; border-radius:999px; padding:3px 10px;}
@@ -75,21 +75,32 @@
   footer ol{margin:6px 0 0; padding-left:20px; max-width:86ch} footer li{margin:5px 0}
   @media (max-width:640px){ .mast h1{font-size:25px} .card-head{padding:16px 16px 12px} .legend-inline,.ledger,.note{padding-left:16px;padding-right:16px} }
   @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto!important} }
+  .lang-switch{display:inline-flex; align-items:center; gap:2px; flex:0 0 auto; margin-left:8px; font-size:12px; font-weight:600}
+  .lang-switch a{padding:5px 7px !important; margin:0 !important; border:0 !important; border-radius:4px; color:var(--muted)}
+  .lang-switch a[aria-current="true"]{color:var(--ink); background:#fff; box-shadow:inset 0 0 0 1px var(--line)}
+  .lang-switch span{color:var(--line)}
+  .muted-note{color:#6B7178}
 </style>
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/pollsters.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/pollsters.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/pollsters.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/pollsters.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Pollster ratings — Argentina 2027 Monitor">
-<meta property="og:description" content="Which Argentine pollsters got recent elections right? Accuracy ratings, misses and a scorecard for every firm. By Francisco M. Olivero.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Ranking de encuestadoras — Monitor Argentina 2027" data-i18n-attr="content:pol.ogTitle">
+<meta property="og:description" content="¿Qué encuestadoras argentinas acertaron en las últimas elecciones? Calificaciones de precisión, errores y una tabla de puntaje para cada consultora. Por Francisco M. Olivero." data-i18n-attr="content:pol.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/pollsters.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/pollsters.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pollster ratings — Argentina 2027 Monitor">
-<meta name="twitter:description" content="Which Argentine pollsters got recent elections right? Accuracy ratings, misses and a scorecard for every firm. By Francisco M. Olivero.">
+<meta name="twitter:title" content="Ranking de encuestadoras — Monitor Argentina 2027">
+<meta name="twitter:description" content="¿Qué encuestadoras argentinas acertaron en las últimas elecciones? Calificaciones de precisión, errores y una tabla de puntaje para cada consultora. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/pollsters.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="engage.js" defer></script>
 </head>
@@ -97,11 +108,11 @@
 
 <header class="mast">
   <div class="mast-inner">
-    <div class="kicker">Argentina 2027 monitor &nbsp;·&nbsp; polling industry</div>
-    <h1>Pollster ratings — <span>who to believe</span></h1>
+    <div class="kicker" data-i18n-html="pol.kicker">Monitor Argentina 2027 &nbsp;·&nbsp; la industria de las encuestas</div>
+    <h1 data-i18n-html="pol.h1">Ranking de encuestadoras: <span>a quién creerle</span></h1>
     <div class="dateline">
-      <span>Updated: <span class="mono" id="upd">—</span></span>
-      <span>Track record: <span class="mono" id="span">—</span></span>
+      <span><span data-i18n="pol.updated">Actualizado:</span> <span class="mono" id="upd">—</span></span>
+      <span><span data-i18n="pol.track">Historial:</span> <span class="mono" id="span">—</span></span>
       <span id="counts">—</span>
     </div>
   </div>
@@ -109,13 +120,14 @@
 
 <nav class="tabs">
   <div class="tabs-inner">
-    <a href="index.html" class="home">← Back to monitor</a>
-    <a href="#misses" class="active">Industry misses</a>
-    <a href="#ratings">Ratings</a>
-    <a href="#table">Rating table</a>
-    <a href="#scorecard">Scorecard</a>
-    <a href="#method">Method</a>
-    <a class="nl" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=pollsters" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Weekly newsletter</a>
+    <a href="index.html" class="home" data-i18n="c.backMonitorShort">← Volver al monitor</a>
+    <a href="#misses" class="active" data-i18n="pol.tMisses">Errores</a>
+    <a href="#ratings" data-i18n="pol.tRatings">Calificaciones</a>
+    <a href="#table" data-i18n="pol.tTable">Tabla</a>
+    <a href="#scorecard" data-i18n="pol.tScore">Puntaje</a>
+    <a href="#method" data-i18n="pol.tMethod">Método</a>
+    <a class="nl" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=pollsters" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   </div>
 </nav>
 
@@ -123,14 +135,14 @@
   <section id="misses">
     <div class="card">
       <div class="card-head">
-        <div class="eyebrow">Election-eve polls · 2015–2023</div>
-        <h2>The industry misses together, and in the same direction</h2>
-        <p class="sub">Each dot is one firm’s final poll before a national contest: how far its margin between the two eventual leaders was from the real one. Zero is the result. When the dots sit on one side of the line, it was not one bad pollster — the whole market got it wrong at once.</p>
+        <div class="eyebrow" data-i18n="pol.e1">Encuestas de la víspera · 2015–2023</div>
+        <h2 data-i18n="pol.h2a">La industria se equivoca junta, y en la misma dirección</h2>
+        <p class="sub" data-i18n-html="pol.sub1">Cada punto es la última encuesta de una consultora antes de una elección nacional: cuánto se alejó su margen entre los dos que terminaron primeros del margen real. El cero es el resultado. Cuando los puntos quedan de un mismo lado de la línea, no fue una mala encuestadora: todo el mercado se equivocó a la vez.</p>
       </div>
       <div class="legend-inline">
-        <span><span class="dot" style="background:#8A9BAB"></span>One firm’s final poll</span>
-        <span><span class="swatch" style="background:var(--ink);height:3px;width:16px"></span>Industry average</span>
-        <span><span class="swatch" style="background:#F6E6E4"></span>Systemic miss (average off by ≥ <span id="syspts">5</span> pts)</span>
+        <span><span class="dot" style="background:#8A9BAB"></span><span data-i18n="pol.lg1">Última encuesta de una consultora</span></span>
+        <span><span class="swatch" style="background:var(--ink);height:3px;width:16px"></span><span data-i18n="pol.lg2">Promedio de la industria</span></span>
+        <span><span class="swatch" style="background:#F6E6E4"></span><span data-i18n="pol.lg3a">Error sistémico (el promedio erra por ≥</span> <span id="syspts">5</span> pts)</span>
       </div>
       <div class="chart"><div id="chart-miss" style="height:470px"></div></div>
       <div class="ledger" id="ledger-miss"></div>
@@ -140,16 +152,16 @@
   <section id="ratings">
     <div class="card">
       <div class="card-head">
-        <div class="eyebrow">Credit-style rating · firms with 2+ contests</div>
-        <h2>Relative to its peers, how much does each firm miss?</h2>
-        <p class="sub">The score is a firm’s error minus the average error of the other firms polling the same contest, so a year when everyone failed does not sink anyone by itself. Hollow dots are the raw average; filled dots are the rating after shrinking short histories toward the market. Left of zero is better than the market.</p>
+        <div class="eyebrow" data-i18n="pol.e2">Calificación estilo crediticio · consultoras con 2 o más elecciones</div>
+        <h2 data-i18n="pol.h2b">Frente a sus pares, ¿cuánto se equivoca cada consultora?</h2>
+        <p class="sub" data-i18n-html="pol.sub2">El puntaje es el error de una consultora menos el error promedio de las otras que encuestaron la misma elección, así que un año en el que fallaron todos no hunde a nadie por sí solo. Los puntos huecos son el promedio bruto; los puntos llenos son la calificación después de contraer los historiales cortos hacia el mercado. A la izquierda del cero es mejor que el mercado.</p>
       </div>
       <div class="legend-inline">
-        <span><span class="dot" style="background:var(--pos)"></span>A and above</span>
-        <span><span class="dot" style="background:var(--slate)"></span>BBB band (investment grade)</span>
-        <span><span class="dot" style="background:var(--amber)"></span>BB and below (speculative)</span>
-        <span><span class="dot hollow"></span>Raw average before shrinkage</span>
-        <span><b style="color:var(--celeste)">●</b> Name in blue = publishing in 2026</span>
+        <span><span class="dot" style="background:var(--pos)"></span><span data-i18n="pol.lgA">A o superior</span></span>
+        <span><span class="dot" style="background:var(--slate)"></span><span data-i18n="pol.lgB">Banda BBB (grado de inversión)</span></span>
+        <span><span class="dot" style="background:var(--amber)"></span><span data-i18n="pol.lgC">BB o inferior (especulativo)</span></span>
+        <span><span class="dot hollow"></span><span data-i18n="pol.lgD">Promedio bruto antes de la contracción</span></span>
+        <span><b style="color:var(--celeste)">●</b> <span data-i18n="pol.lgE">Nombre en azul = publica en 2026</span></span>
       </div>
       <div class="chart"><div id="chart-rate" style="height:640px"></div></div>
       <div class="ledger" id="ledger-rate"></div>
@@ -159,9 +171,9 @@
   <section id="table">
     <div class="card">
       <div class="card-head">
-        <div class="eyebrow">All rated firms</div>
-        <h2>Rating table</h2>
-        <p class="sub">Weight is what the monitor’s averages use: rated firms average 1.0, and firms with no election-eve track record are left at 1.0. House lean is the firm’s tilt toward (+) or against (−) the Peronist candidate after removing the industry-wide miss. A grade marked “prov.” rests on a single contest.</p>
+        <div class="eyebrow" data-i18n="pol.e3">Todas las consultoras calificadas</div>
+        <h2 data-i18n="pol.tTable">Tabla de calificaciones</h2>
+        <p class="sub" data-i18n-html="pol.sub3">El peso es el que usan los promedios del monitor: las consultoras calificadas promedian 1,0, y las que no tienen historial en la víspera de una elección quedan en 1,0. El sesgo propio es la inclinación de la consultora a favor (+) o en contra (−) del candidato peronista, una vez descontado el error de toda la industria. Una nota marcada “prov.” se basa en una sola elección.</p>
       </div>
       <div class="tbl-wrap"><table class="rt" id="rt"></table></div>
       <div class="note" id="unrated"></div>
@@ -171,9 +183,9 @@
   <section id="scorecard">
     <div class="card">
       <div class="card-head">
-        <div class="eyebrow">Second view · PollsterGraph method</div>
-        <h2>Scorecard: performance, influence, points and grade</h2>
-        <p class="sub">An independent evaluation built the way PollsterGraph builds its global ranking. Each column answers a different question. <b>Performance</b>: how close the firm came in the contests we can score (0–100). <b>Influence</b>: how much polling it has published and how broad its reach is (0–100). <b>Points</b>: the two combined, performance × influence ÷ 100. <b>Grade</b>: where its performance, adjusted for the size of its record, sits against the other firms with enough history. The table is ordered by grade and, within a grade, by points, so no single column explains a firm’s position.</p>
+        <div class="eyebrow" data-i18n="pol.e4">Segunda mirada · método PollsterGraph</div>
+        <h2 data-i18n="pol.h2d">Tabla de puntaje: desempeño, influencia, puntos y nota</h2>
+        <p class="sub" data-i18n-html="pol.sub4">Una evaluación independiente, construida como PollsterGraph arma su ranking global. Cada columna responde una pregunta distinta. <b>Desempeño</b>: qué tan cerca estuvo la consultora en las elecciones que podemos puntuar (0–100). <b>Influencia</b>: cuántas encuestas publicó y qué tan amplio es su alcance (0–100). <b>Puntos</b>: los dos combinados, desempeño × influencia ÷ 100. <b>Nota</b>: dónde se ubica su desempeño, ajustado por el tamaño de su historial, frente a las demás consultoras con historial suficiente. La tabla está ordenada por nota y, dentro de cada nota, por puntos, así que ninguna columna sola explica la posición de una consultora.</p>
       </div>
       <div class="legend-inline" id="sg-legend"></div>
       <div class="tbl-wrap"><table class="rt" id="sg"></table></div>
@@ -182,27 +194,27 @@
   </section>
 
   <footer id="method">
-    <h3>Method</h3>
-    <ol>
-      <li><b>Polls.</b> For each national contest (PASO, general, runoff) and, since November 2026, three provincial ones (Buenos Aires province governor 2023, Buenos Aires City mayor 2023 and the 2025 Buenos Aires province legislative election), the last poll each firm published with fieldwork ending within <span id="m-win">28</span> days of the vote. Compiled from the Spanish- and English-language Wikipedia poll tables, which cite the original releases. Some 2015 and 2019 entries carry publication rather than fieldwork dates.</li>
-      <li><b>Comparable shares.</b> Poll and result are both re-expressed as shares of the major candidates only (three in first rounds, two in runoffs), which removes undecided, blank and minor-candidate columns that firms report inconsistently.</li>
-      <li><b>Error.</b> Error on the margin between the candidates who actually finished first and second. Negative means the firm underestimated the winner’s lead.</li>
-      <li><b>Relative error.</b> Each poll’s absolute error minus the average absolute error of the other firms in the same contest.</li>
-      <li><b>Shrinkage.</b> A firm’s score is its average relative error multiplied by n / (n + k), with k = <span id="m-k">—</span> estimated from the data (how noisy one contest is versus how much firms genuinely differ). One lucky contest cannot buy a top grade.</li>
-      <li><b>Grade and outlook.</b> AAA ≤ −3 pts, AA ≤ −2, A ≤ −1, BBB+ ≤ −0.33, BBB ≤ +0.33, BBB− ≤ +1, BB ≤ +2, B ≤ +3.5, CCC above. Outlook is the direction the most recent contest moved the score.</li>
-      <li><b>Weight.</b> Proportional to (market error ÷ firm’s expected error)², rescaled to average 1.0 and bounded between 0.5 and 1.6. The approval average on the main monitor uses these weights.</li>
+    <h3 data-i18n="pol.tMethod">Método</h3>
+    <ol data-i18n-html="pol.ol1">
+      <li><b>Encuestas.</b> Para cada elección nacional (PASO, generales, balotaje) y, desde noviembre de 2026, tres provinciales (gobernador de la provincia de Buenos Aires 2023, jefe de gobierno de la Ciudad de Buenos Aires 2023 y la elección legislativa bonaerense de 2025), la última encuesta que publicó cada consultora con trabajo de campo terminado dentro de los <span id="m-win">28</span> días previos a la votación. Recopiladas de las tablas de encuestas de Wikipedia en español y en inglés, que citan los comunicados originales. Algunas entradas de 2015 y 2019 llevan la fecha de publicación y no la del trabajo de campo.</li>
+      <li><b>Porcentajes comparables.</b> La encuesta y el resultado se expresan como porcentajes de los candidatos principales únicamente (tres en las primeras vueltas, dos en los balotajes), lo que elimina las columnas de indecisos, votos en blanco y candidatos menores, que las consultoras informan de manera dispar.</li>
+      <li><b>Error.</b> Error en el margen entre los candidatos que efectivamente terminaron primero y segundo. Negativo significa que la consultora subestimó la ventaja del ganador.</li>
+      <li><b>Error relativo.</b> El error absoluto de cada encuesta menos el error absoluto promedio de las demás consultoras en la misma elección.</li>
+      <li><b>Contracción.</b> El puntaje de una consultora es su error relativo promedio multiplicado por n / (n + k), con k = <span id="m-k">—</span> estimado a partir de los datos (cuánto ruido tiene una elección frente a cuánto difieren de verdad las consultoras). Una sola elección afortunada no alcanza para comprar una nota máxima.</li>
+      <li><b>Nota y perspectiva.</b> AAA ≤ −3 pts, AA ≤ −2, A ≤ −1, BBB+ ≤ −0,33, BBB ≤ +0,33, BBB− ≤ +1, BB ≤ +2, B ≤ +3,5, CCC por encima. La perspectiva es la dirección en que la elección más reciente movió el puntaje.</li>
+      <li><b>Peso.</b> Proporcional a (error del mercado ÷ error esperado de la consultora)², reescalado para promediar 1,0 y acotado entre 0,5 y 1,6. El promedio de aprobación del monitor principal usa estos pesos.</li>
     </ol>
-    <h3 style="margin-top:22px">Scorecard method (PollsterGraph)</h3>
-    <ol>
-      <li><b>Which poll counts.</b> The same election-eve polls as above. The error is the mean absolute error (EMA) between poll and result across the major candidates, in points: a poll at 45% for a candidate who got 47% is 2 points off.</li>
-      <li><b>Performance.</b> Two halves. Objective: 100 × e<sup>−EMA ÷ (<span id="sg-scale">4</span> × difficulty)</sup>, where difficulty is how much the whole industry missed that contest relative to a typical one (never below 1), so a contest in which everyone missed costs less. Comparative: how far the firm’s EMA sits below the average of the other firms in the same contest, turned into a 0–100 scale with the normal curve. A contest with no peers uses only the objective half. Contests are weighted by type (general and runoff 1.0, PASO 0.8, provincial 0.6) and by age, with an <span id="sg-hl">8</span>-year half-life.</li>
-      <li><b>Adjusted performance.</b> Short records are pulled toward a neutral 50: adjusted = n ÷ (n + 8) × performance + 8 ÷ (n + 8) × 50, with n the number of scored contests. With five contests the firm’s own record weighs 38%; with twenty, 71%.</li>
-      <li><b>Grade.</b> Only firms with at least <span id="sg-mp">10</span> polls in the last ten years and <span id="sg-mc">5</span> scored contests get a letter. Their adjusted performance is turned into a z-score within that cohort: A+ from 1.65, A from 1.33, A− from 1.0, B+ 0.67, B 0.33, B− 0, C+ −0.33, C −0.67, C− −1.0, D −1.65, F below. No share of firms is forced into any letter. A missing letter means the record is still too short, not that the firm is bad.</li>
-      <li><b>Influence.</b> Every poll the monitor holds for the firm: the full Wikipedia poll tables for 2019 and 2023 (national, Buenos Aires province and the City), the 2025 Buenos Aires province table, election-eve polls for 2015, and every poll it has published in 2026. National polls count 2, provincial 1.5, municipal 1, times a log-population weight and the same 8-year decay. The sum is mapped to 0–100 with diminishing returns. Influence measures reach, not accuracy.</li>
+    <h3 style="margin-top:22px" data-i18n="pol.mh2">Método de la tabla de puntaje (PollsterGraph)</h3>
+    <ol data-i18n-html="pol.ol2">
+      <li><b>Qué encuesta cuenta.</b> Las mismas encuestas de la víspera que arriba. El error es el error absoluto medio (EMA) entre la encuesta y el resultado entre los candidatos principales, en puntos: una encuesta que daba 45% a un candidato que sacó 47% erró por 2 puntos.</li>
+      <li><b>Desempeño.</b> Dos mitades. Objetiva: 100 × e<sup>−EMA ÷ (<span id="sg-scale">4</span> × dificultad)</sup>, donde la dificultad es cuánto erró toda la industria en esa elección en relación con una elección típica (nunca menos de 1), así que una elección en la que se equivocaron todos cuesta menos. Comparativa: cuánto queda el EMA de la consultora por debajo del promedio de las demás en la misma elección, llevado a una escala de 0 a 100 con la curva normal. Una elección sin pares usa solo la mitad objetiva. Las elecciones se ponderan por tipo (generales y balotaje 1,0, PASO 0,8, provinciales 0,6) y por antigüedad, con una vida media de <span id="sg-hl">8</span> años.</li>
+      <li><b>Desempeño ajustado.</b> Los historiales cortos se acercan a un 50 neutral: ajustado = n ÷ (n + 8) × desempeño + 8 ÷ (n + 8) × 50, con n la cantidad de elecciones puntuadas. Con cinco elecciones, el historial propio de la consultora pesa un 38%; con veinte, un 71%.</li>
+      <li><b>Nota.</b> Solo reciben una letra las consultoras con al menos <span id="sg-mp">10</span> encuestas en los últimos diez años y <span id="sg-mc">5</span> elecciones puntuadas. Su desempeño ajustado se convierte en un puntaje z dentro de ese grupo: A+ desde 1,65, A desde 1,33, A− desde 1,0, B+ 0,67, B 0,33, B− 0, C+ −0,33, C −0,67, C− −1,0, D −1,65, F por debajo. No se fuerza a ningún porcentaje de consultoras a tener una letra determinada. Que falte la letra significa que el historial todavía es corto, no que la consultora sea mala.</li>
+      <li><b>Influencia.</b> Cada encuesta de la consultora que tiene el monitor: las tablas completas de Wikipedia de 2019 y 2023 (nacionales, de la provincia de Buenos Aires y de la Ciudad), la tabla bonaerense de 2025, las encuestas de la víspera de 2015 y cada encuesta publicada en 2026. Las nacionales cuentan 2, las provinciales 1,5 y las municipales 1, multiplicadas por un peso según el logaritmo de la población y la misma depreciación de 8 años. La suma se lleva a una escala de 0 a 100 con rendimientos decrecientes. La influencia mide alcance, no precisión.</li>
     </ol>
-    <p style="margin-top:10px">A high grade is a favourable position in this comparison; it is not the probability that the next poll is right, and a performance of 50 does not mean the firm is right half the time. With eleven Argentine contests the cohort with a letter is small, so the grades will move as elections are added.</p>
-    <p style="margin-top:14px">Rebuilt by <code>build_pollster_ratings.py</code> from <code>pollster_elections.csv</code>, <code>pollster_polls.csv</code>, <code>pollster_volume.csv</code> and <code>pollster_aliases.csv</code>. Add a new election by appending rows to the two CSVs; the GitHub Action recomputes everything.</p>
-    <p style="margin-top:10px;color:#9097A0">Ratings measure public election-eve vote-intention polls only. A firm’s private work for clients is not captured here, and provincial races are covered only where Wikipedia keeps a poll table.</p>
+    <p style="margin-top:10px" data-i18n-html="pol.p1">Una nota alta es una posición favorable en esta comparación; no es la probabilidad de que la próxima encuesta acierte, y un desempeño de 50 no significa que la consultora acierte la mitad de las veces. Con once elecciones argentinas, el grupo que tiene letra es chico, así que las notas se van a mover a medida que se sumen elecciones.</p>
+    <p style="margin-top:14px" data-i18n-html="pol.p2">Se reconstruye con <code>build_pollster_ratings.py</code> a partir de <code>pollster_elections.csv</code>, <code>pollster_polls.csv</code>, <code>pollster_volume.csv</code> y <code>pollster_aliases.csv</code>. Para sumar una elección nueva, agregá filas a los dos CSV; la GitHub Action recalcula todo.</p>
+    <p style="margin-top:10px;color:#6B7178" data-i18n-html="pol.p3">Las calificaciones miden solo las encuestas públicas de intención de voto de la víspera electoral. El trabajo privado de una consultora para sus clientes no está incluido, y las elecciones provinciales se cubren solo donde Wikipedia tiene una tabla de encuestas.</p>
   </footer>
 </main>
 
@@ -224,7 +236,12 @@
     document.head.appendChild(s);
   }
   function ready(){ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start(); }
-  function fail(){ ['chart-miss','chart-rate'].forEach(function(id){ var el=document.getElementById(id); if(el) el.innerHTML='<div style="padding:26px;font:13px Inter,sans-serif;color:#C0473E">Charts could not load — the Plotly library was blocked or the device is offline. Disable any blocker and reload.</div>'; }); }
+  var T=window.T||function(k){return k;}, I=window.I18N, ES=window.LANG==='es';
+  function nf(v,d){ return I?I.num(v,d):(+v).toFixed(d); }
+  // race labels arrive in English ("Runoff 2023", "General 2019")
+  function rl(l){ return ES?String(l).replace(/^Runoff\b/,'Balotaje').replace(/^General\b/,'Generales'):l; }
+  function outlook(o){ return o?T('pol.ol_'+o):o; }
+  function fail(){ ['chart-miss','chart-rate'].forEach(function(id){ var el=document.getElementById(id); if(el) el.innerHTML='<div style="padding:26px;font:13px Inter,sans-serif;color:#C0473E">'+T('c.chartsFailed')+'</div>'; }); }
   loadPlotly(0);
 
   var C={pos:'#2E7D54', a:'#5C9E78', slate:'#33506B', bbb:'#5E7890', bbbm:'#8A9BAB', amber:'#C2872A', neg:'#C0473E',
@@ -233,6 +250,7 @@
   var CONFIG={displayModeBar:'hover',displaylogo:false,responsive:true,
     modeBarButtonsToRemove:['select2d','lasso2d','autoScale2d','toggleSpikelines'],
     toImageButtonOptions:{format:'png',scale:2,filename:'argentina-pollster-ratings-francisco-olivero'}};
+  function cfg(){ if(I && !cfg.done){ CONFIG=I.plotCfg(CONFIG); cfg.done=true; } return CONFIG; }
   function lay(extra){
     var o={paper_bgcolor:'rgba(0,0,0,0)',plot_bgcolor:'rgba(0,0,0,0)',
       font:{family:'Inter, sans-serif',size:12,color:C.ink},
@@ -241,9 +259,9 @@
     Object.assign(o,extra||{});
     o.margin=o.margin||{l:48,r:18,t:14,b:40}; if(o.margin.b==null)o.margin.b=40; o.margin.b+=22;
     o.annotations=(o.annotations||[]).concat([{xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'top',
-      yshift:-(o.margin.b-7),showarrow:false,text:'Source: Francisco Olivero',
-      font:{family:'Inter, sans-serif',size:10,color:'#9CA1A9'}}]);
-    return o;
+      yshift:-(o.margin.b-7),showarrow:false,text:T('c.credit'),
+      font:{family:'Inter, sans-serif',size:10,color:'#6B7178'}}]);
+    return I?I.plotLayout(o):o;
   }
   function tier(g){
     if(g==='AAA'||g==='AA') return C.pos;
@@ -255,26 +273,31 @@
   function gclass(g){
     return {AAA:'g-top',AA:'g-top',A:'g-a','BBB+':'g-bbbp',BBB:'g-bbb','BBB-':'g-bbbm',BB:'g-spec',B:'g-junk',CCC:'g-junk'}[g]||'g-bbb';
   }
-  function sgn(v,d){ if(v==null) return '—'; var s=v.toFixed(d==null?1:d); return (v>0?'+':(v<0?'−':''))+s.replace('-',''); }
+  function sgn(v,d){ if(v==null) return '—'; var s=nf(v,d==null?1:d); return (v>0?'+':(v<0?'−':''))+s.replace('-',''); }
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function ledger(id,items){ document.getElementById(id).innerHTML=items.map(function(t){return '<span class="chip">'+t+'</span>';}).join(''); }
 
   // ---------- chart 1: industry misses by contest
   function narrow(){ return window.innerWidth<640; }
+  // long contest names ("CABA jefe de gobierno 2023") overlap their neighbours: wrap at ~13 chars
+  function wrapLbl(l){ if(l.length<=14) return l; var out=[], cur='';
+    l.split(' ').forEach(function(w){ if(cur && (cur+' '+w).length>13){ out.push(cur); cur=w; } else cur=cur?cur+' '+w:w; });
+    if(cur) out.push(cur); return out.join('<br>'); }
   function drawMisses(d){
-    var races=d.races, xs=races.map(function(r){return narrow()?r.label.replace('PASO','P').replace('General','G').replace('Runoff','R').replace(' 20','<br>’'):r.label;});
+    var races=d.races, xs=races.map(function(r){var l=rl(r.label); return narrow()?l.replace('PASO','P').replace(/^Generales\b/,'G').replace('General','G').replace('Balotaje','B').replace('Runoff','R').replace(' 20','<br>’'):wrapLbl(l);});
+    var lines=Math.max.apply(null,xs.map(function(x){return x.split('<br>').length;}));
     var jitter=function(i,n){ return n<=1?0:((i/(n-1))-0.5)*0.46; };
     var px=[],py=[],cd=[];
     races.forEach(function(r,ri){
       var ps=r.polls.slice().sort(function(a,b){return a.err-b.err;});
       ps.forEach(function(p,i){
         px.push(ri+jitter(i,ps.length)); py.push(p.err);
-        cd.push([p.firm, r.label, sgn(p.poll_margin), sgn(r.actual_margin), r.winner, r.runner_up, p.end_date+(p.date_approx?' (approx.)':'')]);
+        cd.push([p.firm, rl(r.label), sgn(p.poll_margin), sgn(r.actual_margin), r.winner, r.runner_up, (I?I.day(p.end_date):p.end_date)+(p.date_approx?T('pol.approx'):''), sgn(p.err)]);
       });
     });
     var tPolls={type:'scatter',mode:'markers',x:px,y:py,customdata:cd,
       marker:{size:8,color:C.dot,opacity:.8,line:{color:'#fff',width:.8}},
-      hovertemplate:'<b>%{customdata[0]}</b> · %{customdata[1]}<br>Poll margin %{customdata[2]} vs real %{customdata[3]}<br>(%{customdata[4]} over %{customdata[5]})<br>Error %{y:+.1f} pts · %{customdata[6]}<extra></extra>'};
+      hovertemplate:'<b>%{customdata[0]}</b> · %{customdata[1]}<br>'+T('pol.missHover')+'<extra></extra>'};
     var shapes=[{type:'line',xref:'paper',x0:0,x1:1,y0:0,y1:0,line:{color:C.ink,width:1}}];
     races.forEach(function(r,ri){
       if(r.systemic) shapes.push({type:'rect',xref:'x',yref:'paper',x0:ri-.45,x1:ri+.45,y0:0,y1:1,fillcolor:C.sys,line:{width:0},layer:'below'});
@@ -284,16 +307,16 @@
       return {x:ri+.31,y:r.mean_signed_err,xanchor:'left',yanchor:'middle',
         showarrow:false,text:sgn(r.mean_signed_err),font:{family:MONO,size:11,color:C.ink}};
     });
-    ann.push({xref:'paper',yref:'y',x:0,y:0,xanchor:'left',yanchor:'bottom',showarrow:false,text:'Result',font:{size:10.5,color:C.muted}});
+    ann.push({xref:'paper',yref:'y',x:0,y:0,xanchor:'left',yanchor:'bottom',showarrow:false,text:T('pol.result'),font:{size:10.5,color:C.muted}});
     var ymax=Math.max.apply(null,py.map(Math.abs))+2;
-    Plotly.newPlot('chart-miss',[tPolls],lay({margin:{l:58,r:18,t:12,b:40},
+    Plotly.newPlot('chart-miss',[tPolls],lay({margin:{l:58,r:18,t:12,b:26+14*lines},
       xaxis:{tickvals:races.map(function(_,i){return i;}),ticktext:xs,range:[-.6,races.length-.1],showgrid:false,zeroline:false,tickangle:0,linecolor:C.line,tickfont:{size:11.5}},
-      yaxis:{title:{text:'Margin error, pts (− = winner underestimated)',font:{size:11,color:C.muted}},range:[-ymax,ymax],zeroline:false,gridcolor:'#F0F1ED',tickfont:{size:11,color:C.muted}},
-      shapes:shapes,annotations:ann}),CONFIG);
+      yaxis:{title:{text:T('pol.missAxis'),font:{size:11,color:C.muted}},range:[-ymax,ymax],zeroline:false,gridcolor:'#F0F1ED',tickfont:{size:11,color:C.muted}},
+      shapes:shapes,annotations:ann}),cfg());
     var nsys=races.filter(function(r){return r.systemic;}).length;
-    ledger('ledger-miss',['<b>'+nsys+' of '+races.length+'</b> contests were systemic misses',
-      'Polls: <b>'+races.reduce(function(a,r){return a+r.n_polls;},0)+'</b>',
-      'Median |error|: <b>'+d.method.market_median_abs_err.toFixed(1)+' pts</b>']);
+    ledger('ledger-miss',[T('pol.chipSys',{a:nsys,b:races.length}),
+      T('pol.chipPolls',{n:races.reduce(function(a,r){return a+r.n_polls;},0)}),
+      T('pol.chipMed',{v:nf(d.method.market_median_abs_err,1)})]);
   }
 
   // ---------- chart 2: ratings dot plot
@@ -304,11 +327,11 @@
     var links={type:'scatter',mode:'lines',hoverinfo:'skip',x:[],y:[],line:{color:'#D7D8D3',width:1.5}};
     fs.forEach(function(f){ links.x.push(f.raw_plus_minus,f.score,null); links.y.push(f.firm,f.firm,null); });
     var raw={type:'scatter',mode:'markers',x:fs.map(function(f){return f.raw_plus_minus;}),y:y,hoverinfo:'skip',
-      marker:{size:9,color:'rgba(0,0,0,0)',line:{color:'#9CA1A9',width:1.5}}};
+      marker:{size:9,color:'rgba(0,0,0,0)',line:{color:'#8A9099',width:1.5}}};
     var main={type:'scatter',mode:'markers',x:fs.map(function(f){return f.score;}),y:y,
-      customdata:fs.map(function(f){return [f.grade,f.n_races,sgn(f.raw_plus_minus,2),f.mean_abs_err.toFixed(1),f.outlook||'—',f.weight.toFixed(2),sgn(f.house_lean)];}),
+      customdata:fs.map(function(f){return [f.grade,f.n_races,sgn(f.raw_plus_minus,2),nf(f.mean_abs_err,1),outlook(f.outlook)||'—',nf(f.weight,2),sgn(f.house_lean),sgn(f.score,2)];}),
       marker:{size:12,color:fs.map(function(f){return tier(f.grade);}),line:{color:'#fff',width:1}},
-      hovertemplate:'<b>%{y}</b> · %{customdata[0]}<br>Score %{x:+.2f} (raw %{customdata[2]}, %{customdata[1]} contests)<br>Avg |error| %{customdata[3]} pts · lean %{customdata[6]}<br>Outlook %{customdata[4]} · weight %{customdata[5]}<extra></extra>'};
+      hovertemplate:'<b>%{y}</b> · %{customdata[0]}<br>'+T('pol.rateHover')+'<extra></extra>'};
     var bands=[[-99,-1,'rgba(46,125,84,.06)'],[1,99,'rgba(194,135,42,.07)']];
     var shapes=bands.map(function(b){return {type:'rect',xref:'x',yref:'paper',x0:b[0],x1:b[1],y0:0,y1:1,fillcolor:b[2],line:{width:0},layer:'below'};});
     shapes.push({type:'line',xref:'x',yref:'paper',x0:0,x1:0,y0:0,y1:1,line:{color:C.ink,width:1}});
@@ -318,35 +341,35 @@
       text:f.grade,font:{family:MONO,size:11,color:tier(f.grade)}};});
     Plotly.newPlot('chart-rate',[links,raw,main],lay({margin:{l:10,r:56,t:26,b:40},
       xaxis:{range:[lo,hi],zeroline:false,gridcolor:'#F0F1ED',tickfont:{size:11,color:C.muted},
-        title:{text:'Points of margin error vs peers (← better)',font:{size:11,color:C.muted}}},
+        title:{text:T('pol.rateAxis'),font:{size:11,color:C.muted}}},
       yaxis:{automargin:true,tickvals:y,ticktext:ticks,tickfont:{family:'Inter',size:narrow()?10:11.5,color:C.ink}},
       shapes:shapes,
-      annotations:(narrow()?[]:[{xref:'x',yref:'paper',x:lo+.1,y:1,yanchor:'bottom',xanchor:'left',showarrow:false,text:'Better than market',font:{size:10.5,color:C.pos}},
-                   {xref:'x',yref:'paper',x:hi-.1,y:1,yanchor:'bottom',xanchor:'right',showarrow:false,text:'Worse than market',font:{size:10.5,color:C.amber}}])
-                   .concat([{xref:'paper',yref:'paper',x:1.01,y:1,yanchor:'bottom',xanchor:'left',showarrow:false,text:'Grade',font:{size:10.5,color:C.muted}}]).concat(gradeAnn)}),CONFIG);
+      annotations:(narrow()?[]:[{xref:'x',yref:'paper',x:lo+.1,y:1,yanchor:'bottom',xanchor:'left',showarrow:false,text:T('pol.better'),font:{size:10.5,color:C.pos}},
+                   {xref:'x',yref:'paper',x:hi-.1,y:1,yanchor:'bottom',xanchor:'right',showarrow:false,text:T('pol.worse'),font:{size:10.5,color:C.amber}}])
+                   .concat([{xref:'paper',yref:'paper',x:1.01,y:1,yanchor:'bottom',xanchor:'left',showarrow:false,text:T('pol.grade'),font:{size:10.5,color:C.muted}}]).concat(gradeAnn)}),cfg());
     var inv=fs.filter(function(f){return f.investment_grade;}).length;
-    ledger('ledger-rate',['Rated: <b>'+fs.length+'</b> firms','Investment grade: <b>'+inv+'</b>',
-      'Shrinkage k = <b>'+d.method.k.toFixed(1)+'</b>','Provisional (1 contest): <b>'+(d.firms.length-fs.length)+'</b>, in table']);
+    ledger('ledger-rate',[T('pol.chipRated',{n:fs.length}),T('pol.chipInv',{n:inv}),
+      T('pol.chipK',{k:nf(d.method.k,1)}),T('pol.chipProv',{n:d.firms.length-fs.length})]);
   }
 
   // ---------- table
   function drawTable(d){
-    var head='<thead><tr><th>Firm</th><th>Grade</th><th>Outlook</th><th>Contests</th><th>Score</th><th>Avg |error|</th><th>House lean</th><th>Weight</th><th>Last contest</th><th>2026</th></tr></thead>';
+    var head=T('pol.thead1');
     var fs=d.firms.slice().sort(function(a,b){return a.score-b.score;});
     var rows='', crossed=false, label={};
     d.races.forEach(function(r){label[r.id]=r.label;});
     fs.forEach(function(f){
-      if(!f.investment_grade && !crossed){ rows+='<tr class="divider"><td colspan="10">Below here: speculative grade (BB and lower)</td></tr>'; crossed=true; }
-      var ol=f.outlook?('<span class="'+({Positive:'ol-pos',Negative:'ol-neg'}[f.outlook]||'ol-st')+'">'+f.outlook+'</span>'):'<span class="ol-st">—</span>';
+      if(!f.investment_grade && !crossed){ rows+='<tr class="divider"><td colspan="10">'+T('pol.divSpec')+'</td></tr>'; crossed=true; }
+      var ol=f.outlook?('<span class="'+({Positive:'ol-pos',Negative:'ol-neg'}[f.outlook]||'ol-st')+'">'+outlook(f.outlook)+'</span>'):'<span class="ol-st">—</span>';
       rows+='<tr'+(f.investment_grade?'':' class="spec"')+'><td>'+esc(f.firm)+'</td>'+
         '<td><span class="grade '+gclass(f.grade)+'">'+f.grade+'</span>'+(f.provisional?'<span class="prov">prov.</span>':'')+'</td>'+
-        '<td>'+ol+'</td><td>'+f.n_races+'</td><td>'+sgn(f.score,2)+'</td><td>'+f.mean_abs_err.toFixed(1)+'</td>'+
-        '<td>'+sgn(f.house_lean)+'</td><td>'+f.weight.toFixed(2)+'</td><td>'+esc(label[f.last_race]||f.last_race)+'</td>'+
-        '<td>'+(f.active_2026?'<span class="live">active</span>':'')+'</td></tr>';
+        '<td>'+ol+'</td><td>'+f.n_races+'</td><td>'+sgn(f.score,2)+'</td><td>'+nf(f.mean_abs_err,1)+'</td>'+
+        '<td>'+sgn(f.house_lean)+'</td><td>'+nf(f.weight,2)+'</td><td>'+esc(rl(label[f.last_race]||f.last_race))+'</td>'+
+        '<td>'+(f.active_2026?'<span class="live">'+T('pol.active')+'</span>':'')+'</td></tr>';
     });
     document.getElementById('rt').innerHTML=head+'<tbody>'+rows+'</tbody>';
     var u=d.unrated_active_2026||[];
-    document.getElementById('unrated').innerHTML=u.length?('<b>Publishing in 2026 with no national election-eve record yet</b> (weight 1.0): '+u.map(esc).join(', ')+'. They enter the ratings as soon as a contest they polled is added to the data.'):'';
+    document.getElementById('unrated').innerHTML=u.length?T('pol.unrated',{list:u.map(esc).join(', ')}):'';
   }
 
 
@@ -354,29 +377,29 @@
   function drawScorecard(d){
     var S=d.scorecard, M=d.scorecard_method||{}; if(!S||!S.length){ document.getElementById('scorecard').style.display='none'; return; }
     ['sg-scale','sg-hl','sg-mp','sg-mc'].forEach(function(id,i){ var v=[M.ema_scale,M.half_life_years,M.min_polls_10y,M.min_contests][i]; if(v!=null) document.getElementById(id).textContent=v; });
-    var head='<thead><tr><th>#</th><th>Firm</th><th>Grade</th><th>z</th><th>Performance</th><th>Adjusted</th><th>Influence</th><th>Points</th><th>Contests</th><th>Polls, 10 yrs</th></tr></thead>';
+    var head=T('pol.thead2');
     var rows='', crossed=false;
     S.forEach(function(x){
-      if(!x.grade && !crossed){ rows+='<tr class="divider"><td colspan="10">Below here: not enough history for a letter yet (needs '+M.min_polls_10y+'+ polls in ten years and '+M.min_contests+'+ scored contests)</td></tr>'; crossed=true; }
+      if(!x.grade && !crossed){ rows+='<tr class="divider"><td colspan="10">'+T('pol.divNoGrade',{p:M.min_polls_10y,c:M.min_contests})+'</td></tr>'; crossed=true; }
       rows+='<tr><td>'+x.rank+'</td><td>'+esc(x.firm)+'</td>'+
         '<td>'+(x.grade?'<span class="grade '+sgClass(x.grade)+'">'+x.grade+'</span>':'<span class="ol-st">—</span>')+'</td>'+
-        '<td>'+(x.z!=null?sgn(x.z,2):'—')+'</td><td>'+x.performance.toFixed(1)+'</td><td>'+x.adjusted.toFixed(1)+'</td>'+
-        '<td>'+x.influence.toFixed(1)+'</td><td><b>'+x.points.toFixed(1)+'</b></td><td>'+x.n_contests+'</td><td>'+x.polls_10y+'</td></tr>';
+        '<td>'+(x.z!=null?sgn(x.z,2):'—')+'</td><td>'+nf(x.performance,1)+'</td><td>'+nf(x.adjusted,1)+'</td>'+
+        '<td>'+nf(x.influence,1)+'</td><td><b>'+nf(x.points,1)+'</b></td><td>'+x.n_contests+'</td><td>'+x.polls_10y+'</td></tr>';
     });
     document.getElementById('sg').innerHTML=head+'<tbody>'+rows+'</tbody>';
-    document.getElementById('sg-legend').innerHTML='<span>Cohort with a grade: <b>'+M.cohort_size+'</b> firms · mean adjusted performance <b>'+(M.cohort_mean!=null?M.cohort_mean.toFixed(1):'—')+'</b> · s.d. <b>'+(M.cohort_sd!=null?M.cohort_sd.toFixed(1):'—')+'</b></span>';
+    document.getElementById('sg-legend').innerHTML='<span>'+T('pol.cohort',{n:M.cohort_size,m:(M.cohort_mean!=null?nf(M.cohort_mean,1):'—'),sd:(M.cohort_sd!=null?nf(M.cohort_sd,1):'—')})+'</span>';
     var top=S.filter(function(x){return x.grade;})[0];
-    document.getElementById('sg-note').innerHTML=top?('<b>Reading one row.</b> '+esc(top.firm)+' averages a performance of '+top.performance.toFixed(1)+' over '+top.n_contests+' contests; the shrinkage toward 50 takes it to '+top.adjusted.toFixed(1)+', which is '+sgn(top.z,2)+' standard deviations from the cohort mean, hence '+top.grade+'. Its influence of '+top.influence.toFixed(1)+' gives '+top.points.toFixed(1)+' points.'):'';
+    document.getElementById('sg-note').innerHTML=top?T('pol.readRow',{f:esc(top.firm),p:nf(top.performance,1),n:top.n_contests,a:nf(top.adjusted,1),z:sgn(top.z,2),g:top.grade,i:nf(top.influence,1),pts:nf(top.points,1)}):'';
   }
 
   function header(d){
-    document.getElementById('upd').textContent=(d.updated||'').slice(0,10)||'—';
+    document.getElementById('upd').textContent=(I&&d.updated?I.day(d.updated.slice(0,10)):(d.updated||'').slice(0,10))||'—';
     var yrs=d.races.map(function(r){return r.date.slice(0,4);});
     document.getElementById('span').textContent=yrs[0]+'–'+yrs[yrs.length-1];
-    document.getElementById('counts').textContent=d.races.length+' contests · '+d.firms.length+' firms';
+    document.getElementById('counts').textContent=T('pol.counts',{r:d.races.length,f:d.firms.length});
     document.getElementById('syspts').textContent=d.method.systemic_pts;
     document.getElementById('m-win').textContent=d.method.window_days;
-    document.getElementById('m-k').textContent=d.method.k.toFixed(1);
+    document.getElementById('m-k').textContent=nf(d.method.k,1);
   }
   function render(d){ header(d); drawMisses(d); drawRatings(d); drawTable(d); try{ drawScorecard(d); }catch(e){ console.log('scorecard',e); } }
 

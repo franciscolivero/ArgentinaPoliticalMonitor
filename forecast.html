@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#191B20">
-<title>Own forecast — will Milei win in 2027?</title>
-<meta name="description" content="A daily forecast of Argentina's 2027 presidential election, built from polls, approval, the government confidence index and prediction markets. By Francisco M. Olivero.">
+<title data-i18n="fc.title">Explorador de supuestos — ¿gana Milei en 2027?</title>
+<meta name="description" content="Un explorador de supuestos para la elección presidencial argentina de 2027: mové las encuestas, el ICG, el peso de cada componente y la incertidumbre, y mirá cómo cambia la chance de Milei. Por Francisco M. Olivero." data-i18n-attr="content:fc.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
   :root{
     --paper:#F4F5F2; --panel:#FFFFFF; --ink:#191B20; --muted:#666C75;
     --line:#E4E5E0; --line-2:#EEEFEA;
-    --celeste:#3F86CF; --milei:#7C3AED; --kic:#2E93D8; --pos:#2E7D54; --neg:#C0473E; --slate:#33506B;
+    --celeste:#2F6FA8; --milei:#7C3AED; --kic:#2E93D8; --pos:#2E7D54; --neg:#C0473E; --slate:#33506B;
     --shadow:0 1px 2px rgba(20,22,28,.04), 0 8px 24px rgba(20,22,28,.05);
   }
   *{box-sizing:border-box}
@@ -57,7 +57,7 @@
   .ctrl label{display:flex; justify-content:space-between; font-size:13px; font-weight:500; margin-bottom:5px}
   .ctrl label .val{font-family:"IBM Plex Mono",monospace; color:var(--milei)}
   .ctrl input[type=range]{width:100%; accent-color:var(--milei)}
-  .ctrl .hint{font-size:11.5px; color:#9097A0; margin-top:3px}
+  .ctrl .hint{font-size:11.5px; color:#6B7178; margin-top:3px}
   .ctrl.full{grid-column:1 / -1}
   .btn{font:500 13px Inter,sans-serif; color:var(--slate); background:#F1F4F7; border:1px solid #DFE6ED; border-radius:8px; padding:7px 13px; cursor:pointer}
   .btn:hover{background:#E9EEF3}
@@ -71,21 +71,32 @@
   footer ul{margin:6px 0 0; padding-left:18px} footer li{margin:4px 0}
   .note{background:#FBF8F2; border:1px solid #E7D6A8; border-radius:10px; padding:13px 16px; font-size:13px; color:#7a5a32; margin:0 0 20px}
   .note b{color:#5e4015}
+  .note a{color:#5e4015; font-weight:600}
+  .lang-switch{display:inline-flex; align-items:center; gap:2px; flex:0 0 auto; margin-left:8px; font-size:12px; font-weight:600}
+  .lang-switch a{padding:5px 7px !important; margin:0 !important; border:0 !important; border-radius:4px; color:var(--muted)}
+  .lang-switch a[aria-current="true"]{color:var(--ink); background:#fff; box-shadow:inset 0 0 0 1px var(--line)}
+  .lang-switch span{color:var(--line)}
 </style>
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/forecast.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/forecast.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/forecast.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/forecast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Will Milei win in 2027? Daily election forecast">
-<meta property="og:description" content="A daily forecast of Argentina's 2027 presidential election, built from polls, approval, the government confidence index and prediction markets. By Francisco M. Olivero.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="¿Gana Milei en 2027? Explorador de supuestos del pronóstico" data-i18n-attr="content:fc.ogTitle">
+<meta property="og:description" content="Un explorador de supuestos para la elección presidencial argentina de 2027: mové las encuestas, el ICG, el peso de cada componente y la incertidumbre, y mirá cómo cambia la chance de Milei. Por Francisco M. Olivero." data-i18n-attr="content:fc.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/forecast.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/forecast.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Will Milei win in 2027? Daily election forecast">
-<meta name="twitter:description" content="A daily forecast of Argentina's 2027 presidential election, built from polls, approval, the government confidence index and prediction markets. By Francisco M. Olivero.">
+<meta name="twitter:title" content="¿Gana Milei en 2027? Explorador de supuestos del pronóstico">
+<meta name="twitter:description" content="Un explorador de supuestos para la elección presidencial argentina de 2027: mové las encuestas, el ICG, el peso de cada componente y la incertidumbre, y mirá cómo cambia la chance de Milei. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/forecast.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="engage.js" defer></script>
 </head>
@@ -93,39 +104,43 @@
 
 <header class="mast">
   <div class="mast-inner">
-    <div class="kicker">Argentina 2027 monitor &nbsp;·&nbsp; own forecast model v2</div>
-    <h1>Will Milei <span>win in 2027?</span></h1>
+    <div class="kicker" data-i18n-html="fc.kicker">Monitor Argentina 2027 &nbsp;·&nbsp; explorador de supuestos v2</div>
+    <h1 data-i18n-html="fc.h1">¿Gana Milei <span>en 2027?</span></h1>
     <div class="dateline">
-      <span>Polls Monte Carlo <span class="mono">×</span> fundamentals logistic trained on ICG <span class="mono">2003–2023</span></span>
-      <span>Uncertainty calibrated on <span class="mono">2023</span> polling error</span>
+      <span data-i18n-html="fc.date1">Monte Carlo de encuestas <span class="mono">×</span> logística de fundamentos entrenada con el ICG <span class="mono">2003–2023</span></span>
+      <span data-i18n-html="fc.date2">Incertidumbre calibrada con el error de las encuestas de <span class="mono">2023</span></span>
     </div>
   </div>
 </header>
 
 <nav class="tabs">
   <div class="tabs-inner">
-    <a href="index.html" class="home">← Back to monitor</a>
-    <a class="nl" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=forecast" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Weekly newsletter</a>
+    <a href="index.html" class="home" data-i18n="c.backMonitorShort">← Volver al monitor</a>
+    <a href="scenario.html" data-i18n="c.navScenario">Armá tu escenario</a>
+    <a href="pollsters.html" data-i18n="c.navPollsters">Ranking de encuestadoras</a>
+    <a class="nl" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=forecast" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   </div>
 </nav>
 
 <main>
+  <p class="note" data-i18n-html="fc.notice"><b>Este es un explorador de supuestos, aparte del pronóstico principal.</b> El pronóstico del monitor es el modelo de simulación de la <a href="index.html#forecast">página principal</a>; para probar tus propios escenarios con ese modelo, usá <a href="scenario.html">Armá tu escenario</a>.</p>
   <section id="model">
     <div class="card">
       <div class="card-head">
-        <div class="eyebrow">Own forecast · blended</div>
-        <h2>Estimated probability Milei wins the 2027 presidency</h2>
-        <p class="sub">Two independent reads, blended. <b>Polls:</b> a Monte Carlo that projects today’s vote intention to election day with fat-tailed uncertainty calibrated to the 2023 polling miss. <b>Fundamentals:</b> a logistic regression trained on every re-election bid since 2003 — the government’s ICG (UTDT confidence index) in the election window vs whether the incumbent coalition held the presidency. Drag any assumption; the headline updates live.</p>
+        <div class="eyebrow" data-i18n="fc.eyebrow">Explorador propio · combinado</div>
+        <h2 data-i18n="fc.h2">Probabilidad estimada de que Milei gane la presidencia en 2027</h2>
+        <p class="sub" data-i18n-html="fc.sub">Dos lecturas independientes, combinadas. <b>Encuestas:</b> un Monte Carlo que proyecta la intención de voto de hoy al día de la elección, con una incertidumbre de colas pesadas calibrada con el error de las encuestas de 2023. <b>Fundamentos:</b> una regresión logística entrenada con cada intento de reelección desde 2003: el ICG del gobierno (índice de confianza de la UTDT) en la ventana electoral frente a si la coalición oficialista retuvo la presidencia. Mové cualquier supuesto y el número principal se actualiza en el momento.</p>
       </div>
 
       <div class="hero">
         <div class="hero-num">
           <div class="prob" id="prob">—</div>
-          <div class="prob-label">blended probability Milei wins</div>
+          <div class="prob-label" data-i18n="fc.probLabel">probabilidad combinada de que gane Milei</div>
           <div class="split">
-            <div class="row"><span>Polls Monte Carlo</span><b id="pp" style="color:#3F86CF">—</b></div>
-            <div class="row"><span>Fundamentals (ICG logistic)</span><b id="pf" style="color:#2E7D54">—</b></div>
-            <div class="row"><span>Runoff share (median · 90%)</span><b id="probband">—</b></div>
+            <div class="row"><span data-i18n="fc.rowPolls">Monte Carlo de encuestas</span><b id="pp" style="color:#2F6FA8">—</b></div>
+            <div class="row"><span data-i18n="fc.rowFund">Fundamentos (logística del ICG)</span><b id="pf" style="color:#2E7D54">—</b></div>
+            <div class="row"><span data-i18n="fc.rowBand">Voto en el balotaje (mediana · 90%)</span><b id="probband">—</b></div>
           </div>
         </div>
         <div class="hero-chart"><div id="chart-dist" style="height:300px"></div></div>
@@ -133,37 +148,37 @@
 
       <div class="controls">
         <div class="ctrl">
-          <label>Milei — first-round vote intention <span class="val" id="vm">35%</span></label>
+          <label><span data-i18n="fc.lM">Milei: intención de voto en primera vuelta</span> <span class="val" id="vm">—</span></label>
           <input type="range" id="m" min="22" max="50" step="0.5" value="35">
-          <div class="hint">Dashboard head-to-head ≈ 35; Tendencias snapshot 32.8</div>
+          <div class="hint" data-i18n="fc.hM">Cara a cara del tablero ≈ 35; foto de Tendencias: 32,8</div>
         </div>
         <div class="ctrl">
-          <label>Kicillof — first-round vote intention <span class="val" id="vk">26%</span></label>
+          <label><span data-i18n="fc.lK">Kicillof: intención de voto en primera vuelta</span> <span class="val" id="vk">—</span></label>
           <input type="range" id="k" min="15" max="42" step="0.5" value="26">
-          <div class="hint">Dashboard head-to-head ≈ 25; Tendencias snapshot 26.3</div>
+          <div class="hint" data-i18n="fc.hK">Cara a cara del tablero ≈ 25; foto de Tendencias: 26,3</div>
         </div>
         <div class="ctrl">
-          <label>Government ICG (UTDT) <span class="val" id="vicg">2.07</span></label>
+          <label><span data-i18n="fc.lIcg">ICG del gobierno (UTDT)</span> <span class="val" id="vicg">—</span></label>
           <input type="range" id="icg" min="0.8" max="3.2" step="0.01" value="2.07">
-          <div class="hint">Drives the fundamentals logistic. Jun-2026 reading: 2.07. Election windows: 2011 → 2.50 (won) · 2019 → 2.04 (lost) · 2023 → 1.17 (lost).</div>
+          <div class="hint" data-i18n="fc.hIcg">Alimenta la logística de fundamentos. Dato de junio de 2026: 2,07. Ventanas electorales: 2011 → 2,50 (ganó) · 2019 → 2,04 (perdió) · 2023 → 1,17 (perdió).</div>
         </div>
         <div class="ctrl">
-          <label>Weight on polls vs fundamentals <span class="val" id="vw">55%</span></label>
+          <label><span data-i18n="fc.lW">Peso de las encuestas frente a los fundamentos</span> <span class="val" id="vw">—</span></label>
           <input type="range" id="w" min="0" max="100" step="5" value="55">
-          <div class="hint">16 months out, polls deserve limited weight; slide toward 100% as the election nears.</div>
+          <div class="hint" data-i18n="fc.hW">A 16 meses, las encuestas merecen un peso limitado; llevalo hacia el 100% a medida que se acerca la elección.</div>
         </div>
         <div class="ctrl">
-          <label>Runoff transfer to Milei <span class="val" id="vt">40%</span></label>
+          <label><span data-i18n="fc.lT">Transferencia a Milei en el balotaje</span> <span class="val" id="vt">—</span></label>
           <input type="range" id="t" min="20" max="65" step="1" value="40">
-          <div class="hint">Share of the non-Milei/non-Kicillof vote breaking to Milei in a runoff. Empirical anchor: incumbents captured 23% (2023) and 40% (2015); the default is capped at the best capture ever observed.</div>
+          <div class="hint" data-i18n="fc.hT">Porcentaje del voto que no es de Milei ni de Kicillof que se inclina por Milei en un balotaje. Referencia empírica: los oficialismos captaron el 23% (2023) y el 40% (2015); el valor por defecto tiene como tope la mejor captación observada.</div>
         </div>
         <div class="ctrl">
-          <label>Polling + horizon uncertainty <span class="val" id="vs">±4.5 pts</span></label>
+          <label><span data-i18n="fc.lS">Incertidumbre de encuestas y de horizonte</span> <span class="val" id="vs">—</span></label>
           <input type="range" id="s" min="2" max="9" step="0.5" value="4.5">
-          <div class="hint">2023 final-stretch miss ≈ 3.3 pts RMSE; inflated for the ~16-month horizon. Shocks are fat-tailed (Student-t, df 5).</div>
+          <div class="hint" data-i18n="fc.hS">Error del tramo final de 2023 ≈ 3,3 pts de RMSE; ampliado por el horizonte de ~16 meses. Los shocks tienen colas pesadas (t de Student, 5 g. l.).</div>
         </div>
         <div class="ctrl full" style="display:flex;align-items:center;gap:12px">
-          <button class="btn" id="reset">Reset to data-driven defaults</button>
+          <button class="btn" id="reset" data-i18n="fc.reset">Volver a los valores según los datos</button>
           <span class="hint" id="frpath" style="margin-top:0"></span>
         </div>
       </div>
@@ -181,12 +196,15 @@
     var s=document.createElement('script'); s.src=CDNS[i]; s.async=true;
     s.onload=function(){ window.Plotly?go():load(i+1); }; s.onerror=function(){ load(i+1); }; document.head.appendChild(s);
   })(0);
-  function fail(){ document.getElementById('chart-dist').innerHTML='<div style="padding:24px;font:13px Inter;color:#C0473E">Charts could not load — Plotly was blocked or the device is offline.</div>'; }
+  var T=window.T||function(k){return k;}, I=window.I18N;
+  function nf(v,d){ return I?I.num(v,d):(+v).toFixed(d); }
+  function fail(){ document.getElementById('chart-dist').innerHTML='<div style="padding:24px;font:13px Inter;color:#C0473E">'+T('c.chartsFailed')+'</div>'; }
   function go(){ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',app); else app(); }
 
   function app(){
     var MILEI='#7C3AED', BLUE='#3F86CF', GREEN='#2E7D54', INK='#191B20', MUT='#666C75', LINE='#E4E5E0', SLATE='#33506B', MONO='IBM Plex Mono, monospace';
     var CONFIG={displayModeBar:false,responsive:true};
+    if(I){ CONFIG=I.plotCfg(CONFIG); CONFIG.displayModeBar=false; }
     // fundamentals trained on 2003–2023 (see footer)
     var FUND={a:-2.0789, b:0.8727,
       elections:[{y:"2007",icg:1.917,won:1},{y:"2011",icg:2.503,won:1},{y:"2015",icg:1.868,won:0},{y:"2019",icg:2.040,won:0},{y:"2023",icg:1.174,won:0}]};
@@ -194,13 +212,19 @@
     var DEF={m:35,k:26,icg:2.07,w:55,s:4.5};
     DEF.t=Math.round(Math.min(Math.max(TAU.a+TAU.b*DEF.icg,TAU.lo),TAU.hi)*100);
 
-    function randn(){var u=0,v=0;while(u===0)u=Math.random();while(v===0)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
+    // Seeded PRNG (mulberry32): the same inputs always give the same numbers, so the headline does
+    // not flicker between reloads. Reseeded at the start of every run of sim().
+    var SEED=20270124, rng=mulberry32(SEED);
+    function mulberry32(a){ return function(){ a|=0; a=a+0x6D2B79F5|0; var t=Math.imul(a^a>>>15,1|a);
+      t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+    function randn(){var u=0,v=0;while(u===0)u=rng();while(v===0)v=rng();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
     function t5(){var z=randn(),s=0;for(var i=0;i<5;i++){var g=randn();s+=g*g;}return (z/Math.sqrt(s/5))/1.29099;} // unit-sd Student-t(5)
     function clip(x,a,b){return x<a?a:(x>b?b:x);}
     function logistic(x){return 1/(1+Math.exp(-x));}
     function pfund(icg){return logistic(FUND.a+FUND.b*icg);}
 
     function sim(m0,k0,tau0,sigma,N){
+      rng=mulberry32(SEED);
       var win=0,fr=0,shares=new Float64Array(N),tsd=0.08;
       for(var i=0;i<N;i++){
         var m=clip(m0+sigma*t5(),1,75), k=clip(k0+sigma*t5(),1,75);
@@ -226,14 +250,16 @@
     }
 
 
+    var drawn=false;
     function draw(){
+      drawn=true;
       var v=vals();
-      document.getElementById('vm').textContent=v.m+'%';
-      document.getElementById('vk').textContent=v.k+'%';
-      document.getElementById('vicg').textContent=v.icg.toFixed(2);
+      document.getElementById('vm').textContent=nf(v.m,v.m%1?1:0)+'%';
+      document.getElementById('vk').textContent=nf(v.k,v.k%1?1:0)+'%';
+      document.getElementById('vicg').textContent=nf(v.icg,2);
       document.getElementById('vw').textContent=Math.round(v.w*100)+'%';
       document.getElementById('vt').textContent=Math.round(v.t*100)+'%';
-      document.getElementById('vs').textContent='±'+v.s+' pts';
+      document.getElementById('vs').textContent='±'+nf(v.s,v.s%1?1:0)+' pts';
 
       var r=sim(v.m,v.k,v.t,v.s,20000);
       var pf=pfund(v.icg);
@@ -242,28 +268,29 @@
       document.getElementById('pp').textContent=Math.round(r.p*100)+'%';
       document.getElementById('pf').textContent=Math.round(pf*100)+'%';
       var med=pct(0.5,r.shares),lo=pct(0.05,r.shares),hi=pct(0.95,r.shares);
-      document.getElementById('probband').textContent=med.toFixed(1)+'% · '+lo.toFixed(0)+'–'+hi.toFixed(0)+'%';
-      document.getElementById('frpath').textContent='Outright first-round wins: '+Math.round(r.fr*100)+'% of simulations; the rest of Milei’s wins come in the runoff.';
+      document.getElementById('probband').textContent=nf(med,1)+'% · '+lo.toFixed(0)+'–'+hi.toFixed(0)+'%';
+      document.getElementById('frpath').textContent=T('fc.frpath',{p:Math.round(r.fr*100)});
 
       var h=hist(r.shares);
-      Plotly.react('chart-dist',[{type:'bar',x:h.x,y:h.y,marker:{color:h.col},hovertemplate:'Milei runoff %{x:.0f}%<extra></extra>'}],
-        {paper_bgcolor:'rgba(0,0,0,0)',plot_bgcolor:'rgba(0,0,0,0)',bargap:0.02,showlegend:false,
+      var LAY={paper_bgcolor:'rgba(0,0,0,0)',plot_bgcolor:'rgba(0,0,0,0)',bargap:0.02,showlegend:false,
          margin:{l:14,r:14,t:10,b:50},font:{family:'Inter',size:11,color:INK},
-         xaxis:{title:{text:'Milei share in a Milei–Kicillof runoff (%)',font:{size:11,color:MUT}},ticksuffix:'%',range:[28,72],gridcolor:'#F2F0F8',zeroline:false,linecolor:LINE},
+         xaxis:{title:{text:T('fc.xaxis'),font:{size:11,color:MUT}},ticksuffix:'%',range:[28,72],gridcolor:'#F2F0F8',zeroline:false,linecolor:LINE},
          yaxis:{visible:false},
          shapes:[{type:'line',x0:50,x1:50,yref:'paper',y0:0,y1:1,line:{color:INK,width:1.5,dash:'dot'}}],
-         annotations:[{x:50,yref:'paper',y:1,yanchor:'bottom',text:'50% — runoff threshold',showarrow:false,font:{family:MONO,size:10,color:INK}},
-                      {xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'top',yshift:-46,showarrow:false,text:'Source: Francisco Olivero',font:{size:10,color:'#9CA1A9'}}]},CONFIG);
+         annotations:[{x:50,yref:'paper',y:1,yanchor:'bottom',text:T('fc.threshold'),showarrow:false,font:{family:MONO,size:10,color:INK}},
+                      {xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'top',yshift:-46,showarrow:false,text:T('c.credit'),font:{size:10,color:'#6B7178'}}]};
+      Plotly.react('chart-dist',[{type:'bar',x:h.x,y:h.y,marker:{color:h.col},hovertemplate:T('fc.hover')+' %{x:.0f}%<extra></extra>'}],
+        I?I.plotLayout(LAY):LAY,CONFIG);
 
       ledger(v);
     }
 
     function ledger(v){
       document.getElementById('ledger-f').innerHTML=
-        '<span class="chip">P = '+Math.round(v.w*100)+'%·polls + '+Math.round((1-v.w)*100)+'%·fundamentals</span>'+
-        '<span class="chip">20,000 draws · Student-t(5)</span>'+
-        '<span class="chip">Calibration: <b>2023</b> poll miss</span>'+
-        '<span class="chip">Fundamentals trained: <b>2003–2023</b></span>';
+        '<span class="chip">'+T('fc.chip1',{a:Math.round(v.w*100),b:Math.round((1-v.w)*100)})+'</span>'+
+        '<span class="chip">'+T('fc.chip2')+'</span>'+
+        '<span class="chip">'+T('fc.chip3')+'</span>'+
+        '<span class="chip">'+T('fc.chip4')+'</span>';
     }
 
     ['m','k','icg','w','t','s'].forEach(function(id){ document.getElementById(id).addEventListener('input',function(){ requestAnimationFrame(draw); }); });
@@ -276,7 +303,9 @@
     function seedSliders(){ ['m','k','icg','w','t','s'].forEach(function(id){ document.getElementById(id).value=DEF[id]; }); }
     function clampTo(id,val){ var el=document.getElementById(id); return Math.min(Math.max(val,+el.min),+el.max); }
 
-    draw();   // first paint from defaults; refined below once live data lands
+    // No first paint from the hard-coded defaults: the headline stays "—" until the live inputs
+    // land (or after 6 s, from the defaults, if they never do).
+    setTimeout(function(){ if(!drawn){ seedSliders(); draw(); } }, 6000);
 
     // Pull the latest Milei ICG straight from Evolution_ICG.xlsx (same logic as update_forecast.py)
     function loadXLSX(urls){ return new Promise(function(res,rej){ (function go(j){
@@ -322,7 +351,7 @@
       DEF.icg=clampTo('icg',icg);
       DEF.t=Math.round(Math.min(Math.max(TAU.a+TAU.b*DEF.icg,TAU.lo),TAU.hi)*100);
       seedSliders(); draw();
-    }).catch(function(){});
+    }).catch(function(){ if(!drawn){ seedSliders(); draw(); } });
 
   }
 })();

@@ -1,28 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Build your 2027 scenario — Argentina 2027</title>
-<meta name="description" content="Move the polls, confidence in the government and the Peronist nominee, and see how Milei's chance of winning in 2027 changes in the monitor's forecast model. Share your scenario. By Francisco M. Olivero.">
+<title data-i18n="sc.title">Armá tu escenario 2027 — Argentina 2027</title>
+<meta name="description" content="Mové las encuestas, la confianza en el gobierno y el candidato peronista, y mirá cómo cambia la chance de que Milei gane en 2027 según el modelo de pronóstico del monitor. Compartí tu escenario. Por Francisco M. Olivero." data-i18n-attr="content:sc.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Build your 2027 scenario — will Milei win?">
-<meta property="og:description" content="Move the polls, confidence in the government and the Peronist nominee, and see how Milei's chance of winning in 2027 changes in the monitor's forecast model. Share your scenario.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Armá tu escenario 2027: ¿gana Milei?" data-i18n-attr="content:sc.ogTitle">
+<meta property="og:description" content="Mové las encuestas, la confianza en el gobierno y el candidato peronista, y mirá cómo cambia la chance de que Milei gane en 2027 según el modelo de pronóstico del monitor. Compartí tu escenario." data-i18n-attr="content:sc.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/scenario.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/scenario.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Build your 2027 scenario — will Milei win?">
-<meta name="twitter:description" content="Move the polls, confidence in the government and the Peronist nominee, and see how Milei's chance of winning in 2027 changes in the monitor's forecast model. Share your scenario.">
+<meta name="twitter:title" content="Armá tu escenario 2027: ¿gana Milei?">
+<meta name="twitter:description" content="Mové las encuestas, la confianza en el gobierno y el candidato peronista, y mirá cómo cambia la chance de que Milei gane en 2027 según el modelo de pronóstico del monitor. Compartí tu escenario.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/scenario.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="scenario.js" defer></script>
 <style>
@@ -67,7 +73,7 @@
   .btn.primary:hover{filter:brightness(1.08)}
   .btn.ghost{background:#fff; color:var(--celeste-deep)}
   .sharelinks{display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:10px; font-size:13px; color:var(--muted)}
-  .sharelinks a,.sharelinks button{font:inherit; color:var(--celeste-deep); background:none; border:0; padding:0; cursor:pointer; text-decoration:none}
+  .sharelinks a,.sharelinks button{font:inherit; color:var(--celeste-deep); background:none; border:0; padding:6px 4px; cursor:pointer; text-decoration:none}
   .sharelinks a:hover,.sharelinks button:hover{text-decoration:underline}
   .cta{margin-top:16px; padding:14px 16px; background:#fff; border:1px solid var(--rule); border-left:4px solid var(--celeste); border-radius:6px}
   .cta h3{margin:0 0 4px; font-size:16px; line-height:1.25}
@@ -100,31 +106,34 @@
   <a class="brand" href="index.html">
     <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-name">Argentina 2027</span>
-    <span class="brand-by" data-s="byline"></span>
+    <span class="brand-by" data-s="byline">Monitor político de Francisco M. Olivero</span>
   </a>
+  <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   <div>
-    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=scenario" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-s="railSubscribe"></span></a>
-    <span class="subscribe-note" data-s="railSubscribeNote"></span>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=scenario" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-s="railSubscribe">Newsletter semanal</span></a>
+    <span class="subscribe-note" data-s="railSubscribeNote">Una actualización semanal del monitor en tu correo, gratis.</span>
   </div>
 
-  <nav class="nav-group" aria-label="The race">
-    <h3 data-s="navRace"></h3>
-    <a href="index.html" data-s="navBack"></a>
-    <a href="index.html#forecast" class="out" data-s="navForecast"></a>
-    <a href="#scenario" class="active" data-s="navScenario"></a>
-    <a href="#how" data-s="navHow"></a>
+  <nav class="nav-group" aria-label="La carrera" data-i18n-attr="aria-label:sc.navRace">
+    <h3 data-s="navRace">La carrera</h3>
+    <a href="index.html" data-s="navBack">← Volver al monitor</a>
+    <a href="index.html#forecast" class="out" data-s="navForecast">Pronóstico 2027</a>
+    <a href="#scenario" class="active" data-s="navScenario">Armá tu escenario</a>
+    <a href="#how" data-s="navHow">Cómo funciona</a>
+    <a href="forecast.html" class="out" data-s="navForecastPage">Explorá el modelo</a>
+    <a href="pollsters.html" class="out" data-s="navPollsters">Ranking de encuestadoras</a>
   </nav>
-  <div class="rail-foot"><span data-s="railFoot"></span> <span id="updated">—</span></div>
+  <div class="rail-foot"><span data-s="railFoot">Pronóstico oficial actualizado el</span> <span id="updated">—</span></div>
 </aside>
 
 <main id="top">
   <header class="hero">
-    <h1 data-s="h1"></h1>
-    <p class="stand" data-s="stand"></p>
+    <h1 data-s="h1">Armá tu escenario 2027</h1>
+    <p class="stand" data-s="stand">Cambiá las encuestas, la confianza en el gobierno y el candidato peronista, y mirá qué dice el modelo de pronóstico del monitor sobre <b>la chance de que gane Milei</b>. Después, compartí tu escenario.</p>
   </header>
 
   <section class="block" id="scenario" data-am-share="1">
-    <noscript><p class="sc-err">This page needs JavaScript to run the forecast model in your browser.</p></noscript>
+    <noscript><p class="sc-err">Esta página necesita JavaScript para correr el modelo de pronóstico en tu navegador.</p></noscript>
     <div class="sc-grid">
       <div class="controls">
         <div class="sc-presets" id="presets" role="group"></div>
@@ -133,7 +142,7 @@
       </div>
 
       <div class="result" id="result" aria-live="polite">
-        <p class="lbl" data-s="resultLabel"></p>
+        <p class="lbl" data-s="resultLabel">Chance de que gane Milei en tu escenario</p>
         <div class="big"><span class="p" id="res-p">—</span><span class="delta" id="res-delta"></span></div>
         <p class="official" id="res-official"></p>
         <p class="paths" id="res-paths"></p>
@@ -146,9 +155,9 @@
         </div>
         <div class="sharelinks" id="sharelinks"></div>
         <div class="cta">
-          <h3 data-s="ctaTitle"></h3>
-          <p data-s="ctaText"></p>
-          <a class="subscribe" id="cta-link" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=scenario" target="_blank" rel="noopener" data-s="ctaButton"></a>
+          <h3 data-s="ctaTitle">Recibí el pronóstico oficial cada semana</h3>
+          <p data-s="ctaText">El pronóstico, las encuestas nuevas y qué se movió, en un correo breve de La Gente Pide. Gratis.</p>
+          <a class="subscribe" id="cta-link" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=scenario" target="_blank" rel="noopener" data-s="ctaButton">Suscribite a La Gente Pide</a>
         </div>
       </div>
     </div>
@@ -159,14 +168,14 @@
   </section>
 
   <footer class="sources" id="sources">
-    <h2 data-s="sourcesTitle"></h2>
+    <h2 data-s="sourcesTitle">Fuente</h2>
     <ul id="sources-list"></ul>
   </footer>
 </main>
 </div>
 
 <div class="mbar" id="mbar" aria-hidden="true">
-  <span><span data-s="mbarLabel"></span> <b id="mbar-p">—</b> <span class="delta" id="mbar-delta"></span></span>
+  <span><span data-s="mbarLabel">Milei</span> <b id="mbar-p">—</b> <span class="delta" id="mbar-delta"></span></span>
   <button type="button" id="mbar-share"></button>
 </div>
 </body>
