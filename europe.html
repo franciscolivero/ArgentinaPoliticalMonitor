@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0F2238">
-<title>Europe Leader Approval</title>
-<meta name="description" content="Approval of European heads of government, averaged from pollsters, Wikipedia poll tables and the press, updated daily. By Francisco M. Olivero.">
+<title data-i18n="eu.title">Aprobación de los líderes europeos</title>
+<meta name="description" content="La aprobación de los jefes de gobierno europeos, promediada a partir de encuestadoras, tablas de encuestas de Wikipedia y la prensa, actualizada todos los días. Por Francisco M. Olivero." data-i18n-attr="content:eu.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
@@ -19,19 +19,25 @@
   @media (max-width:900px){ .grid{grid-template-columns:1fr} }
 </style>
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/europe.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/europe.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/europe.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/europe.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Europe leader approval">
-<meta property="og:description" content="Approval of European heads of government, averaged from pollsters, Wikipedia poll tables and the press, updated daily. By Francisco M. Olivero.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Aprobación de los líderes europeos" data-i18n-attr="content:eu.ogTitle">
+<meta property="og:description" content="La aprobación de los jefes de gobierno europeos, promediada a partir de encuestadoras, tablas de encuestas de Wikipedia y la prensa, actualizada todos los días. Por Francisco M. Olivero." data-i18n-attr="content:eu.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/europe.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/europe.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Europe leader approval">
-<meta name="twitter:description" content="Approval of European heads of government, averaged from pollsters, Wikipedia poll tables and the press, updated daily. By Francisco M. Olivero.">
+<meta name="twitter:title" content="Aprobación de los líderes europeos">
+<meta name="twitter:description" content="La aprobación de los jefes de gobierno europeos, promediada a partir de encuestadoras, tablas de encuestas de Wikipedia y la prensa, actualizada todos los días. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/europe.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="engage.js" defer></script>
 </head>
@@ -42,34 +48,38 @@
   <a class="brand" href="index.html">
     <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-name">Argentina 2027</span>
-    <span class="brand-by">Political monitor by Francisco M. Olivero</span>
+    <span class="brand-by" data-i18n="c.byline">Monitor político de Francisco M. Olivero</span>
   </a>
+  <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   <div>
-    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=europe" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Weekly newsletter</a>
-    <span class="subscribe-note">A weekly update of the monitor in your inbox, free.</span>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=europe" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <span class="subscribe-note" data-i18n="c.railSubscribeNote">Una actualización semanal del monitor en tu correo, gratis.</span>
   </div>
 
   <nav class="nav-group" aria-label="Monitor">
     <h3>Monitor</h3>
     <a href="index.html">← Argentina</a>
-    <a href="governors.html">Governors</a>
-    <a href="latam.html">Latin America</a>
+    <a href="governors.html" data-i18n="c.navGovernors">Gobernadores</a>
+    <a href="scenario.html" class="out" data-i18n="c.navScenario">Armá tu escenario</a>
+    <a href="forecast.html" class="out" data-i18n="c.navForecastPage">Explorá el modelo</a>
+    <a href="pollsters.html" class="out" data-i18n="c.navPollsters">Ranking de encuestadoras</a>
+    <a href="latam.html" data-i18n="c.navLatamShort">América Latina</a>
   </nav>
-  <nav class="nav-group" aria-label="Europe" id="nav-countries">
-    <h3>Europe</h3>
+  <nav class="nav-group" aria-label="Europa" id="nav-countries" data-i18n-attr="aria-label:c.navEuropeShort">
+    <h3 data-i18n="c.navEuropeShort">Europa</h3>
     <a href="#ranking">Ranking</a>
   </nav>
-  <div class="rail-foot">Updated <span id="updated">—</span></div>
+  <div class="rail-foot"><span data-i18n="c.updated">Actualizado</span> <span id="updated">—</span></div>
 </aside>
 
 <main id="top">
   <header class="hero">
-    <h1>Europe</h1>
-    <p class="stand">How Europe’s heads of government are rated at home. Updated every day.</p>
+    <h1 data-i18n="c.navEuropeShort">Europa</h1>
+    <p class="stand" data-i18n="eu.stand">Cómo evalúan a los jefes de gobierno de Europa en sus propios países. Se actualiza todos los días.</p>
   </header>
 
   <section class="block" id="ranking">
-    <h2>Approval of the head of government, latest average</h2>
+    <h2 data-i18n="eu.hRank">Aprobación del jefe de gobierno: último promedio</h2>
     <div class="plot" id="chart-rank" style="height:520px"></div>
   </section>
 
@@ -77,15 +87,15 @@
   <div class="grid" id="grid"></div>
 
   <footer class="sources">
-    <h2>Sources</h2>
-    <ul>
-      <li><b>Pollsters’ own releases</b>: ARD-DeutschlandTrend (infratest dimap), the share satisfied with the Chancellor each month; YouGov’s monthly EuroTrack, which asks Britons, French, Germans, Italians and Spaniards whether they have a favourable opinion of their own leader. EuroTrack measures favourability rather than approval and is labelled as such.</li>
-      <li><b>Wikipedia</b> poll tables for the United Kingdom, France, Spain, Italy, Poland and Portugal, where every published poll of the leader or the government is listed.</li>
-      <li><b>Multi-country trackers</b>: Morning Consult’s Global Leader Approval (April 2026 reading) and press reports of it.</li>
-      <li><b>Google News</b>, searched daily in each country’s language and edition and by pollster name. A poll is kept when the headline names the sitting leader and gives the share that approves of, is satisfied with or trusts the leader or the government; voting-intention stories are left out, and headlines that do not name the pollster count at half weight. Headlines about the government rather than the leader count for the country whose edition published them. Press reports are placed four days before publication.</li>
-      <li><b>Question wording varies</b> by country and pollster (approve, satisfied, trust, doing well). Each country’s line mixes its own pollsters, so levels compare better within a country than across countries.</li>
-      <li><b>Average</b>: Gaussian-kernel poll average with a 21-day bandwidth; a pollster publishing several times a month counts as one voice in that month. Countries with fewer than two polls stay off the page until a second one arrives.</li>
-      <li><b>No forecast</b>: unlike the Latin America page, Europe shows approval only.</li>
+    <h2 data-i18n="c.sources">Fuentes</h2>
+    <ul data-i18n-html="eu.srcList">
+      <li><b>Comunicados de las propias encuestadoras</b>: el ARD-DeutschlandTrend (infratest dimap), con el porcentaje satisfecho con el canciller cada mes; el EuroTrack mensual de YouGov, que pregunta a británicos, franceses, alemanes, italianos y españoles si tienen una opinión favorable de su propio líder. EuroTrack mide imagen favorable y no aprobación, y así se indica.</li>
+      <li><b>Wikipedia</b>: tablas de encuestas del Reino Unido, Francia, España, Italia, Polonia y Portugal, donde figura cada encuesta publicada sobre el líder o el gobierno.</li>
+      <li><b>Seguimientos multinacionales</b>: el Global Leader Approval de Morning Consult (medición de abril de 2026) y las notas de prensa sobre él.</li>
+      <li><b>Google News</b>, consultado todos los días en el idioma y la edición de cada país y por nombre de encuestadora. Una encuesta se incluye cuando el titular nombra al líder en ejercicio y da el porcentaje que aprueba al líder o al gobierno, está satisfecho con él o confía en él; las notas de intención de voto quedan afuera, y los titulares que no nombran a la encuestadora valen la mitad. Los titulares sobre el gobierno, y no sobre el líder, cuentan para el país cuya edición los publicó. Las notas de prensa se ubican cuatro días antes de su publicación.</li>
+      <li><b>La pregunta cambia</b> según el país y la encuestadora (aprueba, está satisfecho, confía, lo hace bien). La línea de cada país mezcla sus propias encuestadoras, así que los niveles se comparan mejor dentro de un país que entre países.</li>
+      <li><b>Promedio</b>: promedio de encuestas con kernel gaussiano y un ancho de banda de 21 días; una encuestadora que publica varias veces en un mes cuenta como una sola voz en ese mes. Los países con menos de dos encuestas quedan fuera de la página hasta que llega una segunda.</li>
+      <li><b>Sin pronóstico</b>: a diferencia de la página de América Latina, la de Europa muestra solo la aprobación.</li>
     </ul>
   </footer>
 </main>
@@ -102,8 +112,11 @@
   load(0);
 
   var C={ink:'#0F2238', muted:'#5B6B7C', line:'#DDE3EA', grid:'#E9EEF3', pos:'#24875A', neg:'#C8443A', bar:'#75AADB', ar:'#0F2238'};
+  var T=window.T||function(k){return k;}, I=window.I18N;
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  if(I) MON=MON.map(function(m,i){ return I.monShort(i); });
   function fmtDay(d){var p=d.split('-'); return (+p[2])+' '+MON[+p[1]-1]+' '+p[0];}
+  function cn(c){ return I?I.country(c):c; }
   var CONFIG={displayModeBar:'hover', displaylogo:false, responsive:true,
     modeBarButtonsToRemove:['select2d','lasso2d','autoScale2d','toggleSpikelines'],
     toImageButtonOptions:{format:'png', scale:2, filename:'europe-approval-francisco-olivero'}};
@@ -114,19 +127,20 @@
     Object.assign(b,o||{});
     b.margin=b.margin||{l:40,r:16,t:8,b:36}; b.margin.b+=22;
     b.annotations=(b.annotations||[]).concat([{xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'bottom',
-      yshift:-(b.margin.b-2),showarrow:false,text:'Source: Francisco Olivero',font:{family:'Archivo, sans-serif',size:11,color:'#8C99A7'}}]);
-    return b;
+      yshift:-(b.margin.b-2),showarrow:false,text:T('c.credit'),font:{family:'Archivo, sans-serif',size:11,color:'#6B7178'}}]);
+    return I?I.plotLayout(b):b;
   }
   var MIN_POLLS=2;   // a country with a single observation is left off the page until a second one arrives
   function last(a){ return a&&a.length?a[a.length-1]:null; }
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 
   function go(){
+    if(I) CONFIG=I.plotCfg(CONFIG);   // Plotly is loaded by now
     Promise.all([
       fetch('europe_approval.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); })
     ]).then(function(res){ render(res[0]); })
       .catch(function(){
-        document.getElementById('chart-rank').innerHTML='<div class="empty">The data file europe_approval.json could not be loaded. Run the “Update Europe approval” action once, then reload.</div>';
+        document.getElementById('chart-rank').innerHTML='<div class="empty">'+T('eu.loadError')+'</div>';
       });
   }
 
@@ -144,44 +158,44 @@
     rows.sort(function(a,b){return a.v-b.v;});
     var today=new Date();
     rows.forEach(function(r){ r.stale=r.d && (today-new Date(r.d+'T00:00:00Z'))/86400000>75; });
-    var labels=rows.map(function(r){return r.name+' ('+r.country+')'+(r.stale?' · last poll '+MON[+r.d.slice(5,7)-1]:'');});
+    var labels=rows.map(function(r){return r.name+' ('+cn(r.country)+')'+(r.stale?T('lat.lastPoll',{m:MON[+r.d.slice(5,7)-1]}):'');});
     document.getElementById('chart-rank').style.height=Math.max(260,rows.length*38+70)+'px';
     Plotly.newPlot('chart-rank',[{type:'bar',orientation:'h',y:labels,x:rows.map(function(r){return r.v;}),
       marker:{color:rows.map(function(r){return r.ar?C.ar:(r.stale?'#C9D6E3':C.bar);})},
       text:rows.map(function(r){return r.v.toFixed(0)+'%';}), textposition:'outside', cliponaxis:false,
       textfont:{family:'Archivo',size:13,color:C.ink},
       customdata:rows.map(function(r){return [r.n, fmtDay(r.d)];}),
-      hovertemplate:'<b>%{y}</b><br>%{x:.1f}% approve (average)<br>%{customdata[0]} polls · last %{customdata[1]}<extra></extra>'}],
+      hovertemplate:'<b>%{y}</b><br>'+T('lat.rankHover')+'<extra></extra>'}],
       lay({margin:{l:10,r:44,t:6,b:30}, bargap:0.32,
         xaxis:{range:[0,100], ticksuffix:'%', gridcolor:C.grid, linecolor:C.line, tickfont:{size:11,color:C.muted}, zeroline:false},
         yaxis:{automargin:true, tickfont:{size:13,color:C.ink}}}), CONFIG);
 
     // ---- per-country small multiples ----
     var grid=document.getElementById('grid'), nav=document.getElementById('nav-countries');
-    codes.sort(function(a,b){ return L.countries[a].country.localeCompare(L.countries[b].country); });
+    codes.sort(function(a,b){ return cn(L.countries[a].country).localeCompare(cn(L.countries[b].country)); });
     codes.forEach(function(c){
       var k=L.countries[c], id='c-'+c.toLowerCase();
       if((k.polls||[]).length<MIN_POLLS) return;
       var sec=document.createElement('section'); sec.className='block'; sec.id=id;
-      sec.innerHTML='<h2>'+esc(k.country)+'<span>'+esc(k.leader)+(k.office?' · '+esc(k.office.toLowerCase()):'')+'</span></h2><div class="plot" id="p-'+id+'" style="height:300px"></div>';
+      sec.innerHTML='<h2>'+esc(cn(k.country))+'<span>'+esc(k.leader)+(k.office?' · '+esc(I?I.office(k.office,k.leader):k.office.toLowerCase()):'')+'</span></h2><div class="plot" id="p-'+id+'" style="height:300px"></div>';
       grid.appendChild(sec);
-      var a=document.createElement('a'); a.href='#'+id; a.textContent=k.country; nav.appendChild(a);
+      var a=document.createElement('a'); a.href='#'+id; a.textContent=cn(k.country); nav.appendChild(a);
       var polls=k.polls||[];
       if(!polls.length){
-        document.getElementById('p-'+id).outerHTML='<div class="empty">No approval polls for '+esc(k.leader)+' found yet. The daily search adds them as they are published.</div>';
+        document.getElementById('p-'+id).outerHTML='<div class="empty">'+T('lat.noPolls',{n:esc(k.leader)})+'</div>';
         return;
       }
       var t=[], ann=[];
-      [['approve','Approve',C.pos],['disapprove','Disapprove',C.neg]].forEach(function(s){
+      [['approve',T('idx.approve'),C.pos],['disapprove',T('idx.disapprove'),C.neg]].forEach(function(s){
         var pp=polls.filter(function(p){return p[s[0]]!=null;}); if(!pp.length) return;
         t.push({x:pp.map(function(p){return p.date;}), y:pp.map(function(p){return p[s[0]];}), mode:'markers', type:'scatter',
           marker:{size:7,color:s[2],opacity:0.35},
-          customdata:pp.map(function(p){return [p.firm,(p.approx?'≈ ':'')+fmtDay(p.date)];}),
+          customdata:pp.map(function(p){return [(window.LANG==='es'?String(p.firm).replace(/\(favourability\)/i,'(favorabilidad)'):p.firm),(p.approx?'≈ ':'')+fmtDay(p.date)];}),
           hovertemplate:'<b>%{customdata[0]}</b> · %{customdata[1]}<br>'+s[1]+' %{y:.1f}%<extra></extra>'});
         var av=k.avg&&k.avg[s[0]];
         if(av&&av.values&&av.values.length>1){
           t.push({x:av.dates, y:av.values, mode:'lines', type:'scatter', line:{color:s[2],width:2.6,shape:'spline',smoothing:0.5},
-            hovertemplate:s[1]+' average<br>%{x|%d %b %Y}: %{y:.1f}%<extra></extra>'});
+            hovertemplate:T('lat.avgHover',{s:s[1]})+'<br>%{x|%d %b %Y}: %{y:.1f}%<extra></extra>'});
         }
         var lv=av&&av.values&&av.values.length?last(av.values):last(pp).value;
         var lx=av&&av.dates&&av.dates.length?last(av.dates):last(pp).date;

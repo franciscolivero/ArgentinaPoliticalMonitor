@@ -1,29 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0F2238">
-<title>Argentina 2027 — Political Monitor</title>
-<meta name="description" content="Polls, presidential approval, government confidence and prediction markets ahead of Argentina's 2027 general election. By Francisco M. Olivero.">
+<title data-i18n="idx.title">Argentina 2027 — Monitor político</title>
+<meta name="description" content="Encuestas, aprobación presidencial, confianza en el gobierno, mercados de predicción y un pronóstico diario de cara a las elecciones generales de 2027 en Argentina. Por Francisco M. Olivero." data-i18n-attr="content:idx.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Argentina 2027 — Political Monitor">
-<meta property="og:description" content="Polls, presidential approval, government confidence and prediction markets ahead of Argentina's 2027 general election. By Francisco M. Olivero.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Argentina 2027 — Monitor político" data-i18n-attr="content:idx.ogTitle">
+<meta property="og:description" content="Encuestas, aprobación presidencial, confianza en el gobierno, mercados de predicción y un pronóstico diario de cara a las elecciones generales de 2027 en Argentina. Por Francisco M. Olivero." data-i18n-attr="content:idx.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/index.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Argentina 2027 — Political Monitor">
-<meta name="twitter:description" content="Polls, presidential approval, government confidence and prediction markets ahead of Argentina's 2027 general election. By Francisco M. Olivero.">
+<meta name="twitter:title" content="Argentina 2027 — Monitor político">
+<meta name="twitter:description" content="Encuestas, aprobación presidencial, confianza en el gobierno, mercados de predicción y un pronóstico diario de cara a las elecciones generales de 2027 en Argentina. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/index.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="engage.js" defer></script>
 <script type="application/ld+json">
@@ -37,7 +43,7 @@
    "name": "Argentina 2027 Monitor",
    "alternateName": "Argentina 2027 Political Monitor",
    "description": "Polls, presidential approval, government confidence, prediction markets and a daily forecast ahead of Argentina's 2027 general election.",
-   "inLanguage": "en",
+   "inLanguage": ["es", "en"],
    "author": {
     "@id": "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/#author"
    },
@@ -111,7 +117,7 @@
     "name": "Argentina"
    },
    "creditText": "Argentina 2027 Monitor by Francisco M. Olivero (newsletter La Gente Pide)",
-   "inLanguage": "en"
+   "inLanguage": ["es", "en"]
   },
   {
    "@type": "Dataset",
@@ -157,7 +163,7 @@
     "name": "Argentina"
    },
    "creditText": "Argentina 2027 Monitor by Francisco M. Olivero (newsletter La Gente Pide)",
-   "inLanguage": "en"
+   "inLanguage": ["es", "en"]
   },
   {
    "@type": "Dataset",
@@ -204,7 +210,7 @@
     "name": "Argentina"
    },
    "creditText": "Argentina 2027 Monitor by Francisco M. Olivero (newsletter La Gente Pide)",
-   "inLanguage": "en"
+   "inLanguage": ["es", "en"]
   }
  ]
 }
@@ -217,149 +223,188 @@
   <a class="brand" href="#top">
     <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-name">Argentina 2027</span>
-    <span class="brand-by">Political monitor by Francisco M. Olivero</span>
+    <span class="brand-by" data-i18n="c.byline">Monitor político de Francisco M. Olivero</span>
   </a>
+  <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   <div>
-    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=index" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Weekly newsletter</a>
-    <span class="subscribe-note">A weekly update of the monitor in your inbox, free.</span>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=index" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <span class="subscribe-note" data-i18n="c.railSubscribeNote">Una actualización semanal del monitor en tu correo, gratis.</span>
   </div>
 
-  <nav class="nav-group" aria-label="The race">
-    <h3>The race</h3>
-    <a href="#forecast">Forecast 2027</a>
-    <a href="scenario.html" class="out">Build your scenario</a>
+  <nav class="nav-group" aria-label="La carrera" data-i18n-attr="aria-label:idx.navRace">
+    <h3 data-i18n="idx.navRace">La carrera</h3>
+    <a href="#forecast" data-i18n="idx.navForecast">Pronóstico 2027</a>
+    <a href="scenario.html" class="out" data-i18n="c.navScenario">Armá tu escenario</a>
+    <a href="forecast.html" class="out" data-i18n="c.navForecastPage">Explorá el modelo</a>
     <a href="#h2h">Milei vs. Kicillof</a>
-    <a href="#rivals">Kicillof or Massa</a>
-    <a href="#espacio">Vote by space</a>
+    <a href="#rivals" data-i18n="idx.navRivals">Kicillof o Massa</a>
+    <a href="#espacio" data-i18n="idx.navEspacio">Voto por espacio</a>
     <a href="#alianza">LLA + PRO</a>
   </nav>
-  <nav class="nav-group" aria-label="The government">
-    <h3>The government</h3>
-    <a href="#approval">Approval</a>
-    <a href="#icg">Confidence index</a>
-    <a href="#icg-comp">Index components</a>
-    <a href="#by-president">By president</a>
-    <a href="#implied">Implied vote</a>
-    <a href="#icg-votes">ICG and elections</a>
+  <nav class="nav-group" aria-label="El gobierno" data-i18n-attr="aria-label:idx.navGov">
+    <h3 data-i18n="idx.navGov">El gobierno</h3>
+    <a href="#approval" data-i18n="idx.navApproval">Aprobación</a>
+    <a href="#icg" data-i18n="idx.navIcg">Índice de confianza</a>
+    <a href="#icg-comp" data-i18n="idx.navIcgComp">Componentes del índice</a>
+    <a href="#by-president" data-i18n="idx.navByPres">Por presidente</a>
+    <a href="#implied" data-i18n="idx.navImplied">Voto implícito</a>
+    <a href="#icg-votes" data-i18n="idx.navIcgVotes">ICG y elecciones</a>
   </nav>
-  <nav class="nav-group" aria-label="Markets and more">
-    <h3>Markets and more</h3>
+  <nav class="nav-group" aria-label="Mercados y más" data-i18n-attr="aria-label:idx.navMore">
+    <h3 data-i18n="idx.navMore">Mercados y más</h3>
     <a href="#market">Polymarket</a>
-    <a href="governors.html" class="out">Governors</a>
-    <a href="latam.html" class="out">Latin America approval</a>
-    <a href="europe.html" class="out">Europe approval</a>
-    <a href="#sources">Sources</a>
+    <a href="governors.html" class="out" data-i18n="c.navGovernors">Gobernadores</a>
+    <a href="pollsters.html" class="out" data-i18n="c.navPollsters">Ranking de encuestadoras</a>
+    <a href="latam.html" class="out" data-i18n="c.navLatam">Aprobación en América Latina</a>
+    <a href="europe.html" class="out" data-i18n="c.navEurope">Aprobación en Europa</a>
+    <a href="#sources" data-i18n="c.sources">Fuentes</a>
   </nav>
-  <div class="rail-foot">Updated <span id="updated">—</span></div>
+  <div class="rail-foot"><span data-i18n="c.updated">Actualizado</span> <span id="updated">—</span></div>
 </aside>
 
 <main id="top">
 
   <header class="hero">
     <h1>Argentina<br>2027</h1>
-    <p class="stand" id="stand">Polls, presidential approval, confidence in government and prediction markets ahead of the general election.</p>
-    <div class="count"><span class="num" id="days">—</span><span class="lbl">days to the vote, 24 October 2027</span></div>
-    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=index" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get the weekly update by email</a>
+    <p class="stand" id="stand" data-i18n="idx.stand">Encuestas, aprobación presidencial, confianza en el gobierno y mercados de predicción de cara a las elecciones generales.</p>
+    <div class="kpi" id="kpi">
+      <span class="kpi-num" id="kpi-p">—</span>
+      <span class="kpi-txt">
+        <span class="kpi-lbl" data-i18n="idx.kpiLbl">chance de que Milei gane en 2027</span>
+        <span class="kpi-meta"><span data-i18n="idx.kpiModel">Modelo de simulación del monitor</span><span id="kpi-delta"></span> · <a href="#forecast" data-i18n="idx.kpiLink">ver el pronóstico</a></span>
+      </span>
+    </div>
+    <div class="count"><span class="num" id="days">—</span><span class="lbl" data-i18n="idx.daysLbl">días para la elección, el 24 de octubre de 2027</span></div>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=index" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="idx.heroSubscribe">Recibí la actualización semanal por correo</span></a>
+    <p class="hero-upd"><span data-i18n="c.updated">Actualizado</span> <span id="updated-m">—</span></p>
   </header>
+  <script>
+  /* Hero number: chance that Milei wins (Simulation model), read straight from forecast_sim.json
+     without waiting for the charts. Shows "—" until it arrives; the change is against the value a week earlier. */
+  (function(){
+    var el=document.getElementById('kpi-p'), dl=document.getElementById('kpi-delta');
+    function T(k,v){ return window.T?window.T(k,v):k; }
+    fetch('forecast_sim.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(S){
+      if(!S||!S.latest||typeof S.latest.p!=='number') return;
+      var p=Math.round(S.latest.p*100); el.textContent=p+'%';
+      var sr=S.series||{}, ds=sr.date||[], ps=sr.p||[];
+      var t0=Date.parse((S.latest.date||ds[ds.length-1])+'T00:00:00Z')-7*864e5, prev=null;
+      for(var i=ds.length-1;i>=0;i--){ if(Date.parse(ds[i]+'T00:00:00Z')<=t0 && ps[i]!=null){ prev=ps[i]; break; } }
+      if(prev==null) return;
+      var d=p-Math.round(prev*100), u=T(Math.abs(d)===1?'idx.pt':'idx.pts');
+      dl.className='kpi-delta'+(d>0?' up':d<0?' down':'');
+      dl.textContent=' · '+(d===0?T('idx.kpiSame'):T(d>0?'idx.kpiUp':'idx.kpiDown',{d:Math.abs(d),u:u}));
+    }).catch(function(){});
+    // "Updated" date, early (the charts fill it again when they load)
+    document.addEventListener('DOMContentLoaded',function(){
+      try{
+        var raw=document.getElementById('appdata').textContent.replace(/\/\*\s*DATA_(START|END)\s*\*\//g,'');
+        var u=(JSON.parse(raw).meta||{}).updated;
+        if(u&&window.I18N) ['updated','updated-m'].forEach(function(id){ var e=document.getElementById(id); if(e&&e.textContent==='—') e.textContent=window.I18N.day(u.slice(0,10)); });
+      }catch(e){}
+    });
+  })();
+  </script>
 
   <section class="block" id="forecast">
-    <h2>Chance that Milei wins the 2027 presidential election</h2>
+    <h2 data-i18n="idx.hForecast">Chance de que Milei gane la elección presidencial de 2027</h2>
     <div class="plot" id="chart-forecast" style="height:420px"></div>
     <p class="fc-stats" id="fc-stats"></p>
+    <p class="fc-cta"><a href="scenario.html" data-i18n="idx.fcCta">Armá tu escenario →</a></p>
   </section>
 
   <section class="block" id="h2h">
-    <h2>Milei vs. Kicillof, runoff voting intention</h2>
+    <h2 data-i18n="idx.hH2h">Milei vs. Kicillof: intención de voto en el balotaje</h2>
     <div class="plot" id="chart-h2h" style="height:420px"></div>
   </section>
 
   <section class="block" id="rivals">
-    <h2>Runoff polls: Milei's lead over Kicillof and over Massa</h2>
+    <h2 data-i18n="idx.hRivals">Encuestas de balotaje: la ventaja de Milei sobre Kicillof y sobre Massa</h2>
     <div class="plot" id="chart-rivals" style="height:420px"></div>
   </section>
 
   <section class="block" id="espacio">
-    <h2>National vote intention by political space</h2>
+    <h2 data-i18n="idx.hEspacio">Intención de voto nacional por espacio político</h2>
     <div class="plot" id="chart-espacio" style="height:440px"></div>
   </section>
 
   <section class="block" id="alianza">
-    <h2>If La Libertad Avanza and the PRO ran together</h2>
+    <h2 data-i18n="idx.hAlianza">Si La Libertad Avanza y el PRO fueran juntos</h2>
     <div class="plot" id="chart-alianza" style="height:440px"></div>
   </section>
 
   <section class="block" id="approval">
-    <h2>Milei approval rating, polling average</h2>
+    <h2 data-i18n="idx.hApproval">Aprobación de la gestión de Milei: promedio de encuestas</h2>
     <div class="plot" id="chart-approval" style="height:440px"></div>
   </section>
 
   <section class="block" id="icg">
-    <h2>Confidence in Government Index (ICG)</h2>
+    <h2 data-i18n="idx.hIcg">Índice de Confianza en el Gobierno (ICG)</h2>
     <div class="plot" id="chart-icg" style="height:380px"></div>
   </section>
 
   <section class="block" id="icg-comp">
-    <h2>ICG components</h2>
+    <h2 data-i18n="idx.hIcgComp">Componentes del ICG</h2>
     <div class="plot" id="chart-icg-comp" style="height:420px"></div>
   </section>
 
   <section class="block" id="by-president">
-    <h2>Confidence in government by president</h2>
+    <h2 data-i18n="idx.hByPres">Confianza en el gobierno por presidente</h2>
     <div class="plot" id="chart-president" style="height:460px"></div>
   </section>
 
   <section class="block" id="implied">
-    <h2>Implied vote intention by president (ICG × 20)</h2>
+    <h2 data-i18n="idx.hImplied">Intención de voto implícita por presidente (ICG × 20)</h2>
     <div class="plot" id="chart-president-vi" style="height:460px"></div>
   </section>
 
   <section class="block" id="icg-votes">
-    <h2>Confidence in government and the incumbent's vote, 2005–2025</h2>
+    <h2 data-i18n="idx.hIcgVotes">Confianza en el gobierno y voto del oficialismo, 2005–2025</h2>
     <div class="plot" id="chart-icg-votes" style="height:460px"></div>
   </section>
 
   <section class="block" id="market">
-    <h2>Polymarket, election winner odds</h2>
+    <h2 data-i18n="idx.hMarket">Polymarket: probabilidades de ganar la elección</h2>
     <div class="plot" id="chart-market" style="height:430px"></div>
   </section>
 
   <footer class="sources" id="sources">
-    <h2>Sources</h2>
-    <ul>
-      <li><b>EncuestAR</b> poll aggregator for the runoff and vote-by-space series (<a href="https://encuestar.netlify.app/encuestas/" target="_blank" rel="noopener">polls</a>, <a href="https://encuestar.netlify.app/carrera/voto-nacional-espacio/" target="_blank" rel="noopener">vote by space</a>). Each poll belongs to the firm that ran it. The LLA + PRO line is the sum of the two averages, not a measured ticket.</li>
-      <li><b>Approval</b> polls of Milei's <i>gestión</i> from national pollsters, compiled from EncuestAR, the firms' releases and press coverage, averaged with the <a href="https://www.natesilver.net/p/silver-bulletin-polling-average-methodology" target="_blank" rel="noopener">Silver Bulletin method</a>. Every poll and its source link is in <code>approval_polls.csv</code>.</li>
-      <li><b>ICG</b>, Universidad Torcuato Di Tella, monthly, 0–5 scale (<a href="https://www.utdt.edu//ver_contenido.php?id_contenido=1439&id_item_menu=2964" target="_blank" rel="noopener">reports</a>).</li>
-      <li><b>Polymarket</b>, Argentina Presidential Election Winner market.</li>
-      <li><b>Elections</b>: incumbent's first-round presidential share, or national Chamber of Deputies share in midterms, from official results.</li>
+    <h2 data-i18n="idx.fSources">Fuentes</h2>
+    <ul data-i18n-html="idx.fSrcList">
+      <li><b>EncuestAR</b>, agregador de encuestas, para las series de balotaje y de voto por espacio (<a href="https://encuestar.netlify.app/encuestas/" target="_blank" rel="noopener">encuestas</a>, <a href="https://encuestar.netlify.app/carrera/voto-nacional-espacio/" target="_blank" rel="noopener">voto por espacio</a>). Cada encuesta pertenece a la consultora que la hizo. La línea LLA + PRO es la suma de los dos promedios, no una boleta medida.</li>
+      <li><b>Aprobación</b>: encuestas de aprobación de la gestión de Milei hechas por encuestadoras nacionales, recopiladas de EncuestAR, de los comunicados de las consultoras y de la prensa, y promediadas con el <a href="https://www.natesilver.net/p/silver-bulletin-polling-average-methodology" target="_blank" rel="noopener">método de Silver Bulletin</a>. Cada encuesta, con el enlace a su fuente, está en <code>approval_polls.csv</code>.</li>
+      <li><b>ICG</b>, Universidad Torcuato Di Tella, mensual, escala de 0 a 5 (<a href="https://www.utdt.edu//ver_contenido.php?id_contenido=1439&id_item_menu=2964" target="_blank" rel="noopener">informes</a>).</li>
+      <li><b>Polymarket</b>, mercado “Argentina Presidential Election Winner”.</li>
+      <li><b>Elecciones</b>: porcentaje del oficialismo en la primera vuelta presidencial o, en las legislativas, en la elección nacional de diputados, según los resultados oficiales.</li>
     </ul>
-    <h2>Updates</h2>
-    <ul>
-      <li>Daily, by GitHub Actions: runoff and vote-by-space polls, approval polls (EncuestAR and press), the approval average, Polymarket, and the ICG with its five components as soon as Di Tella publishes a new month.</li>
-      <li>Monthly, by hand: the CB governors ranking (<code>Governors_CB.xlsx</code>).</li>
-      <li>Daily, as soon as the polls, approval, Polymarket or the ICG update: both election forecasts (<code>forecast_sim.json</code>, <code>forecast_ar.json</code>).</li>
-      <li>Daily, from the press: runoff polls of Milei against each possible rival (<code>runoff_matchups.csv</code>).</li>
+    <h2 data-i18n="idx.fUpdates">Actualizaciones</h2>
+    <ul data-i18n-html="idx.fUpdList">
+      <li>Todos los días, con GitHub Actions: encuestas de balotaje y de voto por espacio, encuestas de aprobación (EncuestAR y prensa), el promedio de aprobación, Polymarket, y el ICG con sus cinco componentes apenas la Di Tella publica un mes nuevo.</li>
+      <li>Una vez por mes, a mano: el ranking de gobernadores de CB (<code>Governors_CB.xlsx</code>).</li>
+      <li>Todos los días, apenas se actualizan las encuestas, la aprobación, Polymarket o el ICG: los dos pronósticos electorales (<code>forecast_sim.json</code>, <code>forecast_ar.json</code>).</li>
+      <li>Todos los días, desde la prensa: encuestas de balotaje de Milei contra cada posible rival (<code>runoff_matchups.csv</code>).</li>
     </ul>
-    <h2 id="forecast-method">How the forecasts work</h2>
-    <p>Two models answer the same question, the chance that Milei wins the presidency in October 2027, in two different ways. Showing both is deliberate: when they agree, that is a sign the result does not hinge on one set of assumptions; when they diverge, the gap is itself information. Neither is a crystal ball. Both are attempts to say, as honestly as the data allow, how likely each outcome is.</p>
-    <h3>Simulation model</h3>
-    <p>It plays out the election 40,000 times a day, both rounds included, because Argentina's rules are what decide it: a candidate wins outright with 45% of the valid vote, or with 40% and a 10-point lead; otherwise the top two meet in a runoff.</p>
-    <ul>
-      <li><b>Polls, adjusted.</b> First-round vote for La Libertad Avanza and Peronismo (as shares of decided voters) and the Milei vs. Kicillof runoff. Each pollster's house effect, how far its numbers sit from everyone else's, is estimated and removed, and polls are weighted by the pollster's track record and by how recent they are.</li>
-      <li><b>Fundamentals.</b> Across the eleven national elections since 2005, the governing party's vote tracks confidence in government (the ICG regression above). Today's ICG gives an expected vote for LLA, with an error band that includes how much the ICG can still move before the election. Polls and fundamentals are blended by precision, each weighted by how reliable it is at this distance from the vote, so the polls gain weight as the election nears.</li>
-      <li><b>Uncertainty.</b> Each simulation draws a polling error the size Argentine polls have actually made: the final-month average missed the margin between the top two by about 11 points on average in the 2015, 2019 and 2023 first rounds, and the runoff by about 5 points of two-way share. On top of that comes how much opinion can still move before the vote. Errors are fat-tailed, so big misses like the 2019 and 2023 primaries are not treated as near-impossible, and a miss in the first round tends to carry over to the runoff.</li>
-      <li><b>The runoff rival.</b> The Peronist nominee is not settled. In each simulation the nominee is Kicillof with a 60% chance and otherwise another Peronist (Massa, the one pollsters test). How Milei would fare against that rival comes from polls that asked both matchups of the same voters, collected every day from the press: so far the difference is small and goes both ways (QSocial and Afiches show Massa doing better than Kicillof against Milei, Trends shows the opposite), so the model adds that uncertainty rather than a fixed penalty. Against non-Peronist rivals the same polls show Milei clearly ahead.</li>
-      <li><b>Result.</b> Milei's chance is the share of simulations he wins. The model also reports how often he wins in the first round, how often there is a runoff, and how the odds change if LLA and the PRO run on a single ticket.</li>
+    <h2 id="forecast-method" data-i18n="idx.fMethod">Cómo funcionan los pronósticos</h2>
+    <p data-i18n-html="idx.fIntro">Dos modelos responden la misma pregunta, la chance de que Milei gane la presidencia en octubre de 2027, de dos maneras distintas. Mostrar los dos es deliberado: cuando coinciden, es señal de que el resultado no depende de un único conjunto de supuestos; cuando se separan, la brecha es información en sí misma. Ninguno es una bola de cristal. Los dos intentan decir, con toda la honestidad que permiten los datos, qué tan probable es cada resultado.</p>
+    <h3 data-i18n="idx.fSim">Modelo de simulación</h3>
+    <p data-i18n-html="idx.fSimIntro">Simula la elección 40.000 veces por día, con las dos vueltas incluidas, porque son las reglas argentinas las que la definen: un candidato gana en primera vuelta con el 45% de los votos válidos, o con el 40% y 10 puntos de ventaja; si no, los dos primeros van al balotaje.</p>
+    <ul data-i18n-html="idx.fSimList">
+      <li><b>Encuestas, ajustadas.</b> El voto de primera vuelta de La Libertad Avanza y del peronismo (como porcentaje de los votantes decididos) y el balotaje Milei vs. Kicillof. Se estima y se descuenta el sesgo propio de cada encuestadora (cuánto se alejan sus números de los del resto), y las encuestas se ponderan según el historial de la consultora y qué tan recientes son.</li>
+      <li><b>Fundamentos.</b> En las once elecciones nacionales desde 2005, el voto del oficialismo acompaña a la confianza en el gobierno (la regresión del ICG de más arriba). El ICG de hoy da un voto esperado para LLA, con una banda de error que incluye cuánto puede moverse todavía el índice antes de la elección. Encuestas y fundamentos se combinan según su precisión, cada uno ponderado por qué tan confiable es a esta distancia de la votación, de modo que las encuestas ganan peso a medida que se acerca la elección.</li>
+      <li><b>Incertidumbre.</b> Cada simulación sortea un error de encuestas del tamaño que efectivamente tuvieron las encuestas argentinas: el promedio del último mes erró el margen entre los dos primeros por unos 11 puntos en promedio en las primeras vueltas de 2015, 2019 y 2023, y el balotaje por unos 5 puntos del voto entre dos. A eso se suma cuánto puede moverse todavía la opinión antes de la votación. Los errores tienen colas pesadas, así que fallas grandes como las de las PASO de 2019 y 2023 no se tratan como casi imposibles, y un error en la primera vuelta tiende a trasladarse al balotaje.</li>
+      <li><b>El rival en el balotaje.</b> El candidato peronista no está definido. En cada simulación es Kicillof con un 60% de probabilidad y, si no, otro peronista (Massa, el que miden las encuestadoras). Cómo le iría a Milei contra ese rival sale de encuestas que preguntaron por los dos cruces a los mismos votantes, recopiladas todos los días de la prensa: hasta ahora la diferencia es chica y va en los dos sentidos (QSocial y Afiches muestran a Massa mejor que Kicillof contra Milei; Trends muestra lo contrario), así que el modelo suma esa incertidumbre en lugar de una penalización fija. Contra rivales no peronistas, las mismas encuestas muestran a Milei claramente adelante.</li>
+      <li><b>Resultado.</b> La chance de Milei es el porcentaje de simulaciones que gana. El modelo también informa con qué frecuencia gana en primera vuelta, con qué frecuencia hay balotaje y cómo cambian las chances si LLA y el PRO van en una misma boleta.</li>
     </ul>
-    <p>Its limits: parties other than LLA and Peronismo are assumed not to reach the runoff, the 60% chance that Kicillof is the nominee is a judgment call, and the size of polling errors comes from only three presidential cycles.</p>
-    <h3>Blend model</h3>
-    <p>A simpler and faster read that averages three probabilities, with weights that shift toward the polls as the election approaches.</p>
-    <ul>
-      <li><b>Polls.</b> The chance that Milei's two-way runoff share ends above 50%, given the same polling error and drift as above. It uses the same runoff average as the Simulation model: EncuestAR's table plus the Milei–Kicillof polls reported in the press, so both models always read the latest poll.</li>
-      <li><b>Fundamentals (machine learning).</b> A ridge-regularised logistic regression trained on 78 Latin American presidential elections since 2003. It predicts whether the governing party keeps the presidency from the president's approval in the last Latinobarómetro wave fielded before the vote (under that same president) and whether the president is on the ballot, letting the payoff from running depend on approval: of the 18 sitting presidents who ran, all 16 with approval above 45% won, while Macri in 2019 (23%) and Bolsonaro in 2022 (42%) lost. Validated out of sample, each election predicted by a model that never saw it, it calls 83% of them correctly. Today it takes Milei's approval average and the fact that he can run. The model is refitted on 400 resamples of the elections and the forecast is their average; how much those refits disagree measures how well history pins down a president in Milei's position.</li>
-      <li><b>Market.</b> Polymarket's price for Milei, with a fixed 20% weight.</li>
+    <p data-i18n-html="idx.fSimLimits">Sus límites: se supone que los partidos que no son LLA ni el peronismo no llegan al balotaje, el 60% de probabilidad de que Kicillof sea el candidato es una decisión de criterio, y el tamaño de los errores de las encuestas sale de apenas tres ciclos presidenciales.</p>
+    <h3 data-i18n="idx.fBlend">Modelo combinado</h3>
+    <p data-i18n-html="idx.fBlendIntro">Una lectura más simple y más rápida que promedia tres probabilidades, con pesos que se inclinan hacia las encuestas a medida que se acerca la elección.</p>
+    <ul data-i18n-html="idx.fBlendList">
+      <li><b>Encuestas.</b> La chance de que el porcentaje de Milei en el balotaje termine por encima del 50%, con el mismo error de encuestas y la misma deriva que arriba. Usa el mismo promedio de balotaje que el modelo de simulación: la tabla de EncuestAR más las encuestas Milei–Kicillof publicadas en la prensa, así que los dos modelos siempre leen la última encuesta.</li>
+      <li><b>Fundamentos (aprendizaje automático).</b> Una regresión logística con regularización ridge, entrenada con 78 elecciones presidenciales latinoamericanas desde 2003. Predice si el oficialismo retiene la presidencia a partir de la aprobación del presidente en la última ola del Latinobarómetro relevada antes de la votación (con ese mismo presidente) y de si el presidente está en la boleta, y deja que el efecto de presentarse dependa de la aprobación: de los 18 presidentes en ejercicio que se presentaron, los 16 con aprobación superior al 45% ganaron, mientras que Macri en 2019 (23%) y Bolsonaro en 2022 (42%) perdieron. Validado fuera de la muestra, con cada elección predicha por un modelo que nunca la vio, acierta el 83% de los casos. Hoy toma el promedio de aprobación de Milei y el hecho de que puede presentarse. El modelo se reajusta sobre 400 remuestreos de las elecciones y el pronóstico es su promedio; cuánto difieren esos reajustes mide qué tan bien la historia permite ubicar a un presidente en la situación de Milei.</li>
+      <li><b>Mercado.</b> El precio de Milei en Polymarket, con un peso fijo del 20%.</li>
     </ul>
-    <p>The three are averaged on the log-odds scale. Of the 80% not given to the market, fundamentals would weigh about two-thirds a year out and almost nothing on election eve; that share is then scaled by how precise they are for this case (one over the variance of the refits, relative to a typical training election), and whatever they give up goes to the polls. Few presidents have run for re-election with approval as low as Milei's, so today the fundamentals carry little weight.</p>
-    <p>Both lines are rebuilt for every past day using only the data available that day, so they show what each model would have said in real time. A 55% chance is not a prediction that Milei wins: it means that in races like this one, the favourite still loses almost half the time.</p>
+    <p data-i18n-html="idx.fBlendP1">Las tres se promedian en escala de log-odds. Del 80% que no va al mercado, los fundamentos pesarían cerca de dos tercios a un año de la elección y casi nada en la víspera; esa porción se ajusta luego según qué tan precisos son para este caso (uno sobre la varianza de los reajustes, en relación con una elección típica del entrenamiento), y lo que ceden va a las encuestas. Pocos presidentes buscaron la reelección con una aprobación tan baja como la de Milei, así que hoy los fundamentos pesan poco.</p>
+    <p data-i18n-html="idx.fBlendP2">Las dos líneas se reconstruyen para cada día pasado usando solo los datos disponibles ese día, así que muestran lo que cada modelo habría dicho en tiempo real. Una chance del 55% no es una predicción de que Milei gana: significa que, en elecciones como esta, el favorito igual pierde casi la mitad de las veces.</p>
   </footer>
 
 </main>
@@ -1089,20 +1134,24 @@
         var el = document.getElementById(id);
         if (el) el.innerHTML =
           '<div style="padding:26px;font:14px Archivo,sans-serif;color:#C0473E;line-height:1.5">' +
-          'Charts could not load — the Plotly library was blocked or the device is offline. ' +
-          'Disable any ad/script blocker for this page and reload.</div>';
+          T('c.chartsFailed') + '</div>';
       });
   }
   loadPlotly(0);
+  var T=window.T||function(k){return k;}, I=window.I18N, ES=window.LANG==='es';
+  function nf(v,d){ return I?I.num(v,d):(+v).toFixed(d); }   // number with the local decimal mark
 
   var STAND={};
   function updateStand(){
     var el=document.getElementById('stand'); if(!el) return;
     var parts=[];
-    if(STAND.app!=null) parts.push('Approval of Milei’s government averages <b>'+STAND.app.toFixed(0)+'%</b>');
-    if(STAND.m!=null) parts.push('a Milei–Kicillof runoff polls at <b>'+STAND.m.toFixed(0)+'–'+STAND.k.toFixed(0)+'</b>');
-    if(STAND.win!=null) parts.push('our simulation model gives him a <b>'+Math.round(STAND.win*100)+'%</b> chance of winning in 2027');
-    if(parts.length) el.innerHTML=parts.join(', ').replace(/, ([^,]*)$/, ', and $1')+'.';
+    if(STAND.app!=null) parts.push(T('idx.standApp',{v:STAND.app.toFixed(0)}));
+    if(STAND.m!=null) parts.push(T('idx.standRunoff',{m:STAND.m.toFixed(0),k:STAND.k.toFixed(0)}));
+    if(STAND.win!=null) parts.push(T('idx.standWin',{p:Math.round(STAND.win*100)}));
+    if(parts.length){
+      var txt=parts.length>1?parts.slice(0,-1).join(', ')+T('idx.standAnd')+parts[parts.length-1]:parts[0];
+      el.innerHTML=txt.charAt(0).toUpperCase()+txt.slice(1)+'.';
+    }
   }
   function renderApp(){
   // ---- parse embedded data (strip the marker comments) ----
@@ -1128,8 +1177,8 @@
   var MONO = 'Archivo, sans-serif';
 
   var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  function fmtMonth(d){var p=d.split('-');return MONTHS[+p[1]-1]+' '+p[0];}
-  function fmtDay(d){var p=d.split('-');return p[2]+' '+MONTHS[+p[1]-1]+' '+p[0];}
+  function fmtMonth(d){ if(ES&&I) return I.month(d); var p=d.split('-');return MONTHS[+p[1]-1]+' '+p[0];}
+  function fmtDay(d){ if(I) return I.day(d); var p=d.split('-');return p[2]+' '+MONTHS[+p[1]-1]+' '+p[0];}
 
   var BASE_LAYOUT={
     paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)',
@@ -1143,6 +1192,7 @@
   var CONFIG={displayModeBar:'hover', displaylogo:false, responsive:true,
     modeBarButtonsToRemove:['select2d','lasso2d','autoScale2d','toggleSpikelines'],
     toImageButtonOptions:{format:'png', scale:2, filename:'argentina-2027-francisco-olivero'}};
+  if(I) CONFIG=I.plotCfg(CONFIG);   // Spanish locale; no mode bar on touch screens
 
   function padDate(d,days){var t=new Date(d+'T00:00:00Z'); t.setUTCDate(t.getUTCDate()+days); return t.toISOString().slice(0,10);}
   function xspan(lists){var lo=null,hi=null; lists.forEach(function(a){(a||[]).forEach(function(d){ if(!d) return; if(lo==null||d<lo) lo=d; if(hi==null||d>hi) hi=d; });});
@@ -1153,14 +1203,21 @@
     // ensure room at the bottom for the attribution
     o.margin = o.margin || {l:48,r:18,t:14,b:40};
     if(o.margin.b==null) o.margin.b=40;
-    o.margin.b += o.showlegend ? 40 : 22;
+    // On narrow screens a horizontal legend below the plot wraps onto several rows and runs into
+    // the credit line: put it above the plot instead (Plotly grows the top margin to fit it).
+    var legendTop = o.showlegend && window.innerWidth < 640;
+    if(legendTop){
+      o.legend = Object.assign({}, o.legend||{}, {orientation:'h', x:0, xanchor:'left', y:1.02, yanchor:'bottom'});
+      o.margin.t = Math.max(o.margin.t||0, 14);
+    }
+    o.margin.b += (o.showlegend && !legendTop) ? 40 : 22;
     // credit annotation — travels with the figure into any downloaded PNG
     o.annotations = (o.annotations||[]).concat([{
       xref:'paper', yref:'paper', x:1, y:0, xanchor:'right', yanchor:'bottom',
-      yshift:-(o.margin.b-2), showarrow:false, text:'Source: Francisco Olivero',
-      font:{family:'Archivo, sans-serif', size:11, color:'#8C99A7'}
+      yshift:-(o.margin.b-2), showarrow:false, text:T('c.credit'),
+      font:{family:'Archivo, sans-serif', size:11, color:'#6B7178'}
     }]);
-    return o;
+    return I ? I.plotLayout(o) : o;
   }
   function ledger(id, items){
     var el=document.getElementById(id); if(!el) return;
@@ -1177,24 +1234,25 @@
       var t=[], ann=[];
       function label(x,y,col){ ann.push({x:x,y:y,xanchor:'left',xshift:8,showarrow:false,
         text:'<b>'+Math.round(y)+'%</b>',font:{family:'Archivo',size:15,color:col}}); }
+      var nBlend=T('idx.blendModel'), nSim=T('idx.simModel');
       if(B){
         var mk=B.series.p_market;
         if(mk.some(function(v){return v!=null;}))
-          t.push({x:B.series.date, y:pc(mk), name:'Polymarket', mode:'lines', line:{color:'#8C99A7',width:1.4,dash:'dot'},
+          t.push({x:B.series.date, y:pc(mk), name:'Polymarket', mode:'lines', line:{color:'#7E8B99',width:1.4,dash:'dot'},
             hovertemplate:'Polymarket %{y:.0f}%<extra></extra>'});
-        t.push({x:B.series.date, y:pc(B.series.p), name:'Blend model', mode:'lines', line:{color:'#2F6FA8',width:2.2},
-          hovertemplate:'Blend model %{y:.0f}%<extra></extra>'});
+        t.push({x:B.series.date, y:pc(B.series.p), name:nBlend, mode:'lines', line:{color:'#2F6FA8',width:2.2},
+          hovertemplate:nBlend+' %{y:.0f}%<extra></extra>'});
         label(B.series.date[B.series.date.length-1], B.latest.p*100, '#2F6FA8');
       }
       if(S){
-        t.push({x:S.series.date, y:pc(S.series.p), name:'Simulation model', mode:'lines', line:{color:C.milei,width:3.2},
-          hovertemplate:'<b>Simulation model</b> %{y:.0f}%<extra></extra>'});
+        t.push({x:S.series.date, y:pc(S.series.p), name:nSim, mode:'lines', line:{color:C.milei,width:3.2},
+          hovertemplate:'<b>'+nSim+'</b> %{y:.0f}%<extra></extra>'});
         label(S.series.date[S.series.date.length-1], S.latest.p*100, C.milei);
         var L=S.latest, f=function(v){ return Math.round(v*100)+'%'; };
-        document.getElementById('fc-stats').innerHTML='Simulation model, '+S.n_sims.toLocaleString('en-US')+' simulated elections: '+
-          'Milei wins outright in the first round <b>'+f(L.p_first_round_win)+'</b> · there is a runoff <b>'+f(L.p_runoff)+'</b>'+
-          (L.p_win_runoff_if_held!=null ? ' · Milei wins the runoff, if there is one, <b>'+f(L.p_win_runoff_if_held)+'</b>' : '')+
-          ' · overall chance if LLA and PRO run together <b>'+f(L.p_alliance)+'</b>';
+        document.getElementById('fc-stats').innerHTML=T('idx.fcStats',{n:I?I.int(S.n_sims):S.n_sims.toLocaleString('en-US'),
+          a:f(L.p_first_round_win), b:f(L.p_runoff),
+          c:(L.p_win_runoff_if_held!=null ? T('idx.fcStatsRunoff',{x:f(L.p_win_runoff_if_held)}) : ''),
+          d:f(L.p_alliance)});
       }
       if(ann.length==2 && Math.abs(ann[0].y-ann[1].y)<4){ var hi=ann[0].y>ann[1].y?0:1; ann[hi].yshift=9; ann[1-hi].yshift=-9; }
       Plotly.newPlot('chart-forecast', t, lay({margin:{l:46,r:90,t:10,b:40}, showlegend:true,
@@ -1218,17 +1276,17 @@
       function dots(key,color,label){
         return {x:polls.map(function(p){return p.date;}),
           y:polls.map(function(p){return p[key];}),
-          customdata:polls.map(function(p){return [p.firm, fmtDay(p.date), p.archived?' · archived':''];}),
+          customdata:polls.map(function(p){return [p.firm, fmtDay(p.date), p.archived?T('idx.archived'):''];}),
           mode:'markers', type:'scatter', name:label,
           marker:{size:10,color:color,
             opacity:polls.map(function(p){return p.archived?0.14:0.30;}),
             line:{color:color,width:1}},
-          hovertemplate:'<b>'+label+'</b><br>%{customdata[0]} · %{customdata[1]}%{customdata[2]}<br>%{y}%<extra></extra>'};
+          hovertemplate:'<b>'+label+'</b><br>%{customdata[0]} · %{customdata[1]}%{customdata[2]}<br>%{y:.1f}%<extra></extra>'};
       }
       function avgline(key,color,label){
-        return {x:avg.dates, y:avg[key], mode:'lines', type:'scatter', name:label+' avg',
+        return {x:avg.dates, y:avg[key], mode:'lines', type:'scatter', name:T('idx.avgName',{n:label}),
           line:{color:color,width:3,shape:'spline',smoothing:0.6},
-          hovertemplate:label+' poll-average<br>%{y:.1f}%<extra></extra>'};
+          hovertemplate:T('idx.pollAvg',{n:label})+'<br>%{y:.1f}%<extra></extra>'};
       }
       var data=[dots('milei',C.milei,'Milei (LLA)'),dots('kicillof',C.kicillof,'Kicillof (FP)'),
                 avgline('milei',C.milei,'Milei'),avgline('kicillof',C.kicillof,'Kicillof')];
@@ -1289,10 +1347,10 @@
           .sort(function(a,b){return a.d<b.d?-1:1;});
         if(!ps.length) return;
         data.push({x:ps.map(function(p){return p.d;}), y:ps.map(function(p){return p.y;}),
-          customdata:ps.map(function(p){return [p.firm, fmtDay(p.d), p.m, p.o];}),
+          customdata:ps.map(function(p){return [p.firm, fmtDay(p.d), ES?String(p.m).replace('.',','):p.m, ES?String(p.o).replace('.',','):p.o, (p.y>0?'+':(p.y<0?'−':''))+nf(Math.abs(p.y),1)];}),
           mode:'markers', type:'scatter', name:'vs. '+R[2], legendgroup:R[0],
           marker:{size:11,color:R[1],opacity:0.55,line:{color:R[1],width:1}},
-          hovertemplate:'<b>Milei vs. '+R[2]+'</b><br>%{customdata[0]} · %{customdata[1]}<br>Milei %{customdata[2]}% – '+R[2]+' %{customdata[3]}%<br>Milei lead %{y:+.1f} pts<extra></extra>'});
+          hovertemplate:'<b>Milei vs. '+R[2]+'</b><br>%{customdata[0]} · %{customdata[1]}<br>Milei %{customdata[2]}% – '+R[2]+' %{customdata[3]}%<br>'+T('idx.mileiLead')+' %{customdata[4]} pts<extra></extra>'});
         if(ps.length>=3){
           var t0=new Date(ps[0].d), t1=new Date(ps[ps.length-1].d), xs=[], ys=[];
           for(var d=new Date(t0); d<=t1; d.setDate(d.getDate()+3)){
@@ -1303,9 +1361,10 @@
           }
           data.push({x:xs, y:ys, mode:'lines', type:'scatter', name:'vs. '+R[2]+' avg', legendgroup:R[0], showlegend:false,
             line:{color:R[1],width:3,shape:'spline',smoothing:0.6},
-            hovertemplate:'Average lead vs. '+R[2]+' %{y:+.1f} pts<extra></extra>'});
+            customdata:ys.map(function(v){return (v>0?'+':(v<0?'−':''))+nf(Math.abs(v),1);}),
+            hovertemplate:T('idx.avgLead',{r:R[2]})+' %{customdata} pts<extra></extra>'});
           ann.push({x:xs[xs.length-1], y:ys[ys.length-1], xanchor:'left', xshift:10, showarrow:false,
-            text:'<b>vs. '+R[2]+' '+(ys[ys.length-1]>0?'+':'')+ys[ys.length-1].toFixed(1)+'</b>', font:{family:'Archivo',size:12.5,color:R[1]}});
+            text:'<b>vs. '+R[2]+' '+(ys[ys.length-1]>0?'+':'')+nf(ys[ys.length-1],1)+'</b>', font:{family:'Archivo',size:12.5,color:R[1]}});
         }
       });
       if(!data.length) throw 0;
@@ -1313,9 +1372,9 @@
       Plotly.newPlot('chart-rivals', data, lay({margin:{l:48,r:110,t:14,b:40}, showlegend:true,
         legend:{orientation:'h', y:-0.14, x:0, font:{size:12,color:C.muted}},
         shapes:[{type:'line',xref:'paper',x0:0,x1:1,y0:0,y1:0,line:{color:'#8C99A7',width:1.2}}],
-        yaxis:{range:[-12,12], dtick:4, tickformat:'+d', zeroline:false, title:{text:'Milei lead, points', font:{size:11.5,color:C.muted}}, gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted}},
+        yaxis:{range:[-12,12], dtick:4, tickformat:'+d', zeroline:false, title:{text:T('idx.leadAxis'), font:{size:11.5,color:C.muted}}, gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted}},
         xaxis:{type:'date', gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted}},
-        annotations:ann.concat([{xref:'paper',x:0,y:0,xanchor:'left',yanchor:'bottom',showarrow:false,text:'Tie',font:{size:11,color:C.muted}}])}), CONFIG);
+        annotations:ann.concat([{xref:'paper',x:0,y:0,xanchor:'left',yanchor:'bottom',showarrow:false,text:T('idx.tie'),font:{size:11,color:C.muted}}])}), CONFIG);
     }).catch(function(){ var el=document.getElementById('rivals'); if(el) el.style.display='none'; });
   })();
 
@@ -1325,7 +1384,7 @@
   // aggregator's day-by-day "Alianza LLA+PRO" sum, set against Peronismo.
   (function(){
     var SHORT={'La Libertad Avanza':'LLA','Peronismo':'Peronismo','PRO':'PRO','Izquierda':'Izquierda',
-      'Sin definir':'Undecided','Alianza LLA+PRO':'LLA + PRO'};
+      'Sin definir':T('idx.undecided'),'Alianza LLA+PRO':'LLA + PRO'};
     var COL={
       'La Libertad Avanza':C.milei, 'Peronismo':C.kicillof, 'PRO':C.macri,
       'Izquierda':C.red, 'Sin definir':'#9097A0', 'Alianza LLA+PRO':C.milei
@@ -1355,7 +1414,7 @@
         traces.push({x:avg.dates, y:avg.values, mode:'lines', type:'scatter', name:sp, legendgroup:sp,
           line:{color:col, width:muted?1.6:2.8, dash:muted?'dot':'solid'},
           opacity:muted?0.8:1,
-          hovertemplate:'<b>'+sp+'</b> · %{x}<br>%{y:.1f}% (avg)<extra></extra>'});
+          hovertemplate:'<b>'+sp+'</b> · %{x}<br>%{y:.1f}% '+T('idx.avgShort')+'<extra></extra>'});
         if(avg.values&&avg.values.length){
           ends.push({sp:SHORT[sp]||sp, color:col, y:avg.values[avg.values.length-1],
                      x:avg.dates[avg.dates.length-1], muted:muted});
@@ -1407,8 +1466,8 @@
     function sgn(v){ return (v>0?'+':v<0?'−':'±')+Math.abs(v).toFixed(1); }
     function render(A, live){
       var av=A.avg, polls=A.polls||[];
-      var SER=[{k:'approve',label:'Approve',col:C.pos,fill:'rgba(46,125,84,0.11)'},
-               {k:'disapprove',label:'Disapprove',col:C.neg,fill:'rgba(192,71,62,0.10)'}];
+      var SER=[{k:'approve',label:T('idx.approve'),col:C.pos,fill:'rgba(46,125,84,0.11)'},
+               {k:'disapprove',label:T('idx.disapprove'),col:C.neg,fill:'rgba(192,71,62,0.10)'}];
       var traces=[], ann=[];
       SER.forEach(function(s){
         // 90% band: lower edge, then upper edge filled back to it
@@ -1421,21 +1480,21 @@
         var pp=polls.filter(function(p){return p[s.k]!=null;});
         traces.push({x:pp.map(function(p){return p.date;}), y:pp.map(function(p){return p[s.k];}),
           customdata:pp.map(function(p){return [p.firm, (p.approx_date?'≈ ':'')+fmtDay(p.date),
-            p[s.k+'_adj'], p.weight, p.n?(' · n='+p.n.toLocaleString('en-US')):''];}),
+            p[s.k+'_adj'], p.weight, p.n?(' · n='+(I?I.int(p.n):p.n.toLocaleString('en-US'))):''];}),
           mode:'markers', type:'scatter',
           marker:{size:8, color:s.col, opacity:0.32, line:{color:s.col,width:1}},
           hovertemplate:'<b>%{customdata[0]}</b> · %{customdata[1]}<br>'+s.label+
-            ' %{y:.1f}% raw · %{customdata[2]:.1f}% house-adjusted<br>weight %{customdata[3]:.2f}%{customdata[4]}<extra></extra>'});
+            T('idx.apprPollHover')+'<extra></extra>'});
       });
       SER.forEach(function(s){
         var cd=av.dates.map(function(d,i){return [av[s.k+'_lo'][i], av[s.k+'_hi'][i]];});
         traces.push({x:av.dates, y:av[s.k], customdata:cd, mode:'lines', type:'scatter',
           line:{color:s.col, width:3}, connectgaps:false,
-          hovertemplate:'<b>'+s.label+' · average</b> %{x|%d %b %Y}<br>%{y:.1f}%'+
-            '<br>90% of new polls: %{customdata[0]:.0f}–%{customdata[1]:.0f}%<extra></extra>'});
+          hovertemplate:'<b>'+s.label+' · '+T('idx.average')+'</b> %{x|%d %b %Y}<br>%{y:.1f}%'+
+            '<br>'+T('idx.band90')+' %{customdata[0]:.0f}–%{customdata[1]:.0f}%<extra></extra>'});
         var last=av[s.k][av[s.k].length-1];
         ann.push({x:av.dates[av.dates.length-1], y:last, xanchor:'left', xshift:10, showarrow:false,
-          text:'<b>'+s.label+' '+last.toFixed(1)+'%</b>', font:{family:'Archivo',size:12.5,color:s.col}});
+          text:'<b>'+s.label+' '+nf(last,1)+'%</b>', font:{family:'Archivo',size:12.5,color:s.col}});
       });
       var lastD=av.dates[av.dates.length-1];
       var start=new Date(lastD); start.setMonth(start.getMonth()-12);
@@ -1474,7 +1533,10 @@
   // ===== Chart 05 — ICG headline + components =====
   // Reads data.json (kept current by fetch_icg.py); the embedded copy paints first.
   (function(){
-    var SHORTC={'General evaluation of government':'General evaluation',
+    var SHORTC=ES?{'General evaluation of government':'Evaluación general',
+      'Capacity to solve problems':'Capacidad para resolver problemas','Honesty of officials':'Honestidad de los funcionarios',
+      'Efficiency of public spending':'Eficiencia del gasto','Concern for the general interest':'Preocupación por el interés general'}
+      :{'General evaluation of government':'General evaluation',
       'Capacity to solve problems':'Capacity to solve problems','Honesty of officials':'Honesty of officials',
       'Efficiency of public spending':'Efficiency of spending','Concern for the general interest':'Concern for general interest'};
     var palette={'General evaluation of government':C.neg,'Capacity to solve problems':C.celeste,
@@ -1491,7 +1553,7 @@
         hovertemplate:'<b>ICG · %{customdata}</b><br>%{y:.2f} / 5<extra></extra>'}],
         lay({margin:{l:42,r:60,t:10,b:36},
           annotations:[{x:last.date,y:last.value,xanchor:'left',xshift:8,showarrow:false,
-            text:'<b>'+last.value.toFixed(2)+'</b>',font:{family:'Archivo',size:12.5,color:C.ink}}],
+            text:'<b>'+nf(last.value,2)+'</b>',font:{family:'Archivo',size:12.5,color:C.ink}}],
           yaxis:{range:[1.5,3.0],gridcolor:'#E9EEF3',linecolor:C.line,tickfont:{size:11,color:C.muted}},
           xaxis:{type:'date',range:xspan([x]),gridcolor:'#E9EEF3',linecolor:C.line,tickfont:{size:11,color:C.muted}}}),CONFIG);
 
@@ -1525,6 +1587,10 @@
       'Javier Milei':                       {c:'#7C3AED', dash:'solid', w:3.4}
     };
     function styleFor(p){return STYLE[p]||{c:C.gray,dash:'solid',w:2};}
+    // accents for display in Spanish (the data keys stay as they are)
+    var PNAME={'Nestor Kirchner':'Néstor Kirchner','Cristina Fernandez de Kirchner I':'Cristina Fernández de Kirchner I',
+      'Cristina Fernandez de Kirchner II':'Cristina Fernández de Kirchner II','Alberto Fernandez':'Alberto Fernández'};
+    function pname(p){ return ES&&PNAME[p]?PNAME[p]:p; }
 
     function draw(d, live){
       var milei=d.mileiKey, mpts=d.series[milei]||[];
@@ -1534,9 +1600,9 @@
         var st=styleFor(p);
         var pts=(d.series[p]||[]).filter(function(r){return r[0]<=maxm;});
         traces.push({x:pts.map(function(r){return r[0];}), y:pts.map(function(r){return r[1];}),
-          mode:'lines', type:'scatter', name:p,
+          mode:'lines', type:'scatter', name:pname(p),
           line:{color:st.c, width:st.w, dash:st.dash},
-          hovertemplate:'<b>'+p+'</b><br>Month %{x}: %{y:.2f}<extra></extra>'});
+          hovertemplate:'<b>'+pname(p)+'</b><br>'+T('idx.month')+' %{x}: %{y:.2f}<extra></extra>'});
         var last=pts.length?pts[pts.length-1]:null;
         if(last && last[0]===maxm) ends.push({color:st.c, val:last[1], y:last[1]});
       });
@@ -1544,7 +1610,7 @@
       ends.sort(function(a,b){return a.y-b.y;});
       for(var i=1;i<ends.length;i++){ if(ends[i].y-ends[i-1].y<0.085) ends[i].y=ends[i-1].y+0.085; }
       var ann=ends.map(function(e){return {x:maxm,y:e.y,xanchor:'left',xshift:8,showarrow:false,
-        text:'<b>'+e.val.toFixed(2)+'</b>',font:{family:'Archivo',size:11.5,color:e.color}};});
+        text:'<b>'+nf(e.val,2)+'</b>',font:{family:'Archivo',size:11.5,color:e.color}};});
 
       Plotly.newPlot('chart-president',traces,
         lay({margin:{l:46,r:60,t:14,b:70}, showlegend:true,
@@ -1552,7 +1618,7 @@
           yaxis:{range:[0,4], gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted},
                  title:{text:'ICG (0–5)', font:{size:11,color:C.muted}}},
           xaxis:{range:[1,maxm+0.5], dtick:2, gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted},
-                 title:{text:'Months in office', font:{size:11,color:C.muted}}}}),CONFIG);
+                 title:{text:T('idx.monthsInOffice'), font:{size:11,color:C.muted}}}}),CONFIG);
 
       ledger('ledger-president',[
         (live?'Live source: <b>Evolution_ICG.xlsx</b>':'Source: <b>Evolution_ICG.xlsx</b> (embedded snapshot)'),
@@ -1565,9 +1631,9 @@
         var st=styleFor(p);
         var pts=(d.series[p]||[]).filter(function(r){return r[0]<=maxm;});
         viTraces.push({x:pts.map(function(r){return r[0];}), y:pts.map(function(r){return +(r[1]*20).toFixed(1);}),
-          mode:'lines', type:'scatter', name:p,
+          mode:'lines', type:'scatter', name:pname(p),
           line:{color:st.c, width:st.w, dash:st.dash},
-          hovertemplate:'<b>'+p+'</b><br>Month %{x}: %{y:.1f}%<extra></extra>'});
+          hovertemplate:'<b>'+pname(p)+'</b><br>'+T('idx.month')+' %{x}: %{y:.1f}%<extra></extra>'});
         var last=pts.length?pts[pts.length-1]:null;
         if(last && last[0]===maxm) viEnds.push({color:st.c, val:last[1]*20, y:last[1]*20});
       });
@@ -1576,7 +1642,7 @@
       var viAnn=viEnds.map(function(e){return {x:maxm,y:e.y,xanchor:'left',xshift:8,showarrow:false,
         text:'<b>'+e.val.toFixed(0)+'%</b>',font:{family:'Archivo',size:11.5,color:e.color}};});
       viAnn.push({x:maxm,y:50,xanchor:'right',yanchor:'bottom',yshift:2,showarrow:false,
-        text:'50% · majority',font:{family:'Archivo',size:10,color:C.muted}});
+        text:T('idx.majority'),font:{family:'Archivo',size:10,color:C.muted}});
 
       Plotly.newPlot('chart-president-vi',viTraces,
         lay({margin:{l:46,r:60,t:14,b:70}, showlegend:true,
@@ -1586,10 +1652,10 @@
                    line:{color:C.muted, width:1, dash:'dot'}}],
           yaxis:{range:[0,80], dtick:20, ticksuffix:'%', gridcolor:'#E9EEF3', linecolor:C.line,
                  tickfont:{size:11,color:C.muted},
-                 title:{text:'Implied vote intention (ICG × 20)', font:{size:11,color:C.muted}}},
+                 title:{text:T('idx.impliedAxis'), font:{size:11,color:C.muted}}},
           xaxis:{range:[1,maxm+0.5], dtick:2, gridcolor:'#E9EEF3', linecolor:C.line,
                  tickfont:{size:11,color:C.muted},
-                 title:{text:'Months in office', font:{size:11,color:C.muted}}}}),CONFIG);
+                 title:{text:T('idx.monthsInOffice'), font:{size:11,color:C.muted}}}}),CONFIG);
 
       ledger('ledger-president-vi',[
         (live?'Live source: <b>Evolution_ICG.xlsx</b>':'Source: <b>Evolution_ICG.xlsx</b> (embedded snapshot)'),
@@ -1668,12 +1734,12 @@
     var b=sxy/sxx, a=my-b*mx, r=sxy/Math.sqrt(sxx*syy);
     var x0=20, x1=60;
     var traces=[
-      {x:[x0,x1], y:[x0,x1], mode:'lines', type:'scatter', name:'Implied = actual',
+      {x:[x0,x1], y:[x0,x1], mode:'lines', type:'scatter', name:T('idx.impliedEq'),
        line:{color:'#B7C1CC',width:1.5,dash:'dot'}, hoverinfo:'skip'},
-      {x:[x0,x1], y:[a+b*x0,a+b*x1], mode:'lines', type:'scatter', name:'Linear fit (r = '+r.toFixed(2)+')',
+      {x:[x0,x1], y:[a+b*x0,a+b*x1], mode:'lines', type:'scatter', name:T('idx.linFit',{r:nf(r,2)}),
        line:{color:C.ink,width:2,dash:'dash'},
-       hovertemplate:'Fit: vote = '+a.toFixed(1)+' + '+b.toFixed(2)+' × implied<br>r = '+r.toFixed(2)+' · n = '+n+'<extra></extra>'}];
-    [['pres','Presidential (1st round)','circle',C.celeste],['mid','Midterm (Deputies)','diamond',C.amber]].forEach(function(g){
+       hovertemplate:T('idx.fitHover',{a:nf(a,1),b:nf(b,2),r:nf(r,2),n:n})+'<extra></extra>'}];
+    [['pres',T('idx.presidential'),'circle',C.celeste],['mid',T('idx.midterm'),'diamond',C.amber]].forEach(function(g){
       var pts=E.filter(function(e){return e.k===g[0];});
       traces.push({x:pts.map(function(e){return e.x;}), y:pts.map(function(e){return e.v;}),
         text:pts.map(function(e){return String(e.y);}), customdata:pts.map(function(e){return e.who;}),
@@ -1681,22 +1747,22 @@
         textposition:pts.map(function(e){return e.y===2015?'bottom center':'top center';}),
         textfont:{family:'Archivo',size:11.5,color:C.muted},
         marker:{size:12,symbol:g[2],color:g[3],line:{color:'#fff',width:1.5}},
-        hovertemplate:'<b>%{text} · %{customdata}</b><br>Implied (ICG × 20) %{x:.1f}% · actual vote %{y:.1f}%<extra></extra>'});
+        hovertemplate:'<b>%{text} · %{customdata}</b><br>'+T('idx.ivHover')+'<extra></extra>'});
     });
     function draw(icg){
       var last=icg.index[icg.index.length-1], lx=last.value*20, proj=a+b*lx;
       var t=traces.slice();
-      t.push({x:[lx], y:[proj], mode:'markers+text', type:'scatter', name:'Milei, latest ICG',
-        text:['Milei now'], textposition:'middle left', textfont:{family:'Archivo',size:12,color:C.milei},
+      t.push({x:[lx], y:[proj], mode:'markers+text', type:'scatter', name:T('idx.mileiLatest'),
+        text:[T('idx.mileiNow')], textposition:'middle left', textfont:{family:'Archivo',size:12,color:C.milei},
         marker:{size:13,color:'#fff',line:{color:C.milei,width:2.5}},
-        hovertemplate:'<b>Latest ICG ('+fmtMonth(last.date)+')</b><br>Implied %{x:.1f}% → fitted incumbent vote %{y:.1f}%<extra></extra>'});
+        hovertemplate:T('idx.nowHover',{m:fmtMonth(last.date)})+'<extra></extra>'});
       Plotly.newPlot('chart-icg-votes', t,
         lay({margin:{l:46,r:18,t:10,b:64}, showlegend:true,
           legend:{orientation:'h',y:-0.16,x:0,font:{size:12,color:C.muted}},
           yaxis:{range:[25,58], ticksuffix:'%', gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted},
-                 title:{text:'Incumbent vote',font:{size:12,color:C.muted}}},
+                 title:{text:T('idx.incVote'),font:{size:12,color:C.muted}}},
           xaxis:{range:[x0,x1], ticksuffix:'%', gridcolor:'#E9EEF3', linecolor:C.line, tickfont:{size:11,color:C.muted},
-                 title:{text:'Implied vote in the election month (ICG × 20)',font:{size:12,color:C.muted}}}}), CONFIG);
+                 title:{text:T('idx.impliedMonthAxis'),font:{size:12,color:C.muted}}}}), CONFIG);
     }
     draw(D.icg);
     fetch('data.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); })
@@ -1749,17 +1815,17 @@
         snap=JSON.parse(t);
       }catch(e){ return; }
       var items=(snap.items||[]).slice().sort(function(a,b){return a.p-b.p;});
-      var names=items.map(function(x){return x.name;}), vals=items.map(function(x){return +(x.p*100).toFixed(1);});
+      var names=items.map(function(x){return /^Others$/i.test(x.name)?T('idx.others'):x.name;}), vals=items.map(function(x){return +(x.p*100).toFixed(1);});
       var cols=items.map(function(x){return /Others/i.test(x.name)?C.gray:candColor(x.name);});
       Plotly.newPlot('chart-market',[{type:'bar',orientation:'h',y:names,x:vals,marker:{color:cols},
-        text:vals.map(function(v){return v+'%';}),textposition:'outside',cliponaxis:false,
+        text:vals.map(function(v){return (ES?String(v).replace('.',','):v)+'%';}),textposition:'outside',cliponaxis:false,
         textfont:{family:MONO,size:11,color:C.ink},
-        hovertemplate:'<b>%{y}</b><br>%{x}% implied probability<extra></extra>'}],
+        hovertemplate:'<b>%{y}</b><br>%{x:.1f}% '+T('idx.impliedProb')+'<extra></extra>'}],
         lay({margin:{l:130,r:54,t:30,b:34},
           xaxis:{ticksuffix:'%',range:[0,60],gridcolor:'#E9EEF3',linecolor:C.line,tickfont:{size:11,color:C.muted}},
           yaxis:{tickfont:{size:12,color:C.ink},automargin:true},
           annotations:[{x:0,y:1.10,xref:'paper',yref:'paper',showarrow:false,xanchor:'left',
-            text:'Latest snapshot (live history unavailable offline)',font:{family:'Archivo',size:12,color:C.muted}}]}),CONFIG);
+            text:T('idx.snapshot'),font:{family:'Archivo',size:12,color:C.muted}}]}),CONFIG);
       ledger('ledger-market',['Source: <b>Polymarket</b> · embedded snapshot','Open the hosted page for the full time series','Money-weighted traders, not a survey']);
     }
 
@@ -1808,7 +1874,7 @@
   // ===== chrome: dateline, countdown, scrollspy =====
   function setUpdated(){
     var u=(D.meta&&D.meta.updated)||'';
-    var el=document.getElementById('updated'); if(el&&u) el.textContent=fmtDay(u.slice(0,10));
+    ['updated','updated-m'].forEach(function(id){ var el=document.getElementById(id); if(el&&u) el.textContent=fmtDay(u.slice(0,10)); });
   }
   setUpdated();
   (function(){

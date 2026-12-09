@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0F2238">
-<title>Latin America Presidential Approval</title>
-<meta name="description" content="Presidential approval across Latin America, averaged from pollsters, Wikipedia poll tables and the press, updated daily. By Francisco M. Olivero.">
+<title data-i18n="lat.title">Aprobación presidencial en América Latina</title>
+<meta name="description" content="La aprobación de los presidentes de América Latina, promediada a partir de encuestadoras, tablas de encuestas de Wikipedia y la prensa, actualizada todos los días. Por Francisco M. Olivero." data-i18n-attr="content:lat.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
@@ -19,19 +19,25 @@
   @media (max-width:900px){ .grid{grid-template-columns:1fr} }
 </style>
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Latin America presidential approval">
-<meta property="og:description" content="Presidential approval across Latin America, averaged from pollsters, Wikipedia poll tables and the press, updated daily. By Francisco M. Olivero.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Aprobación presidencial en América Latina" data-i18n-attr="content:lat.ogTitle">
+<meta property="og:description" content="La aprobación de los presidentes de América Latina, promediada a partir de encuestadoras, tablas de encuestas de Wikipedia y la prensa, actualizada todos los días. Por Francisco M. Olivero." data-i18n-attr="content:lat.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/latam.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Latin America presidential approval">
-<meta name="twitter:description" content="Presidential approval across Latin America, averaged from pollsters, Wikipedia poll tables and the press, updated daily. By Francisco M. Olivero.">
+<meta name="twitter:title" content="Aprobación presidencial en América Latina">
+<meta name="twitter:description" content="La aprobación de los presidentes de América Latina, promediada a partir de encuestadoras, tablas de encuestas de Wikipedia y la prensa, actualizada todos los días. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/latam.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="engage.js" defer></script>
 </head>
@@ -42,54 +48,58 @@
   <a class="brand" href="index.html">
     <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-name">Argentina 2027</span>
-    <span class="brand-by">Political monitor by Francisco M. Olivero</span>
+    <span class="brand-by" data-i18n="c.byline">Monitor político de Francisco M. Olivero</span>
   </a>
+  <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   <div>
-    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=latam" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Weekly newsletter</a>
-    <span class="subscribe-note">A weekly update of the monitor in your inbox, free.</span>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=latam" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <span class="subscribe-note" data-i18n="c.railSubscribeNote">Una actualización semanal del monitor en tu correo, gratis.</span>
   </div>
 
   <nav class="nav-group" aria-label="Monitor">
     <h3>Monitor</h3>
     <a href="index.html">← Argentina</a>
-    <a href="governors.html">Governors</a>
-    <a href="europe.html">Europe</a>
+    <a href="governors.html" data-i18n="c.navGovernors">Gobernadores</a>
+    <a href="scenario.html" class="out" data-i18n="c.navScenario">Armá tu escenario</a>
+    <a href="forecast.html" class="out" data-i18n="c.navForecastPage">Explorá el modelo</a>
+    <a href="pollsters.html" class="out" data-i18n="c.navPollsters">Ranking de encuestadoras</a>
+    <a href="europe.html" data-i18n="c.navEuropeShort">Europa</a>
   </nav>
-  <nav class="nav-group" aria-label="Latin America" id="nav-countries">
-    <h3>Latin America</h3>
+  <nav class="nav-group" aria-label="América Latina" id="nav-countries" data-i18n-attr="aria-label:c.navLatamShort">
+    <h3 data-i18n="c.navLatamShort">América Latina</h3>
     <a href="#ranking">Ranking</a>
-    <a href="#forecast">Forecast</a>
+    <a href="#forecast" data-i18n="lat.navForecast">Pronóstico</a>
   </nav>
-  <div class="rail-foot">Updated <span id="updated">—</span></div>
+  <div class="rail-foot"><span data-i18n="c.updated">Actualizado</span> <span id="updated">—</span></div>
 </aside>
 
 <main id="top">
   <header class="hero">
-    <h1>Latin America</h1>
-    <p class="stand">How the region’s presidents are rated at home, averaged from the approval polls reported in each country’s press. Updated every day.</p>
+    <h1 data-i18n="c.navLatamShort">América Latina</h1>
+    <p class="stand" data-i18n="lat.stand">Cómo evalúan a los presidentes de la región en sus propios países, según el promedio de las encuestas de aprobación publicadas en la prensa de cada país. Se actualiza todos los días.</p>
   </header>
 
   <section class="block" id="ranking">
-    <h2>Presidential approval, latest average</h2>
+    <h2 data-i18n="lat.hRank">Aprobación presidencial: último promedio</h2>
     <div class="plot" id="chart-rank" style="height:520px"></div>
   </section>
 
   <section class="block" id="forecast">
-    <h2>Chance that the governing party keeps the presidency at the next election</h2>
+    <h2 data-i18n="lat.hForecast">Chance de que el oficialismo retenga la presidencia en la próxima elección</h2>
     <div class="plot" id="chart-forecast" style="height:520px"></div>
-    <p class="stand">This is not a forecast of the president personally: it is the chance that the party in power wins the next presidential election, whoever its candidate is. It comes from a model trained on 78 Latin American presidential elections since 2003, which links the outcome to the president's approval (Latinobarómetro, last wave before the vote) and to whether the president is on the ballot; the effect of running depends on approval, since popular incumbents who run almost always win and unpopular ones have lost. Darker blue bars mark presidents who can run again; Argentina is in navy. Elections more than a year away are pulled toward the historical rate (45% of governing parties keep power), because approval today says less about a vote five years out.</p>
+    <p class="stand" data-i18n="lat.fcNote">No es un pronóstico sobre el presidente en persona: es la chance de que el partido en el poder gane la próxima elección presidencial, sea quien sea su candidato. Sale de un modelo entrenado con 78 elecciones presidenciales latinoamericanas desde 2003, que relaciona el resultado con la aprobación del presidente (Latinobarómetro, última ola antes de la votación) y con si el presidente está en la boleta; el efecto de presentarse depende de la aprobación, ya que los presidentes populares que se presentan casi siempre ganan y los impopulares han perdido. Las barras de azul más oscuro marcan a los presidentes que pueden volver a presentarse; Argentina está en azul marino. Las elecciones que están a más de un año se acercan a la tasa histórica (el 45% de los oficialismos retiene el poder), porque la aprobación de hoy dice menos sobre una votación dentro de cinco años.</p>
   </section>
 
   <div class="grid" id="grid"></div>
 
   <footer class="sources">
-    <h2>Sources</h2>
-    <ul>
-      <li><b>Pollsters’ own releases</b>: every Cadem and Criteria wave (Chile), read from the PDFs they publish; CID Gallup’s weekly bulletins (Central America); Mitofsky’s monthly ranking of leaders’ approval.</li>
-      <li><b>Wikipedia</b> polling tables for Mexico and El Salvador.</li>
-      <li><b>Google News</b>, searched daily in each country’s edition and by pollster name. A poll is kept when the headline names the sitting president and gives an approval share; headlines that do not name the pollster count at half weight. Regional rankings are read too: CB Consultora (positive image), Mitofsky’s ranking of leaders’ approval and AtlasIntel’s Latam Pulse. Press reports are usually placed four days before publication.</li>
-      <li><b>Average</b>: Gaussian-kernel poll average with a 21-day bandwidth; a pollster publishing several times a month counts as one voice in that month.</li>
-      <li><b>Argentina</b>: the monitor’s own approval average (<a href="index.html#approval">Milei approval</a>).</li>
+    <h2 data-i18n="c.sources">Fuentes</h2>
+    <ul data-i18n-html="lat.srcList">
+      <li><b>Comunicados de las propias encuestadoras</b>: cada ola de Cadem y Criteria (Chile), leída de los PDF que publican; los boletines semanales de CID Gallup (Centroamérica); el ranking mensual de aprobación de líderes de Mitofsky.</li>
+      <li><b>Wikipedia</b>: tablas de encuestas de México y El Salvador.</li>
+      <li><b>Google News</b>, consultado todos los días en la edición de cada país y por nombre de encuestadora. Una encuesta se incluye cuando el titular nombra al presidente en ejercicio y da un porcentaje de aprobación; los titulares que no nombran a la encuestadora valen la mitad. También se leen rankings regionales: CB Consultora (imagen positiva), el ranking de aprobación de líderes de Mitofsky y el Latam Pulse de AtlasIntel. Las notas de prensa suelen ubicarse cuatro días antes de su publicación.</li>
+      <li><b>Promedio</b>: promedio de encuestas con kernel gaussiano y un ancho de banda de 21 días; una encuestadora que publica varias veces en un mes cuenta como una sola voz en ese mes.</li>
+      <li><b>Argentina</b>: el promedio de aprobación propio del monitor (<a href="index.html#approval">aprobación de Milei</a>).</li>
     </ul>
   </footer>
 </main>
@@ -106,8 +116,11 @@
   load(0);
 
   var C={ink:'#0F2238', muted:'#5B6B7C', line:'#DDE3EA', grid:'#E9EEF3', pos:'#24875A', neg:'#C8443A', bar:'#75AADB', ar:'#0F2238'};
+  var T=window.T||function(k){return k;}, I=window.I18N;
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  if(I) MON=MON.map(function(m,i){ return I.monShort(i); });
   function fmtDay(d){var p=d.split('-'); return (+p[2])+' '+MON[+p[1]-1]+' '+p[0];}
+  function cn(c){ return I?I.country(c):c; }
   var CONFIG={displayModeBar:'hover', displaylogo:false, responsive:true,
     modeBarButtonsToRemove:['select2d','lasso2d','autoScale2d','toggleSpikelines'],
     toImageButtonOptions:{format:'png', scale:2, filename:'latam-approval-francisco-olivero'}};
@@ -118,20 +131,21 @@
     Object.assign(b,o||{});
     b.margin=b.margin||{l:40,r:16,t:8,b:36}; b.margin.b+=22;
     b.annotations=(b.annotations||[]).concat([{xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'bottom',
-      yshift:-(b.margin.b-2),showarrow:false,text:'Source: Francisco Olivero',font:{family:'Archivo, sans-serif',size:11,color:'#8C99A7'}}]);
-    return b;
+      yshift:-(b.margin.b-2),showarrow:false,text:T('c.credit'),font:{family:'Archivo, sans-serif',size:11,color:'#6B7178'}}]);
+    return I?I.plotLayout(b):b;
   }
   var MIN_POLLS=2;   // a country with a single observation is left off the page until a second one arrives
   function last(a){ return a&&a.length?a[a.length-1]:null; }
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 
   function go(){
+    if(I) CONFIG=I.plotCfg(CONFIG);   // Plotly is loaded by now
     Promise.all([
       fetch('latam_approval.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }),
       fetch('approval_history.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; })
     ]).then(function(res){ render(res[0], res[1]); })
       .catch(function(){
-        document.getElementById('chart-rank').innerHTML='<div class="empty">The data file latam_approval.json could not be loaded. Run the “Update Latin America approval” action once, then reload.</div>';
+        document.getElementById('chart-rank').innerHTML='<div class="empty">'+T('lat.loadError')+'</div>';
       });
   }
 
@@ -150,14 +164,14 @@
     rows.sort(function(a,b){return a.v-b.v;});
     var today=new Date();
     rows.forEach(function(r){ r.stale=r.d && (today-new Date(r.d+'T00:00:00Z'))/86400000>75; });
-    var labels=rows.map(function(r){return r.name+' ('+r.country+')'+(r.stale?' · last poll '+MON[+r.d.slice(5,7)-1]:'');});
+    var labels=rows.map(function(r){return r.name+' ('+cn(r.country)+')'+(r.stale?T('lat.lastPoll',{m:MON[+r.d.slice(5,7)-1]}):'');});
     document.getElementById('chart-rank').style.height=Math.max(260,rows.length*38+70)+'px';
     Plotly.newPlot('chart-rank',[{type:'bar',orientation:'h',y:labels,x:rows.map(function(r){return r.v;}),
       marker:{color:rows.map(function(r){return r.ar?C.ar:(r.stale?'#C9D6E3':C.bar);})},
       text:rows.map(function(r){return r.v.toFixed(0)+'%';}), textposition:'outside', cliponaxis:false,
       textfont:{family:'Archivo',size:13,color:C.ink},
       customdata:rows.map(function(r){return [r.n, fmtDay(r.d)];}),
-      hovertemplate:'<b>%{y}</b><br>%{x:.1f}% approve (average)<br>%{customdata[0]} polls · last %{customdata[1]}<extra></extra>'}],
+      hovertemplate:'<b>%{y}</b><br>'+T('lat.rankHover')+'<extra></extra>'}],
       lay({margin:{l:10,r:44,t:6,b:30}, bargap:0.32,
         xaxis:{range:[0,100], ticksuffix:'%', gridcolor:C.grid, linecolor:C.line, tickfont:{size:11,color:C.muted}, zeroline:false},
         yaxis:{automargin:true, tickfont:{size:13,color:C.ink}}}), CONFIG);
@@ -166,14 +180,14 @@
     fetch('forecast_latam.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); })
     .then(function(F){
       var rows=F.forecasts.slice().sort(function(a,b){return a.p-b.p;});
-      var lab=rows.map(function(r){return r.president+' ('+r.country+', '+r.next_election.slice(0,4)+')';});
+      var lab=rows.map(function(r){return r.president+' ('+cn(r.country)+', '+r.next_election.slice(0,4)+')';});
       document.getElementById('chart-forecast').style.height=Math.max(260,rows.length*38+70)+'px';
       Plotly.newPlot('chart-forecast',[{type:'bar',orientation:'h',y:lab,x:rows.map(function(r){return +(r.p*100).toFixed(1);}),
         marker:{color:rows.map(function(r){return r.iso==='AR'?C.ar:(r.president_running?'#2F6FA8':C.bar);})},
         text:rows.map(function(r){return Math.round(r.p*100)+'%';}), textposition:'outside', cliponaxis:false,
         textfont:{family:'Archivo',size:13,color:C.ink},
-        customdata:rows.map(function(r){return [r.approval, r.president_running?'President can run':'Party runs a new candidate', r.years_to_election];}),
-        hovertemplate:'<b>%{y}</b><br>%{x:.0f}% chance the governing party wins<br>Approval %{customdata[0]}% · %{customdata[1]}<br>%{customdata[2]} years to the election<extra></extra>'}],
+        customdata:rows.map(function(r){return [I?String(r.approval).replace('.',I.lang==='es'?',':'.'):r.approval, r.president_running?T('lat.canRun'):T('lat.newCand'), I?String(r.years_to_election).replace('.',I.lang==='es'?',':'.'):r.years_to_election];}),
+        hovertemplate:'<b>%{y}</b><br>'+T('lat.fcHover')+'<extra></extra>'}],
         lay({margin:{l:10,r:44,t:6,b:30}, bargap:0.32,
           shapes:[{type:'line',x0:50,x1:50,yref:'paper',y0:0,y1:1,line:{color:'#C9D2DB',width:1,dash:'dot'}}],
           xaxis:{range:[0,100], ticksuffix:'%', gridcolor:C.grid, linecolor:C.line, tickfont:{size:11,color:C.muted}, zeroline:false},
@@ -182,21 +196,21 @@
 
     // ---- per-country small multiples ----
     var grid=document.getElementById('grid'), nav=document.getElementById('nav-countries');
-    codes.sort(function(a,b){ return L.countries[a].country.localeCompare(L.countries[b].country); });
+    codes.sort(function(a,b){ return cn(L.countries[a].country).localeCompare(cn(L.countries[b].country)); });
     codes.forEach(function(c){
       var k=L.countries[c], id='c-'+c.toLowerCase();
       if((k.polls||[]).length<MIN_POLLS) return;
       var sec=document.createElement('section'); sec.className='block'; sec.id=id;
-      sec.innerHTML='<h2>'+esc(k.country)+'<span>'+esc(k.president)+'</span></h2><div class="plot" id="p-'+id+'" style="height:300px"></div>';
+      sec.innerHTML='<h2>'+esc(cn(k.country))+'<span>'+esc(k.president)+'</span></h2><div class="plot" id="p-'+id+'" style="height:300px"></div>';
       grid.appendChild(sec);
-      var a=document.createElement('a'); a.href='#'+id; a.textContent=k.country; nav.appendChild(a);
+      var a=document.createElement('a'); a.href='#'+id; a.textContent=cn(k.country); nav.appendChild(a);
       var polls=k.polls||[];
       if(!polls.length){
-        document.getElementById('p-'+id).outerHTML='<div class="empty">No approval polls for '+esc(k.president)+' found yet. The daily search adds them as they are published.</div>';
+        document.getElementById('p-'+id).outerHTML='<div class="empty">'+T('lat.noPolls',{n:esc(k.president)})+'</div>';
         return;
       }
       var t=[], ann=[];
-      [['approve','Approve',C.pos],['disapprove','Disapprove',C.neg]].forEach(function(s){
+      [['approve',T('idx.approve'),C.pos],['disapprove',T('idx.disapprove'),C.neg]].forEach(function(s){
         var pp=polls.filter(function(p){return p[s[0]]!=null;}); if(!pp.length) return;
         t.push({x:pp.map(function(p){return p.date;}), y:pp.map(function(p){return p[s[0]];}), mode:'markers', type:'scatter',
           marker:{size:7,color:s[2],opacity:0.35},
@@ -205,7 +219,7 @@
         var av=k.avg&&k.avg[s[0]];
         if(av&&av.values&&av.values.length>1){
           t.push({x:av.dates, y:av.values, mode:'lines', type:'scatter', line:{color:s[2],width:2.6,shape:'spline',smoothing:0.5},
-            hovertemplate:s[1]+' average<br>%{x|%d %b %Y}: %{y:.1f}%<extra></extra>'});
+            hovertemplate:T('lat.avgHover',{s:s[1]})+'<br>%{x|%d %b %Y}: %{y:.1f}%<extra></extra>'});
         }
         var lv=av&&av.values&&av.values.length?last(av.values):last(pp).value;
         var lx=av&&av.dates&&av.dates.length?last(av.dates):last(pp).date;

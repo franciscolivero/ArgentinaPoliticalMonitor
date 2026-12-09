@@ -1,30 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0F2238">
-<title>Governors and national leaders by province — Argentina 2027</title>
-<meta name="description" content="Ranking of Argentina's 24 governors by positive image, and how Milei, Kicillof and Bullrich are seen in each province. Updated monthly. By Francisco M. Olivero.">
+<title data-i18n="gov.title">Gobernadores y líderes nacionales por provincia — Argentina 2027</title>
+<meta name="description" content="Ranking de los 24 gobernadores argentinos por imagen positiva, y cómo se ve a Milei, Kicillof y Bullrich en cada provincia. Actualizado todos los meses. Por Francisco M. Olivero." data-i18n-attr="content:gov.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <style>.note{margin:0 0 10px; max-width:68ch; font-size:14.5px; line-height:1.45; color:var(--muted)}</style>
 <link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/governors.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/governors.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/governors.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/governors.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Argentina 2027 Monitor">
-<meta property="og:title" content="Governors and national leaders by province — Argentina 2027">
-<meta property="og:description" content="Ranking of Argentina's 24 governors by positive image, and how Milei, Kicillof and Bullrich are seen in each province. Updated monthly. By Francisco M. Olivero.">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Gobernadores y líderes nacionales por provincia — Argentina 2027" data-i18n-attr="content:gov.ogTitle">
+<meta property="og:description" content="Ranking de los 24 gobernadores argentinos por imagen positiva, y cómo se ve a Milei, Kicillof y Bullrich en cada provincia. Actualizado todos los meses. Por Francisco M. Olivero." data-i18n-attr="content:gov.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/governors.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/governors.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Governors and national leaders by province — Argentina 2027">
-<meta name="twitter:description" content="Ranking of Argentina's 24 governors by positive image, and how Milei, Kicillof and Bullrich are seen in each province. Updated monthly. By Francisco M. Olivero.">
+<meta name="twitter:title" content="Gobernadores y líderes nacionales por provincia — Argentina 2027">
+<meta name="twitter:description" content="Ranking de los 24 gobernadores argentinos por imagen positiva, y cómo se ve a Milei, Kicillof y Bullrich en cada provincia. Actualizado todos los meses. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/governors.png">
+<script src="i18n.js"></script>
 <script src="share.js" defer></script>
 <script src="engage.js" defer></script>
 </head>
@@ -35,56 +41,60 @@
   <a class="brand" href="index.html">
     <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-name">Argentina 2027</span>
-    <span class="brand-by">Political monitor by Francisco M. Olivero</span>
+    <span class="brand-by" data-i18n="c.byline">Monitor político de Francisco M. Olivero</span>
   </a>
+  <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
   <div>
-    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=governors" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Weekly newsletter</a>
-    <span class="subscribe-note">A weekly update of the monitor in your inbox, free.</span>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=governors" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <span class="subscribe-note" data-i18n="c.railSubscribeNote">Una actualización semanal del monitor en tu correo, gratis.</span>
   </div>
 
   <nav class="nav-group" aria-label="Monitor">
     <h3>Monitor</h3>
-    <a href="index.html">← Back to the monitor</a>
-    <a href="#ranking" class="active">Governors</a>
+    <a href="index.html" data-i18n="c.backMonitor">← Volver al monitor</a>
+    <a href="#ranking" class="active" data-i18n="c.navGovernors">Gobernadores</a>
     <a href="#leaders">Milei, Kicillof, Bullrich</a>
-    <a href="#provinces">By province</a>
-    <a href="latam.html" class="out">Latin America approval</a>
-    <a href="europe.html" class="out">Europe approval</a>
+    <a href="#provinces" data-i18n="gov.navProv">Por provincia</a>
+    <a href="scenario.html" class="out" data-i18n="c.navScenario">Armá tu escenario</a>
+    <a href="forecast.html" class="out" data-i18n="c.navForecastPage">Explorá el modelo</a>
+    <a href="pollsters.html" class="out" data-i18n="c.navPollsters">Ranking de encuestadoras</a>
+    <a href="latam.html" class="out" data-i18n="c.navLatam">Aprobación en América Latina</a>
+    <a href="europe.html" class="out" data-i18n="c.navEurope">Aprobación en Europa</a>
   </nav>
   <div class="rail-foot">CB Global Data, <span id="month-rail">—</span></div>
 </aside>
 
 <main>
   <header class="hero">
-    <h1>Governors</h1>
-    <p class="stand">Positive image of the 24 provincial governors among their own voters, <span id="month">—</span>.</p>
+    <h1 data-i18n="gov.h1">Gobernadores</h1>
+    <p class="stand"><span data-i18n="gov.stand">Imagen positiva de los 24 gobernadores entre los votantes de su provincia,</span> <span id="month">—</span>.</p>
   </header>
 
   <section class="block" id="ranking">
-    <h2>Interprovincial ranking of governors, positive image</h2>
+    <h2 data-i18n="gov.hRanking">Ranking interprovincial de gobernadores: imagen positiva</h2>
     <div class="key">
-      <span><i style="background:#24875A"></i>Positive</span>
-      <span><i style="background:#C8443A"></i>Negative</span>
-      <span><i style="background:#B7C1CC"></i>Don’t know</span>
-      <span>▲▼ change vs. previous month</span>
+      <span><i style="background:#24875A"></i><span data-i18n="gov.pos">Positiva</span></span>
+      <span><i style="background:#C8443A"></i><span data-i18n="gov.neg">Negativa</span></span>
+      <span><i style="background:#B7C1CC"></i><span data-i18n="gov.ns">Ns/Nc</span></span>
+      <span data-i18n="gov.keyChange">▲▼ cambio respecto del mes anterior</span>
     </div>
     <div class="plot" id="chart-gov" style="height:780px"></div>
   </section>
 
   <section class="block" id="leaders">
-    <h2>Milei has lost ground in almost every province since February, while Kicillof holds steady</h2>
-    <p class="note">Positive image of Javier Milei in each province, February vs. November 2026, with Axel Kicillof’s November reading for comparison. Provinces are sorted by how much Milei fell; the figure next to each name is his change in points. <span id="lead-count"></span></p>
+    <h2 data-i18n="gov.hLeaders">Milei perdió terreno en casi todas las provincias desde febrero, mientras Kicillof se mantiene estable</h2>
+    <p class="note"><span data-i18n="gov.leadersNote">Imagen positiva de Javier Milei en cada provincia, febrero vs. noviembre de 2026, con el dato de noviembre de Axel Kicillof para comparar. Las provincias están ordenadas según cuánto cayó Milei; la cifra junto a cada nombre es su cambio en puntos.</span> <span id="lead-count"></span></p>
     <div class="key">
-      <span><i style="background:#B9AFCB"></i>Milei, Feb. 2026</span>
-      <span><i style="background:#6B3FA0"></i>Milei, Nov. 2026</span>
-      <span><i style="background:#2F6FA8;border-radius:50%"></i>Kicillof, Nov. 2026</span>
+      <span><i style="background:#B9AFCB"></i><span data-i18n="gov.keyFeb">Milei, feb. 2026</span></span>
+      <span><i style="background:#6B3FA0"></i><span data-i18n="gov.keyNov">Milei, nov. 2026</span></span>
+      <span><i style="background:#2F6FA8;border-radius:50%"></i><span data-i18n="gov.keyKic">Kicillof, nov. 2026</span></span>
     </div>
     <div class="plot" id="chart-shift" style="height:820px"></div>
   </section>
 
   <section class="block" id="provinces">
-    <h2>Positive image of Milei, Kicillof and Bullrich, province by province</h2>
-    <p class="note">Every CB measurement so far: February, June, September and November 2026. Bullrich was measured for the first time in November. Each panel uses the same 0–70% scale.</p>
+    <h2 data-i18n="gov.hProv">Imagen positiva de Milei, Kicillof y Bullrich, provincia por provincia</h2>
+    <p class="note" data-i18n="gov.provNote">Todas las mediciones de CB hasta ahora: febrero, junio, septiembre y noviembre de 2026. Bullrich se midió por primera vez en noviembre. Todos los paneles usan la misma escala de 0 a 70%.</p>
     <div class="key">
       <span><i style="background:#6B3FA0"></i>Javier Milei</span>
       <span><i style="background:#2F6FA8"></i>Axel Kicillof</span>
@@ -94,10 +104,10 @@
   </section>
 
   <footer class="sources">
-    <h2>Source</h2>
+    <h2 data-i18n="c.source">Fuente</h2>
     <ul>
       <li><b>CB Global Data</b>, Ranking interprovincial de gobernadores. <span id="ficha"></span></li>
-      <li><b>CB Global Data</b>, ranking of positive image by province for Javier Milei and Axel Kicillof (February, June, September and November 2026 reports) and Patricia Bullrich (November 2026), about 24,600 online interviews per wave, 880–1,180 per province. These are the only CB reports since November 2025 that include the province-by-province measurement; the data are in <code>provincial_image_CB.csv</code>.</li>
+      <li data-i18n-html="gov.src2"><b>CB Global Data</b>, ranking de imagen positiva por provincia de Javier Milei y Axel Kicillof (informes de febrero, junio, septiembre y noviembre de 2026) y de Patricia Bullrich (noviembre de 2026), unas 24.600 entrevistas online por ola, entre 880 y 1.180 por provincia. Son los únicos informes de CB desde noviembre de 2025 que incluyen la medición provincia por provincia; los datos están en <code>provincial_image_CB.csv</code>.</li>
     </ul>
   </footer>
 </main>
@@ -153,7 +163,9 @@
     document.head.appendChild(s);
   }
   function ready(){ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',renderApp); else renderApp(); }
-  function fail(){ var el=document.getElementById('chart-gov'); if(el) el.innerHTML='<div style="padding:26px;font:13px Inter,sans-serif;color:#C0473E">Charts could not load — the Plotly library was blocked or the device is offline. Disable any blocker and reload.</div>'; }
+  var T=window.T||function(k){return k;}, I=window.I18N, ES=window.LANG==='es';
+  function nf(v,d){ return I?I.num(v,d):(+v).toFixed(d); }
+  function fail(){ var el=document.getElementById('chart-gov'); if(el) el.innerHTML='<div style="padding:26px;font:13px Inter,sans-serif;color:#C0473E">'+T('c.chartsFailed')+'</div>'; }
   loadPlotly(0);
 
   function renderApp(){
@@ -162,6 +174,7 @@
     var CONFIG={displayModeBar:'hover',displaylogo:false,responsive:true,
       modeBarButtonsToRemove:['select2d','lasso2d','autoScale2d','toggleSpikelines'],
       toImageButtonOptions:{format:'png',scale:2,filename:'argentina-governors-francisco-olivero'}};
+    if(I) CONFIG=I.plotCfg(CONFIG);
 
     function lay(extra){
       var o={paper_bgcolor:'rgba(0,0,0,0)',plot_bgcolor:'rgba(0,0,0,0)',
@@ -171,43 +184,46 @@
       Object.assign(o,extra||{});
       o.margin=o.margin||{l:48,r:18,t:14,b:40}; if(o.margin.b==null)o.margin.b=40; o.margin.b+=22;
       o.annotations=(o.annotations||[]).concat([{xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'top',
-        yshift:-(o.margin.b-20),showarrow:false,text:'Source: Francisco Olivero',
-        font:{family:'Archivo, sans-serif',size:11,color:'#8C99A7'}}]);
-      return o;
+        yshift:-(o.margin.b-20),showarrow:false,text:T('c.credit'),
+        font:{family:'Archivo, sans-serif',size:11,color:'#6B7178'}}]);
+      return I?I.plotLayout(o):o;
     }
     function ledger(){}
 
     function draw(d, live){
       var EN={Enero:'January',Febrero:'February',Marzo:'March',Abril:'April',Mayo:'May',Junio:'June',Julio:'July',
         Agosto:'August',Septiembre:'September',Octubre:'October',Noviembre:'November',Diciembre:'December'};
-      var mo=(d.month||'—').replace(/^(\S+)/,function(w){return EN[w]||w;});
+      // the report month arrives in Spanish ("Noviembre 2026"): English names in English, "noviembre de 2026" in Spanish
+      var mo=ES?(d.month||'—').replace(/^(\S+)\s+(\d{4})$/,function(m,w,y){return w.toLowerCase()+' de '+y;})
+               :(d.month||'—').replace(/^(\S+)/,function(w){return EN[w]||w;});
       document.getElementById('month').textContent=mo;
       document.getElementById('month-rail').textContent=mo;
-      document.getElementById('ficha').textContent='Fieldwork '+(d.fieldwork||'—')+'; sample '+(d.sample||'—')+', online (CAWI); margin of error '+(d.margin||'—')+'.';
+      var dt=I?I.dataText:function(x){return x;};
+      document.getElementById('ficha').textContent=T('gov.ficha',{f:dt(d.fieldwork||'—'),s:dt(d.sample||'—'),m:dt(d.margin||'—')});
       var rows=d.rows.slice().sort(function(a,b){return a.pos-b.pos;}); // ascending -> rank 1 ends at top
       var labels=rows.map(function(r){return r.rank+'. '+r.governor+' ('+r.province+')';});
-      var cdpos=rows.map(function(r){var dlt=(r.prev!=null)?(r.pos-r.prev):null; return [r.neg,r.ns,(r.prev!=null?r.prev:'—'),(dlt!=null?(dlt>=0?'+':'')+dlt.toFixed(1):'—')];});
+      var cdpos=rows.map(function(r){var dlt=(r.prev!=null)?(r.pos-r.prev):null; return [nf(r.neg,1),nf(r.ns,1),(r.prev!=null?nf(r.prev,1):'—'),(dlt!=null?(dlt>=0?'+':'')+nf(dlt,1):'—')];});
       function trace(key,color,name){
         return {type:'bar',orientation:'h',x:rows.map(function(r){return r[key];}),y:labels,name:name,
           marker:{color:color},
           hovertemplate:'<b>%{y}</b><br>Positive %{customdata[3]!==undefined?"":""}<extra></extra>'};
       }
-      var tPos={type:'bar',orientation:'h',x:rows.map(function(r){return r.pos;}),y:labels,name:'Positive',
+      var tPos={type:'bar',orientation:'h',x:rows.map(function(r){return r.pos;}),y:labels,name:T('gov.pos'),
         marker:{color:C.pos},customdata:cdpos,
-        text:rows.map(function(r){return r.pos.toFixed(1)+'%';}),textposition:'inside',insidetextanchor:'middle',
+        text:rows.map(function(r){return nf(r.pos,1)+'%';}),textposition:'inside',insidetextanchor:'middle',
         textfont:{family:MONO,size:12,color:'#fff'},
-        hovertemplate:'<b>%{y}</b><br>Positive %{x}%<br>Negative %{customdata[0]}% · NA %{customdata[1]}%<br>Prev month %{customdata[2]}%  (%{customdata[3]} pts)<extra></extra>'};
-      var tNeg={type:'bar',orientation:'h',x:rows.map(function(r){return r.neg;}),y:labels,name:'Negative',
-        marker:{color:C.neg},hovertemplate:'Negative %{x}%<extra></extra>'};
-      var tNs={type:'bar',orientation:'h',x:rows.map(function(r){return r.ns;}),y:labels,name:'NA',
-        marker:{color:C.ns},hovertemplate:'Don’t know / NA %{x}%<extra></extra>'};
+        hovertemplate:'<b>%{y}</b><br>'+T('gov.hoverPos')+'<extra></extra>'};
+      var tNeg={type:'bar',orientation:'h',x:rows.map(function(r){return r.neg;}),y:labels,name:T('gov.neg'),
+        marker:{color:C.neg},hovertemplate:T('gov.neg')+' %{x:.1f}%<extra></extra>'};
+      var tNs={type:'bar',orientation:'h',x:rows.map(function(r){return r.ns;}),y:labels,name:T('gov.ns'),
+        marker:{color:C.ns},hovertemplate:T('gov.nsLong')+' %{x:.1f}%<extra></extra>'};
 
       // month-over-month markers at right edge
       var ann=rows.map(function(r){
         if(r.prev==null) return null;
         var dlt=r.pos-r.prev, upd=dlt>=0;
         return {x:101,y:r.rank+'. '+r.governor+' ('+r.province+')',xanchor:'left',showarrow:false,
-          text:(upd?'▲':'▼')+' '+(dlt>=0?'+':'')+dlt.toFixed(1),
+          text:(upd?'▲':'▼')+' '+(dlt>=0?'+':'')+nf(dlt,1),
           font:{family:MONO,size:10.5,color:upd?C.up:C.down}};
       }).filter(Boolean);
 
@@ -236,6 +252,7 @@
       var P; try{ P=JSON.parse(document.getElementById('provdata').textContent.replace(/\/\*\s*PROV_(START|END)\s*\*\//g,'')); }catch(e){ return; }
       var MONTHS=Object.keys(P).sort(), FIRST=MONTHS[0], LAST=MONTHS[MONTHS.length-1];
       var MLAB={'01':'Jan','02':'Feb','03':'Mar','04':'Apr','05':'May','06':'Jun','07':'Jul','08':'Aug','09':'Sep','10':'Oct','11':'Nov','12':'Dec'};
+      if(I) Object.keys(MLAB).forEach(function(k){ MLAB[k]=I.monShort(+k-1); });
       function mlab(m){ return MLAB[m.slice(5)]+' '+m.slice(2,4); }
       var LC={Milei:'#6B3FA0',Kicillof:'#2F6FA8',Bullrich:'#C9962B'};
       var provs=Object.keys(P[LAST].Milei);
@@ -250,9 +267,9 @@
       rows.forEach(function(r){ lines.x.push(r.a,r.b,null); lines.y.push(r.p,r.p,null); });
       var tA={type:'scatter',mode:'markers',x:rows.map(function(r){return r.a;}),y:y,marker:{color:'#B9AFCB',size:10},
         hovertemplate:'<b>%{y}</b><br>Milei, '+mlab(FIRST)+': %{x:.1f}%<extra></extra>'};
-      var dl=rows.map(function(r){var d=r.b-r.a; return Math.abs(d)<0.05?'0.0':(d>0?'+':'−')+Math.abs(d).toFixed(1);});
+      var dl=rows.map(function(r){var d=r.b-r.a; return Math.abs(d)<0.05?nf(0,1):(d>0?'+':'−')+nf(Math.abs(d),1);});
       var tB={type:'scatter',mode:'markers',x:rows.map(function(r){return r.b;}),y:y,marker:{color:LC.Milei,size:11},customdata:dl,
-        hovertemplate:'<b>%{y}</b><br>Milei, '+mlab(LAST)+': %{x:.1f}% (%{customdata} pts)<extra></extra>'};
+        hovertemplate:'<b>%{y}</b><br>Milei, '+mlab(LAST)+': %{x:.1f}% (%{customdata} '+T('gov.pts')+')<extra></extra>'};
       var tK={type:'scatter',mode:'markers',x:rows.map(function(r){return r.k;}),y:y,
         marker:{color:'rgba(255,255,255,0)',size:10,line:{color:LC.Kicillof,width:2.2}},
         hovertemplate:'<b>%{y}</b><br>Kicillof, '+mlab(LAST)+': %{x:.1f}%<extra></extra>'};
@@ -262,7 +279,7 @@
           ticktext:rows.map(function(r,i){ return short(r.p)+'  <span style="color:'+LC.Milei+'">'+dl[i]+'</span>'; })}}),CONFIG);
       var lead=function(m){ return provs.filter(function(p){ return v(m,'Milei',p)>v(m,'Kicillof',p); }).length; };
       var fell=rows.filter(function(r){return r.b<r.a-0.05;}).length;
-      document.getElementById('lead-count').textContent='Milei fell in '+fell+' of 24 districts. He was ahead of Kicillof in '+lead(FIRST)+' in '+mlab(FIRST).replace(' ',' 20')+' and in '+lead(LAST)+' in '+mlab(LAST).replace(' ',' 20')+'.';
+      document.getElementById('lead-count').textContent=T('gov.leadCount',{fell:fell,a:lead(FIRST),ma:mlab(FIRST).replace(' ',' 20'),b:lead(LAST),mb:mlab(LAST).replace(' ',' 20')});
 
       // chart 2: small multiples
       var el=document.getElementById('chart-provs');
