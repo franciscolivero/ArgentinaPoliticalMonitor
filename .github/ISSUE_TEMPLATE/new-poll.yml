@@ -1,0 +1,64 @@
+name: New poll
+description: Send a poll the monitor has not picked up yet.
+title: "[Poll] "
+labels: ["new poll"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the monitor complete. One poll per issue, please. A link to the original source (the pollster's report, not only a news story) makes it much faster to add.
+  - type: input
+    id: pollster
+    attributes:
+      label: Pollster
+      placeholder: "e.g. Zuban Córdoba, AtlasIntel, Opina Argentina"
+    validations:
+      required: true
+  - type: input
+    id: fieldwork
+    attributes:
+      label: Fieldwork dates
+      description: When the interviews were done (not the publication date).
+      placeholder: "e.g. 2026-12-01 to 2026-12-04"
+    validations:
+      required: true
+  - type: input
+    id: sample
+    attributes:
+      label: Sample size
+      description: Number of respondents, and the method if known (phone, online, face to face).
+      placeholder: "e.g. 1,200, online"
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What was asked (first round, runoff Milei vs. Kicillof, approval, ...). Paste the wording if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: The figures, as published.
+      placeholder: |
+        Milei 41%
+        Kicillof 37%
+        Undecided 12%
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to source
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page you were on
+      description: Filled in automatically when you come from the monitor.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?

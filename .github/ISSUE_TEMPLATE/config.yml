@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Talk about the monitor
+    url: https://github.com/franciscolivero/argentinapoliticalmonitor/discussions
+    about: Questions, opinions and debate go to Discussions.
+  - name: Weekly newsletter (La Gente Pide)
+    url: https://lagentepide.substack.com/subscribe?utm_source=monitor&utm_medium=github&utm_campaign=issues
+    about: The forecast, the new polls and what moved, once a week.
