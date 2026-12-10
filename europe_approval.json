@@ -874,6 +874,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "More in Common",
+     "approve": 37.0,
+     "disapprove": 35.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
     }
    ],
    "country": "United Kingdom",
@@ -903,7 +912,8 @@
       "2026-11-16",
       "2026-11-23",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-07",
+      "2026-12-08"
      ],
      "values": [
       37.6,
@@ -922,11 +932,12 @@
       43.3,
       43.3,
       43.4,
+      43.4,
       43.5,
       43.6,
-      43.7,
-      43.8,
-      43.9
+      43.6,
+      43.6,
+      43.6
      ]
     },
     "disapprove": {
@@ -951,7 +962,8 @@
       "2026-11-16",
       "2026-11-23",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-07",
+      "2026-12-08"
      ],
      "values": [
       26.8,
@@ -971,10 +983,11 @@
       34.2,
       34.4,
       34.6,
-      34.7,
-      34.9,
+      34.8,
+      35.0,
       35.2,
-      35.2
+      35.4,
+      35.5
      ]
     }
    }
@@ -2737,6 +2750,24 @@
      "origin": "news"
     },
     {
+     "date": "2026-11-02",
+     "firm": "Elabe",
+     "approve": 15.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWlSejhZZnU4Y25sbHJsRjVGRXg3MFlCNW05LVItZVk5Tjd4QWtSb3dPY1ptNkw4S08wQ1pvekJHUnMtTkhXNDB3UXI4TzNzZVY0WkRsQzNJZjJMbjFqSndIdHRtdWZiT3lHdzRGb1RMV3FLaU9NRnF3cFd3VmpSSU1WalZHeFA1bzVSa2t5Sm1kV29qVzh5UG1SY0ZNV2VFRUNhaTVn?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Elabe",
+     "approve": null,
+     "disapprove": 82.0,
+     "approx": true,
+     "source": "https://dia-algerie.com/france-macron-bat-un-nouveau-record-dimpopularite-sondage/",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-28",
      "firm": "Ipsos",
      "approve": 14.0,
@@ -3228,18 +3259,18 @@
       18.9,
       18.5,
       17.9,
-      17.2,
-      16.5,
-      15.7,
-      15.0,
-      14.4,
+      17.3,
+      16.6,
+      15.9,
+      15.3,
+      14.8,
+      14.5,
+      14.3,
+      14.2,
       14.1,
-      13.8,
-      13.7,
-      13.6,
-      13.7,
-      13.7,
-      13.7
+      14.0,
+      14.0,
+      14.0
      ]
     },
     "disapprove": {
@@ -3708,20 +3739,20 @@
       74.8,
       75.1,
       75.6,
-      76.2,
-      77.0,
-      77.8,
-      78.6,
-      79.3,
-      79.9,
-      80.4,
+      76.3,
+      77.1,
+      78.0,
+      78.9,
+      79.8,
+      80.5,
       81.0,
-      81.6,
+      81.5,
+      81.8,
       82.1,
-      82.7,
-      83.1,
-      83.5,
-      83.6
+      82.3,
+      82.6,
+      82.8,
+      83.0
      ]
     }
    }
@@ -6135,6 +6166,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+    },
+    {
+     "date": "2026-12-05",
+     "firm": "EMG",
+     "approve": null,
+     "disapprove": 68.4,
+     "approx": true,
+     "source": "https://lasintesi.online/conte-fa-tremare-meloni-nei-sondaggi-al-358-tra-i-leader-mentre-la-manovra-viene-bocciata-dal-684/",
+     "origin": "news"
     }
    ],
    "country": "Italy",
@@ -6467,7 +6507,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       53.9,
@@ -6570,12 +6611,13 @@
       60.3,
       60.5,
       60.6,
+      60.7,
+      60.7,
+      60.7,
       60.6,
       60.6,
       60.5,
-      60.4,
-      60.2,
-      60.0
+      60.5
      ]
     }
    }
@@ -9893,6 +9935,6 @@
    }
   }
  },
- "updated": "2026-12-08T22:38:51Z",
+ "updated": "2026-12-10T01:45:18Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
