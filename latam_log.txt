@@ -1,8 +1,8 @@
-run 2026-12-08 22:21 UTC · 2 new poll(s)
+run 2026-12-10 01:28 UTC · 2 new poll(s)
 
 CL Chile        170 polls  manual 12, news 38, pollster 14, wikipedia 106
 BO Bolivia       23 polls  manual 13, news 10
-PE Peru          29 polls  manual 13, news 16
+PE Peru          30 polls  manual 13, news 17
 CO Colombia      14 polls  manual 8, news 6
 VE Venezuela     16 polls  manual 13, news 3
 MX Mexico       103 polls  manual 20, news 34, news-ranking 1, wikipedia 48
@@ -29,25 +29,38 @@ log:
   · UY Wikipedia (es) Gobierno_de_Yamandú_Orsi: 30 rows
   · CID Gallup SV 2026-10-27: 94.0%
   · CID Gallup CR 2026-08-17: 74.0%
-  · Google News: 3102 unique articles read
-  · google articles CR: 1 read, 0 poll reading(s)
-  · google articles MX: 4 read, 2 poll reading(s)
-  · google articles BR: 4 read, 2 poll reading(s)
-  · google articles CL: 4 read, 2 poll reading(s)
-  · google articles: 13 read in 18s
-  · articles CO: 1 read, 0 poll reading(s)
-  · articles PE: 1 read, 0 poll reading(s)
-  · articles: 2 articles read in 13s
+  · Google News: 3144 unique articles read
+  · google articles PY: 1 read, 0 poll reading(s)
+  · google articles CR: 2 read, 0 poll reading(s)
+  · google articles CO: 3 read, 1 poll reading(s)
+  · google articles VE: 2 read, 0 poll reading(s)
+  · google articles DO: 4 read, 0 poll reading(s)
+  · google articles PE: 4 read, 4 poll reading(s)
+  · google articles EC: 1 read, 0 poll reading(s)
+  · google articles MX: 4 read, 0 poll reading(s)
+  · google articles BR: 4 read, 1 poll reading(s)
+  · google articles CL: 4 read, 3 poll reading(s)
+  · google articles: 29 read in 41s
+  + PE Ipsos ≈2026-12-04: 29.0/None [news]
+  · articles VE: 1 read, 0 poll reading(s)
+  · articles PE: 5 read, 4 poll reading(s)
+  · articles UY: 1 read, 1 poll reading(s)
+  · articles MX: 1 read, 0 poll reading(s)
+  · articles BR: 1 read, 1 poll reading(s)
+  · articles CL: skipped CEP 69.0% (far from recent median 29.0)
+  · articles CL: 2 read, 0 poll reading(s)
+  · articles: 9 articles read in 21s
   · MX Pollster not named (press) ≈2025-12-14: skipped press reading (approve 44.0 vs median 72.0 of 24 polls)
   · MX Pollster not named (press) ≈2026-02-22: skipped press reading (approve 56.0 vs median 69.2 of 37 polls)
   · CL Panel Ciudadano UDD ≈2026-03-11: skipped press reading (approve 78.0 vs median 40.0 of 71 polls)
   · CL Panel Ciudadano UDD ≈2026-03-12: skipped press reading (approve 59.0 vs median 40.0 of 73 polls)
   · BO Pollster not named (press) ≈2026-04-01: skipped press reading (approve 27.0 vs median 52.9 of 13 polls)
-  · BR AtlasIntel ≈2026-05-15: skipped press reading (approve 69.0 vs median 47.3 of 62 polls; disapprove 25.0 vs median 50.0 of 47 polls)
+  · BR AtlasIntel ≈2026-05-15: skipped press reading (approve 69.0 vs median 47.4 of 63 polls; disapprove 25.0 vs median 50.0 of 48 polls)
   · UY Pollster not named (press) ≈2026-05-30: skipped press reading (approve 48.0 vs median 26.0 of 17 polls)
   · UY Pollster not named (press) ≈2026-05-30: skipped press reading (approve 48.0 vs median 26.0 of 17 polls)
   · CL Pulso Ciudadano ≈2026-06-10: skipped press reading (approve 56.7 vs median 38.0 of 120 polls)
   · EC Pollster not named (press) ≈2026-06-28: skipped press reading (approve 27.0 vs median 41.0 of 11 polls)
+  · EC Pollster not named (press) ≈2026-06-29: skipped press reading (approve 27.0 vs median 41.0 of 11 polls)
   · UY Equipos Consultores ≈2026-07-11: skipped press reading (approve 53.0 vs median 27.0 of 19 polls)
   · CL Pulso Ciudadano ≈2026-07-15: skipped press reading (approve 56.6 vs median 36.5 of 104 polls)
   · EC Pollster not named (press) ≈2026-07-24: skipped press reading (approve 21.0 vs median 42.8 of 12 polls)
@@ -55,8 +68,9 @@ log:
   · PE Pollster not named (press) ≈2026-08-05: skipped press reading (approve 60.0 vs median 48.5 of 22 polls)
   · PE Pollster not named (press) ≈2026-08-05: skipped press reading (approve 60.0 vs median 48.5 of 22 polls)
   · CL Panel Ciudadano UDD ≈2026-08-07: skipped press reading (approve 63.0 vs median 35.0 of 96 polls)
-  + BR Futura ≈2026-08-07: 49.9/49.9 [news]
+  · UY Pollster not named (press) ≈2026-08-08: skipped press reading (approve 57.0 vs median 26.0 of 21 polls)
   · CL Criteria ≈2026-08-12: skipped press reading (approve 55.0 vs median 35.0 of 98 polls)
+  · CL Black White ≈2026-08-17: skipped press reading (approve 58.0 vs median 35.0 of 95 polls)
   · UY Factum ≈2026-08-27: skipped press reading (approve 55.0 vs median 26.0 of 20 polls)
   · BO Pollster not named (press) ≈2026-08-29: skipped press reading (approve 21.0 vs median 41.1 of 9 polls)
   · BO Ipsos Ciesmori ≈2026-08-30: skipped press reading (approve 21.0 vs median 41.1 of 9 polls)
@@ -68,17 +82,17 @@ log:
   · CO Pollster not named (press) ≈2026-09-26: skipped press reading (approve 72.4 vs median 50.6 of 14 polls)
   · CO Pollster not named (press) ≈2026-09-27: skipped press reading (approve 72.4 vs median 50.6 of 14 polls)
   · CL Cadem ≈2026-10-04: skipped press reading (approve 65.0 vs median 30.0 of 84 polls)
+  · CL Pollster not named (press) ≈2026-10-07: skipped press reading (approve 64.0 vs median 30.0 of 83 polls)
   · CL Cadem ≈2026-10-07: skipped press reading (approve 64.0 vs median 30.0 of 83 polls)
   · CL Criteria ≈2026-10-09: skipped press reading (approve 64.0 vs median 30.0 of 81 polls)
-  · PE AtlasIntel ≈2026-10-10: skipped press reading (approve 28.3 vs median 48.0 of 29 polls)
-  · PE Pollster not named (press) ≈2026-10-10: skipped press reading (approve 28.3 vs median 48.0 of 29 polls)
-  · PE AtlasIntel ≈2026-10-11: skipped press reading (approve 28.3 vs median 48.0 of 29 polls)
-  · PE AtlasIntel ≈2026-10-11: skipped press reading (approve 28.3 vs median 48.0 of 29 polls)
-  · PE Pollster not named (press) ≈2026-10-11: skipped press reading (approve 28.0 vs median 48.0 of 29 polls)
+  · PE AtlasIntel ≈2026-10-10: skipped press reading (approve 28.3 vs median 47.1 of 30 polls)
+  · PE Pollster not named (press) ≈2026-10-10: skipped press reading (approve 28.3 vs median 47.1 of 30 polls)
+  · PE AtlasIntel ≈2026-10-11: skipped press reading (approve 28.3 vs median 47.1 of 30 polls)
+  · PE AtlasIntel ≈2026-10-11: skipped press reading (approve 28.3 vs median 47.1 of 30 polls)
+  · PE Pollster not named (press) ≈2026-10-11: skipped press reading (approve 28.0 vs median 47.1 of 30 polls)
   · UY Cifra ≈2026-10-12: skipped press reading (approve 57.0 vs median 26.0 of 14 polls)
   · UY Cifra ≈2026-10-12: skipped press reading (approve 57.0 vs median 26.0 of 14 polls)
   · CL Criteria ≈2026-10-14: skipped press reading (approve 60.0 vs median 30.0 of 77 polls)
-  · CL Cadem ≈2026-10-15: skipped press reading (approve 60.0 vs median 30.0 of 76 polls)
   · CR Pollster not named (press) ≈2026-10-17: skipped press reading (approve 72.8 vs median 59.0 of 10 polls)
   · CL Criteria ≈2026-10-21: skipped press reading (approve 64.0 vs median 29.5 of 72 polls)
   · CL Criteria ≈2026-10-21: skipped press reading (approve 64.0 vs median 29.5 of 72 polls)
@@ -95,7 +109,6 @@ log:
   · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 29.0 of 64 polls)
   · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 29.0 of 64 polls)
   · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 29.0 of 64 polls)
-  · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 29.0 of 64 polls)
   · CL Criteria ≈2026-11-06: skipped press reading (approve 67.0 vs median 29.0 of 63 polls)
   + EC Pollster not named (press) ≈2026-11-06: 49.0/None [news]
   · CL Cadem ≈2026-11-11: skipped press reading (approve 69.0 vs median 29.0 of 61 polls)
@@ -104,12 +117,10 @@ log:
   · CL Pollster not named (press) ≈2026-11-12: skipped press reading (approve 18.0 vs median 29.0 of 61 polls)
   · CL Criteria ≈2026-11-13: skipped press reading (approve 72.0 vs median 28.6 of 60 polls)
   · CL Criteria ≈2026-11-18: skipped press reading (approve 68.0 vs median 28.6 of 60 polls)
-  · CL Criteria ≈2026-11-18: skipped press reading (approve 68.0 vs median 28.6 of 60 polls)
   · CL Cadem ≈2026-11-19: skipped press reading (approve 69.0 vs median 28.6 of 60 polls)
   · CL CEP ≈2026-11-27: skipped press reading (approve 69.0 vs median 28.0 of 52 polls)
   · CL CEP ≈2026-11-27: skipped press reading (approve 69.0 vs median 28.0 of 52 polls)
-  · CL Pollster not named (press) ≈2026-11-27: skipped press reading (approve 14.7 vs median 28.0 of 52 polls)
-  · CL CEP ≈2026-11-27: skipped press reading (approve 69.0 vs median 28.0 of 52 polls)
+  · CL Criteria ≈2026-12-02: skipped press reading (approve 74.0 vs median 28.0 of 51 polls)
   · CL Criteria ≈2026-12-04: skipped press reading (approve 70.0 vs median 28.0 of 50 polls)
   · UY Pollster not named (press) ≈2026-12-04: skipped press reading (approve 57.0 vs median 24.0 of 9 polls)
   · Google News queries failed: 0

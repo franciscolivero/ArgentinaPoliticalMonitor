@@ -2234,22 +2234,22 @@
     },
     {
      "date": "2026-09-10",
-     "firm": "IEP",
-     "approve": 37,
-     "disapprove": 49,
-     "approx": false,
-     "origin": "manual",
-     "source": "https://elnuevodiario.com.do/aprobacion-de-fujimori-cae-18-puntos-en-su-primer-mes/",
-     "n": null
-    },
-    {
-     "date": "2026-09-10",
      "firm": "Datum",
      "approve": 60.0,
      "disapprove": null,
      "approx": false,
      "origin": "news",
      "source": "https://www.lagaceta.com.ar/nota/1154625/mundo/aprobacion-keiko-fujimori-cayo-18-puntos-mes-52porciento-dice-gobierno-mas-lo-mismo.html"
+    },
+    {
+     "date": "2026-09-10",
+     "firm": "IEP",
+     "approve": 37,
+     "disapprove": 49,
+     "n": null,
+     "approx": false,
+     "source": "https://elnuevodiario.com.do/aprobacion-de-fujimori-cae-18-puntos-en-su-primer-mes/",
+     "origin": "manual"
     },
     {
      "date": "2026-09-11",
@@ -2434,6 +2434,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1h0eVdGMmJFMVFUTlVHZGtHRWstYXVfczEzMUl5V0hDWk1Ybm9oU25DbHJvOTFnWlRKS0xldW1yZXVQdVZwaFNaV0dPWUJSOEVpYXVQNkdTQXdGU0JFODY0SWVVbUM1bkVFQ0t0R0hxajRPeVlKZkVJT09IRVNrNGlzT2gzTDY2Z3VjSFNlejQ0NEY1QXloZGZhWllFWnM?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Ipsos",
+     "approve": 29.0,
+     "disapprove": 60.0,
+     "approx": false,
+     "origin": "news",
+     "source": "https://larepublica.pe/politica/2026/12/09/encuesta-ipsos-60-rechaza-la-gestion-de-keiko-fujimori-para-enfrentar-el-fenomeno-el-nino-hnews-374094"
     }
    ],
    "country": "Peru",
@@ -2458,7 +2467,9 @@
       "2026-11-04",
       "2026-11-11",
       "2026-11-18",
-      "2026-11-24"
+      "2026-11-25",
+      "2026-12-02",
+      "2026-12-04"
      ],
      "values": [
       54.3,
@@ -2473,11 +2484,13 @@
       43.2,
       42.3,
       41.8,
-      41.8,
+      41.6,
+      41.7,
       42.0,
-      42.5,
-      43.0,
-      43.6
+      42.2,
+      42.4,
+      42.4,
+      42.4
      ]
     },
     "disapprove": {
@@ -2497,7 +2510,9 @@
       "2026-10-30",
       "2026-11-06",
       "2026-11-13",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-27",
+      "2026-12-04"
      ],
      "values": [
       34.4,
@@ -2506,16 +2521,18 @@
       41.1,
       43.7,
       45.9,
-      47.7,
+      47.6,
       49.0,
       50.1,
       51.0,
-      51.6,
-      52.2,
-      52.6,
-      53.0,
-      53.3,
-      53.5
+      51.7,
+      52.3,
+      52.8,
+      53.2,
+      53.7,
+      54.1,
+      54.6,
+      55.1
      ]
     }
    }
@@ -10450,6 +10467,6 @@
    }
   }
  },
- "updated": "2026-12-08T22:21:11Z",
+ "updated": "2026-12-10T01:28:44Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
