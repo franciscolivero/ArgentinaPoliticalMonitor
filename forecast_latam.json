@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:02:18Z",
+ "updated": "2026-12-11T02:03:26Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180458,
-    0.18515121218838854
+    -6.491552207180453,
+    0.18515121218838843
    ]
   },
   "lambda": 0.03,
@@ -71,21 +71,6 @@
    "p": 0.513
   },
   {
-   "iso": "AR",
-   "country": "Argentina",
-   "president": "Javier Milei",
-   "approval": 37.6,
-   "approval_asof": "2026-12-09",
-   "next_election": "2027-10-24",
-   "date_precision": "exact",
-   "president_running": 1,
-   "years_to_election": 0.9,
-   "p_model": 0.475,
-   "model_logit_sd": 1.98,
-   "weight_model": 1.0,
-   "p": 0.475
-  },
-  {
    "iso": "DO",
    "country": "Dominican Republic",
    "president": "Luis Abinader",
@@ -99,6 +84,21 @@
    "model_logit_sd": 0.36,
    "weight_model": 0.92,
    "p": 0.461
+  },
+  {
+   "iso": "AR",
+   "country": "Argentina",
+   "president": "Javier Milei",
+   "approval": 37.2,
+   "approval_asof": "2026-12-11",
+   "next_election": "2027-10-24",
+   "date_precision": "exact",
+   "president_running": 1,
+   "years_to_election": 0.9,
+   "p_model": 0.458,
+   "model_logit_sd": 2.0,
+   "weight_model": 1.0,
+   "p": 0.458
   },
   {
    "iso": "CO",
