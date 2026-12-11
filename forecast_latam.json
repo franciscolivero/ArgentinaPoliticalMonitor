@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:31:54Z",
+ "updated": "2026-12-11T04:32:12Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -119,31 +119,31 @@
    "iso": "BR",
    "country": "Brazil",
    "president": "Luiz Inácio Lula da Silva",
-   "approval": 48.5,
-   "approval_asof": "2026-11-27",
+   "approval": 47.3,
+   "approval_asof": "2026-12-06",
    "next_election": "2030-10-06",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.8,
-   "p_model": 0.409,
+   "p_model": 0.392,
    "model_logit_sd": 0.32,
    "weight_model": 0.47,
-   "p": 0.43
+   "p": 0.422
   },
   {
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 42.4,
-   "approval_asof": "2026-12-04",
+   "approval": 43.3,
+   "approval_asof": "2026-12-05",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.328,
+   "p_model": 0.339,
    "model_logit_sd": 0.32,
    "weight_model": 0.37,
-   "p": 0.404
+   "p": 0.408
   },
   {
    "iso": "EC",
