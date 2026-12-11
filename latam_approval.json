@@ -2443,6 +2443,24 @@
      "approx": false,
      "origin": "news",
      "source": "https://larepublica.pe/politica/2026/12/09/encuesta-ipsos-60-rechaza-la-gestion-de-keiko-fujimori-para-enfrentar-el-fenomeno-el-nino-hnews-374094"
+    },
+    {
+     "date": "2026-12-05",
+     "firm": "Ipsos",
+     "approve": 33.0,
+     "disapprove": 56.0,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.facebook.com/Exitosanoticias/videos/exitosaper%C3%BA-la-%C3%BAltima-encuesta-de-ipsos-revela-que-el-56-desaprueba-la-gesti%C3%B3n-d/1697107552000891/"
+    },
+    {
+     "date": "2026-12-05",
+     "firm": "Ipsos",
+     "approve": 56.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://noticiassin.com/mundo/america/2026/12/10/desaprobacion-a-keiko-fujimori-sube-a-56-y-baja-su-apoyo-2186333/?amp=1"
     }
    ],
    "country": "Peru",
@@ -2469,7 +2487,7 @@
       "2026-11-18",
       "2026-11-25",
       "2026-12-02",
-      "2026-12-04"
+      "2026-12-05"
      ],
      "values": [
       54.3,
@@ -2479,18 +2497,18 @@
       49.3,
       48.0,
       46.8,
-      45.5,
+      45.6,
       44.3,
       43.2,
       42.3,
       41.8,
-      41.6,
       41.7,
-      42.0,
+      41.9,
       42.2,
-      42.4,
-      42.4,
-      42.4
+      42.6,
+      42.9,
+      43.2,
+      43.3
      ]
     },
     "disapprove": {
@@ -2512,27 +2530,29 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       34.4,
       36.2,
       38.5,
       41.1,
-      43.7,
+      43.6,
       45.9,
       47.6,
       49.0,
       50.1,
       51.0,
       51.7,
-      52.3,
+      52.2,
       52.8,
       53.2,
       53.7,
       54.1,
-      54.6,
-      55.1
+      54.5,
+      54.9,
+      55.0
      ]
     }
    }
@@ -8287,6 +8307,24 @@
      "approx": true,
      "origin": "news",
      "source": "https://www.correiobraziliense.com.br/politica/2026/12/7547852-lula-e-desaprovado-por-492-e-aprovado-por-48-diz-atlas-bloomberg.html"
+    },
+    {
+     "date": "2026-12-06",
+     "firm": "Ipsos",
+     "approve": 51.0,
+     "disapprove": 44.0,
+     "approx": true,
+     "origin": "news",
+     "source": "https://veronoticias.com/politica/lula-tem-51-de-aprovacao-e-44-de-desaprovacao-diz-ipsos-ipec/"
+    },
+    {
+     "date": "2026-12-06",
+     "firm": "Ipsos",
+     "approve": 38.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDl6eHd2VXZzcDFoRERCSHRUX1hScno1NTFlYUxMVG93a2xQMXJiLW50WVZYLURrakF5aE9IZ1lNb2hpNWxJV0UyUzFtNGJZSHlVaUZOQTJZX21sR1B3dVdwRjhSaHkwWV9EYjJmUW1SZXZRTVZqOUQ4bGxSSnVfc1AtMEUtb1BuS3JfMWRaSUJHbU1wUVc4T2FSZGJvSVpMV3ZNQ3Q3REM2ZFRVZGc?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Brazil",
@@ -8352,7 +8390,9 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-04",
+      "2026-12-06"
      ],
      "values": [
       45.9,
@@ -8409,10 +8449,12 @@
       45.4,
       45.9,
       46.5,
-      47.2,
-      47.7,
-      48.2,
-      48.5
+      47.0,
+      47.4,
+      47.6,
+      47.5,
+      47.4,
+      47.3
      ]
     },
     "disapprove": {
@@ -8474,7 +8516,9 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-04",
+      "2026-12-06"
      ],
      "values": [
       49.0,
@@ -8528,13 +8572,15 @@
       49.4,
       49.5,
       49.4,
-      49.2,
-      48.9,
-      48.6,
-      48.2,
+      49.1,
+      48.8,
+      48.4,
       47.9,
-      47.6,
-      47.4
+      47.4,
+      46.9,
+      46.4,
+      46.0,
+      45.9
      ]
     }
    }
@@ -10467,6 +10513,6 @@
    }
   }
  },
- "updated": "2026-12-10T01:28:44Z",
+ "updated": "2026-12-11T04:23:07Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
