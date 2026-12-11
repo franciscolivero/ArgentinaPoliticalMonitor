@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:36:11Z",
+ "updated": "2026-12-11T01:37:34Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -64,7 +64,7 @@
    "next_election": "2030-02-03",
    "date_precision": "approx",
    "president_running": 0,
-   "years_to_election": 3.2,
+   "years_to_election": 3.1,
    "p_model": 0.556,
    "model_logit_sd": 0.46,
    "weight_model": 0.6,
@@ -233,7 +233,7 @@
    "p_model": 0.158,
    "model_logit_sd": 0.6,
    "weight_model": 0.64,
-   "p": 0.264
+   "p": 0.263
   },
   {
    "iso": "GT",
