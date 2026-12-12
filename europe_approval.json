@@ -6186,6 +6186,15 @@
      "approx": true,
      "source": "https://lasintesi.online/conte-fa-tremare-meloni-nei-sondaggi-al-358-tra-i-leader-mentre-la-manovra-viene-bocciata-dal-684/",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Termometro Politico",
+     "approve": 39.3,
+     "disapprove": 60.2,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
     }
    ],
    "country": "Italy",
@@ -6300,7 +6309,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
      ],
      "values": [
       39.8,
@@ -6406,9 +6416,10 @@
       37.1,
       37.2,
       37.3,
-      37.3,
+      37.4,
       37.5,
-      37.6
+      37.7,
+      37.8
      ]
     },
     "disapprove": {
@@ -6519,7 +6530,7 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-11"
      ],
      "values": [
       53.9,
@@ -6628,7 +6639,7 @@
       60.6,
       60.6,
       60.5,
-      60.5
+      60.4
      ]
     }
    }
@@ -9471,6 +9482,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Aximage",
+     "approve": 30.0,
+     "disapprove": 65.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
     }
    ],
    "country": "Portugal",
@@ -9553,7 +9573,7 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-08"
      ],
      "values": [
       26.5,
@@ -9617,19 +9637,19 @@
       27.1,
       26.6,
       26.3,
-      26.0,
-      25.7,
-      25.2,
-      24.6,
+      26.1,
+      25.8,
+      25.3,
+      24.7,
       23.9,
       23.2,
-      22.6,
-      22.2,
-      22.0,
-      22.0,
-      22.1,
+      22.7,
+      22.4,
+      22.3,
       22.5,
-      22.7
+      22.9,
+      23.6,
+      24.0
      ]
     },
     "disapprove": {
@@ -9707,7 +9727,7 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-08"
      ],
      "values": [
       41.2,
@@ -9768,21 +9788,21 @@
       48.8,
       51.1,
       54.3,
-      57.2,
+      57.1,
       59.0,
       60.0,
-      60.7,
-      61.2,
-      61.8,
-      62.4,
-      62.7,
-      62.6,
-      62.1,
-      61.4,
-      60.5,
-      59.6,
-      58.8,
-      58.1,
+      60.6,
+      61.1,
+      61.5,
+      61.9,
+      62.0,
+      61.7,
+      61.1,
+      60.3,
+      59.4,
+      58.7,
+      58.2,
+      57.9,
       57.9
      ]
     }
@@ -9946,6 +9966,6 @@
    }
   }
  },
- "updated": "2026-12-11T04:43:53Z",
+ "updated": "2026-12-12T04:30:53Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
