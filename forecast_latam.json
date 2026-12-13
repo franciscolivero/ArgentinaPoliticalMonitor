@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:05:45Z",
+ "updated": "2026-12-13T03:03:55Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180458,
-    0.18515121218838854
+    -6.491552207180453,
+    0.18515121218838843
    ]
   },
   "lambda": 0.03,
@@ -119,16 +119,16 @@
    "iso": "BR",
    "country": "Brazil",
    "president": "Luiz Inácio Lula da Silva",
-   "approval": 48.2,
+   "approval": 48.0,
    "approval_asof": "2026-12-07",
    "next_election": "2030-10-06",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.8,
-   "p_model": 0.405,
+   "p_model": 0.402,
    "model_logit_sd": 0.32,
    "weight_model": 0.47,
-   "p": 0.428
+   "p": 0.427
   },
   {
    "iso": "PE",
@@ -224,7 +224,7 @@
    "iso": "CL",
    "country": "Chile",
    "president": "José Antonio Kast",
-   "approval": 21.2,
+   "approval": 21.3,
    "approval_asof": "2026-12-11",
    "next_election": "2029-11-18",
    "date_precision": "approx",
