@@ -1,10 +1,10 @@
-run 2026-12-12 04:30 UTC · 2 new poll(s)
+run 2026-12-13 03:16 UTC · 4 new poll(s)
 
-GB United Kingdom   98 polls  manual 4, wikipedia 94
+GB United Kingdom  101 polls  manual 4, wikipedia 97
 FR France          199 polls  manual 14, news 8, wikipedia 177
 DE Germany          57 polls  manual 27, news 29, pollster 1
 IT Italy           176 polls  manual 14, news 8, wikipedia 154
-ES Spain            79 polls  manual 14, news 4, wikipedia 61
+ES Spain            80 polls  manual 14, news 4, wikipedia 62
 PL Poland           51 polls  manual 1, news 2, wikipedia 48
 PT Portugal         46 polls  news 1, wikipedia 45
 NO Norway            1 polls  manual 1
@@ -14,39 +14,35 @@ CH Switzerland       1 polls  manual 1
 HR Croatia           1 polls  manual 1
 
 log:
-  · GB Wikipedia Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election: 166 rows
+  · GB Wikipedia Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election: 169 rows
+  + GB Opinium ≈2026-12-11: 35.0/39.0 [wikipedia]
+  + GB Freshwater Strategy ≈2026-12-06: 43.0/36.0 [wikipedia]
+  + GB Prolific ≈2026-12-02: 45.0/46.0 [wikipedia]
   · FR Wikipedia Opinion_polling_on_the_Emmanuel_Macron_presidency: 673 rows
   · IT Wikipedia Opinion_polling_for_the_next_Italian_general_election: 155 rows
-  + IT Termometro Politico ≈2026-12-11: 39.3/60.2 [wikipedia]
-  · ES Wikipedia Leadership_opinion_polling_for_the_2026_Spanish_general_election: 78 rows
+  · ES Wikipedia Leadership_opinion_polling_for_the_2026_Spanish_general_election: 79 rows
+  + ES AtlasIntel ≈2026-11-23: 37.8/54.4 [wikipedia]
   · PL Wikipedia Opinion_polling_on_the_incumbent_Tusk_government: 48 rows
   · PT Wikipedia Opinion_polling_for_the_next_Portuguese_legislative_election: 45 rows
-  + PT Aximage ≈2026-12-08: 30.0/65.0 [wikipedia]
   · DeutschlandTrend: 3 new readings
-  · backfill Google News DE: 401 new headlines since 2025-05-06
-  · backfill Google News NO: 71 new headlines since 2024-12-12
-  · backfill Google News FI: 19 new headlines since 2024-12-12
+  · backfill Google News DE: 397 new headlines since 2025-05-06
+  · backfill Google News NO: 73 new headlines since 2024-12-13
+  · backfill Google News FI: 21 new headlines since 2024-12-13
   · backfill Google News IS: 1 new headlines since 2024-12-21
-  · backfill Google News CH: 24 new headlines since 2026-01-01
-  · backfill Google News HR: 0 new headlines since 2024-12-12
-  · Google News: 3780 unique articles read
+  · backfill Google News CH: 21 new headlines since 2026-01-01
+  · backfill Google News HR: 0 new headlines since 2024-12-13
+  · Google News: 3759 unique articles read
   · DE Pollster not named (press) ≈2025-11-24: skipped press reading (disapprove 55.0 vs median 69.0 of 8 polls)
   · DE Pollster not named (press) ≈2026-06-03: skipped press reading (disapprove 21.0 vs median 79.5 of 22 polls)
   · DE Pollster not named (press) ≈2026-08-31: skipped press reading (disapprove 56.0 vs median 83.0 of 19 polls)
   · FR Pollster not named (press) ≈2026-10-07: skipped press reading (disapprove 15.0 vs median 82.0 of 7 polls)
-  · FR Pollster not named (press) ≈2026-10-07: skipped press reading (approve 54.0 vs median 15.0 of 9 polls)
   · IT Pollster not named (press) ≈2026-10-17: skipped press reading (approve 49.0 vs median 36.5 of 47 polls)
   · FR Pollster not named (press) ≈2026-11-02: skipped press reading (disapprove 13.0 vs median 82.0 of 6 polls)
   · IT Pollster not named (press) ≈2026-12-04: skipped press reading (approve 53.0 vs median 37.0 of 36 polls)
   · IT Pollster not named (press) ≈2026-12-05: skipped press reading (disapprove 35.8 vs median 60.6 of 34 polls)
-  · articles NO: 1 read, 0 poll reading(s)
-  · articles FI: 1 read, 0 poll reading(s)
-  · articles PT: 1 read, 0 poll reading(s)
-  · articles PL: 3 read, 0 poll reading(s)
-  · articles DE: 2 read, 0 poll reading(s)
+  · articles PL: 2 read, 0 poll reading(s)
   · articles ES: 5 read, 0 poll reading(s)
-  · articles GB: 5 read, 0 poll reading(s)
-  · articles IT: 0 read, 0 poll reading(s)
-  · articles FR: 5 read, 1 poll reading(s)
-  · articles: 23 read in 70s
-  · FR Elabe ≈2026-11-02: skipped press reading (disapprove 13.0 vs median 82.0 of 6 polls)
+  · articles GB: 5 read, 1 poll reading(s)
+  · articles FR: 5 read, 0 poll reading(s)
+  · articles: 17 read in 24s
+  · GB Ipsos ≈2026-12-08: skipped press reading (disapprove 52.0 vs median 33.0 of 62 polls)
