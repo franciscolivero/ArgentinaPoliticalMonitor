@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:45:49Z",
+ "updated": "2026-12-14T02:33:29Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -134,16 +134,16 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 43.3,
-   "approval_asof": "2026-12-05",
+   "approval": 42.9,
+   "approval_asof": "2026-12-08",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.339,
+   "p_model": 0.334,
    "model_logit_sd": 0.32,
    "weight_model": 0.38,
-   "p": 0.408
+   "p": 0.406
   },
   {
    "iso": "EC",
@@ -224,16 +224,16 @@
    "iso": "CL",
    "country": "Chile",
    "president": "José Antonio Kast",
-   "approval": 21.3,
+   "approval": 22.3,
    "approval_asof": "2026-12-11",
    "next_election": "2029-11-18",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.137,
-   "model_logit_sd": 0.67,
+   "p_model": 0.143,
+   "model_logit_sd": 0.65,
    "weight_model": 0.64,
-   "p": 0.25
+   "p": 0.254
   },
   {
    "iso": "GT",
