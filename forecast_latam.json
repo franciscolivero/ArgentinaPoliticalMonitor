@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:52:05Z",
+ "updated": "2026-12-14T00:11:23Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180458,
-    0.18515121218838854
+    -6.491552207180453,
+    0.18515121218838843
    ]
   },
   "lambda": 0.03,
@@ -169,7 +169,7 @@
    "next_election": "2029-11-25",
    "date_precision": "approx",
    "president_running": 0,
-   "years_to_election": 3.0,
+   "years_to_election": 2.9,
    "p_model": 0.368,
    "model_logit_sd": 0.32,
    "weight_model": 0.63,
@@ -203,7 +203,7 @@
    "p_model": 0.245,
    "model_logit_sd": 0.4,
    "weight_model": 0.74,
-   "p": 0.299
+   "p": 0.298
   },
   {
    "iso": "UY",
