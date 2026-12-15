@@ -853,6 +853,15 @@
     },
     {
      "date": "2026-07-08",
+     "firm": "Black & White",
+     "approve": 28.0,
+     "disapprove": 57.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-07-08",
      "firm": "CB Consultora (imagen positiva)",
      "approve": 44.6,
      "disapprove": 52.8,
@@ -860,15 +869,6 @@
      "approx": false,
      "source": "CB Global Data, Ranking de Presidentes de Latinoamérica, Julio 2026 (cifras publicadas por Bloomberg Línea / La República)",
      "origin": "manual"
-    },
-    {
-     "date": "2026-07-08",
-     "firm": "Black & White",
-     "approve": 28.0,
-     "disapprove": 57.0,
-     "approx": false,
-     "origin": "wikipedia",
-     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     },
     {
      "date": "2026-07-09",
@@ -1088,6 +1088,15 @@
     },
     {
      "date": "2026-08-12",
+     "firm": "Black & White",
+     "approve": 33.0,
+     "disapprove": 56.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-08-12",
      "firm": "CB Consultora (imagen positiva)",
      "approve": 47.7,
      "disapprove": null,
@@ -1095,15 +1104,6 @@
      "approx": true,
      "source": "CB Global Data, Ranking de Presidentes de Latinoamérica, Agosto 2026 (cifras publicadas por Bloomberg Línea / La República)",
      "origin": "manual"
-    },
-    {
-     "date": "2026-08-12",
-     "firm": "Black & White",
-     "approve": 33.0,
-     "disapprove": 56.0,
-     "approx": false,
-     "origin": "wikipedia",
-     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     },
     {
      "date": "2026-08-14",
@@ -1369,21 +1369,21 @@
     },
     {
      "date": "2026-09-30",
-     "firm": "Mitofsky (ranking)",
-     "approve": 36,
-     "disapprove": null,
-     "approx": true,
-     "source": "https://www.poresto.com/mexico/2026/10/5/claudia-sheinbaum-alcanza-72-de-aprobacion-y-supera-a-trump-lula-y-milei-en-medicion-de-mitofsky.html",
-     "origin": "manual"
-    },
-    {
-     "date": "2026-09-30",
      "firm": "Black & White",
      "approve": 28.0,
      "disapprove": 62.0,
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-09-30",
+     "firm": "Mitofsky (ranking)",
+     "approve": 36,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://www.poresto.com/mexico/2026/10/5/claudia-sheinbaum-alcanza-72-de-aprobacion-y-supera-a-trump-lula-y-milei-en-medicion-de-mitofsky.html",
+     "origin": "manual"
     },
     {
      "date": "2026-10-02",
@@ -9386,7 +9386,7 @@
      "date": "2026-10-24",
      "firm": "Factum",
      "approve": 22.0,
-     "disapprove": null,
+     "disapprove": 52.0,
      "approx": true,
      "origin": "news",
      "source": "https://www.cronista.com/uruguay/politica-uy/la-desaprobacion-de-orsi-es-de-52/"
@@ -9427,6 +9427,24 @@
      "approx": false,
      "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
      "origin": "manual"
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Factum",
+     "approve": 26.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://www.uypress.net/Politica/Segun-Factum-Orsi-se-estabiliza-pero-no-se-recupera--52-de-desaprobacion-y-26-de-aprobacion-uc158623"
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Factum",
+     "approve": 21.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
     }
    ],
    "country": "Uruguay",
@@ -9520,7 +9538,11 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-09"
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-09"
      ],
      "values": [
       39.0,
@@ -9604,11 +9626,15 @@
       27.3,
       26.8,
       26.4,
-      26.1,
-      25.9,
-      25.9,
       26.0,
-      26.0
+      25.9,
+      25.8,
+      25.8,
+      25.8,
+      25.8,
+      25.7,
+      25.4,
+      25.3
      ]
     },
     "disapprove": {
@@ -9775,17 +9801,17 @@
       55.9,
       55.7,
       55.6,
+      55.5,
       55.4,
       55.4,
+      55.5,
       55.4,
-      55.4,
-      55.4,
-      55.1,
-      54.8,
+      55.2,
+      54.9,
       54.5,
       54.2,
       53.9,
-      53.8,
+      53.7,
       53.7
      ]
     }
@@ -10940,6 +10966,6 @@
    }
   }
  },
- "updated": "2026-12-14T02:28:45Z",
+ "updated": "2026-12-15T08:36:02Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
