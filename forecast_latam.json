@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:30:30Z",
+ "updated": "2026-12-15T08:48:31Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180453,
-    0.18515121218838843
+    -6.491552207180458,
+    0.18515121218838854
    ]
   },
   "lambda": 0.03,
@@ -209,16 +209,16 @@
    "iso": "UY",
    "country": "Uruguay",
    "president": "Yamandú Orsi",
-   "approval": 26.0,
-   "approval_asof": "2026-11-09",
+   "approval": 25.3,
+   "approval_asof": "2026-12-09",
    "next_election": "2029-10-28",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.167,
-   "model_logit_sd": 0.57,
+   "p_model": 0.162,
+   "model_logit_sd": 0.59,
    "weight_model": 0.65,
-   "p": 0.266
+   "p": 0.263
   },
   {
    "iso": "CL",
