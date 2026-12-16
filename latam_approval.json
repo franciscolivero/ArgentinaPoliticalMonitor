@@ -2852,6 +2852,24 @@
      "approx": true,
      "origin": "news",
      "source": "https://www.expreso.com.pe/politica/keiko-fujimori-cierra-el-2026-con-37-de-aprobacion-y-55-de-rechazo-segun-datum-aprobacion-2026-datum-internacional-noticia/1339483/"
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "AtlasIntel",
+     "approve": 40.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.facebook.com/Exitosanoticias/videos/hablemosclaro-la-aprobaci%C3%B3n-de-la-presidenta-keiko-fujimori-lleg%C3%B3-al-40-en-dicie/1224913216633715/"
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "AtlasIntel",
+     "approve": 28.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.bloomberglinea.com/latinoamerica/peru/keiko-fujimori-recupera-aprobacion-en-peru-ante-mejores-expectativas-economicas-pese-a-inflacion-y-el-nino/"
     }
    ],
    "country": "Peru",
@@ -2878,7 +2896,8 @@
       "2026-11-18",
       "2026-11-25",
       "2026-12-02",
-      "2026-12-08"
+      "2026-12-09",
+      "2026-12-11"
      ],
      "values": [
       54.3,
@@ -2892,14 +2911,15 @@
       44.3,
       43.1,
       42.1,
-      41.4,
-      41.1,
-      41.2,
-      41.5,
-      41.8,
-      42.2,
-      42.6,
-      42.9
+      41.3,
+      41.0,
+      40.9,
+      40.9,
+      41.0,
+      40.9,
+      40.6,
+      40.2,
+      40.0
      ]
     },
     "disapprove": {
@@ -3080,6 +3100,15 @@
      "approx": false,
      "origin": "news",
      "source": "https://www.infobae.com/colombia/2026/12/03/aprobacion-del-presidente-abelardo-de-la-espriella-esta-cerca-al-50-segun-la-encuesta-de-atlasintel-sin-embargo-la-mayoria-piensa-que-la-situacion-economica-del-pais-es-mala/"
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "AtlasIntel",
+     "approve": 49.7,
+     "disapprove": 42.6,
+     "approx": false,
+     "origin": "news",
+     "source": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-es-uno-de-los-10-presidentes-mas-populares-de-latinoamerica-segun-encuesta-internacional/"
     }
    ],
    "country": "Colombia",
@@ -3104,7 +3133,9 @@
       "2026-11-11",
       "2026-11-18",
       "2026-11-25",
-      "2026-11-29"
+      "2026-12-02",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "values": [
       51.3,
@@ -3123,7 +3154,9 @@
       48.7,
       48.7,
       48.8,
-      48.8
+      49.0,
+      49.1,
+      49.2
      ]
     },
     "disapprove": {
@@ -3141,7 +3174,12 @@
       "2026-10-21",
       "2026-10-28",
       "2026-11-04",
-      "2026-11-09"
+      "2026-11-11",
+      "2026-11-18",
+      "2026-11-25",
+      "2026-12-02",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "values": [
       42.7,
@@ -3153,11 +3191,16 @@
       44.5,
       45.1,
       45.7,
-      46.4,
-      47.0,
+      46.3,
+      46.9,
+      47.3,
       47.5,
-      48.0,
-      48.2
+      47.5,
+      47.2,
+      46.7,
+      46.0,
+      45.2,
+      45.1
      ]
     }
    }
@@ -4323,6 +4366,15 @@
     },
     {
      "date": "2026-10-08",
+     "firm": "CB Consultora",
+     "approve": 68.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://grupoanimal.mx/politica/sheinbaum-70-aprobacion-7-2-calificacion-desempeno-octubre-encuesta"
+    },
+    {
+     "date": "2026-10-08",
      "firm": "CB Consultora (imagen positiva)",
      "approve": 69.3,
      "disapprove": null,
@@ -4330,15 +4382,6 @@
      "approx": false,
      "source": "CB Global Data, Ranking de Presidentes de Latinoamérica, Octubre 2026 (cifras publicadas por Bloomberg Línea / La República)",
      "origin": "manual"
-    },
-    {
-     "date": "2026-10-08",
-     "firm": "CB Consultora",
-     "approve": 68.0,
-     "disapprove": null,
-     "approx": false,
-     "origin": "news",
-     "source": "https://grupoanimal.mx/politica/sheinbaum-70-aprobacion-7-2-calificacion-desempeno-octubre-encuesta"
     },
     {
      "date": "2026-10-20",
@@ -4448,6 +4491,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Sheinbaum_presidency"
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "AtlasIntel",
+     "approve": 68.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://quierotv.mx/2026/12/16/sheinbaum-aprobacion-llega-a-68-tras-anuncio-de-aumento-al-salario-minimo"
     }
    ],
    "country": "Mexico",
@@ -4555,7 +4607,10 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-27"
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-14"
      ],
      "values": [
       80.3,
@@ -4653,11 +4708,14 @@
       67.6,
       67.3,
       67.0,
+      66.9,
       66.8,
       66.8,
-      66.8,
-      66.8,
-      66.9
+      66.9,
+      67.0,
+      67.2,
+      67.3,
+      67.3
      ]
     },
     "disapprove": {
@@ -8761,6 +8819,42 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZGFkLVdTV3Z1VW9hTnNaLVNGVVFTamFEbGhiZU9vV1ZHTG4yLTFfWXhZRGxKaFVYZ2ZYWGQtNW5fX21mRHYwTWlvMWF2OFl2YmZPUDhuWW9RcmZjNEhrN1RkOHRkaWJOcks2TkdxZzlabTZPUkFtbzE2Y2JzcmoxYjZEZW9zUTdBNmFOckhGWEc4R1RTZWw5RUloaGxzTXRfWWhjTUQtc2FlMUlaWmlySA?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "AtlasIntel",
+     "approve": 48.0,
+     "disapprove": 49.2,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.cartacapital.com.br/politica/a-aprovacao-e-a-avaliacao-de-lula-segundo-a-nova-pesquisa-atlas/"
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "PoderData",
+     "approve": 43.0,
+     "disapprove": 50.0,
+     "approx": true,
+     "origin": "news",
+     "source": "https://rco.com.br/noticias/politica/pesquisa-aponta-desaprovacao-de-50-ao-governo-lula-no-fim-de-2026"
+    },
+    {
+     "date": "2026-12-12",
+     "firm": "AtlasIntel",
+     "approve": 50.5,
+     "disapprove": 50.5,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2RFMkNRUXhxWlpfLTg3X3VQNm82RnB6LXVkanhMeHVMVnFsNEJyTjd6ekVqLUYtZ3FJZHdQR25CaUwzT3VIN2x1TjFMMU5SVTRfazRSUkx4dVhfZGN2cjE3dXBxb1FTMXlpX1lxNzlyd3VHRVBRb2tLLU1aeGRXMENtVE1yN2xmdVJSbTc0VTJuMVlWbFkxN2ZwZFZpbWE2YmxPbXNIS2ZQY1g5UGxTM3IyYzI?oc=5",
+     "origin": "news"
+    },
+    {
+     "date": "2026-12-12",
+     "firm": "PoderData",
+     "approve": 50.0,
+     "disapprove": 50.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUkhhZzhqZ2FNV3A2dVJfdGNTY1dyUkVHdmxzQnZ2ZEV4bEMzTTc0ZjFPelp4SmhWbVVOWlJoT3hkY1UzMnc0Q01jWXJfRXB1SGdpcTNIOExvYW1Oamc1aWpKV3ZLOXhiMGtTR3JpdkRLQTVTNE5DdVlEeldzUkVLOGdUczA?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Brazil",
@@ -8828,7 +8922,8 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-11",
+      "2026-12-12"
      ],
      "values": [
       45.9,
@@ -8887,10 +8982,11 @@
       46.6,
       47.2,
       47.6,
+      47.8,
       47.9,
-      48.0,
-      48.0,
-      48.0
+      47.9,
+      47.9,
+      47.8
      ]
     },
     "disapprove": {
@@ -8954,7 +9050,8 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-06"
+      "2026-12-11",
+      "2026-12-12"
      ],
      "values": [
       49.0,
@@ -9010,13 +9107,14 @@
       49.4,
       49.1,
       48.8,
-      48.4,
-      47.9,
+      48.5,
+      48.1,
+      47.7,
+      47.5,
       47.4,
-      46.9,
-      46.4,
-      46.0,
-      45.9
+      47.4,
+      47.5,
+      47.5
      ]
     }
    }
@@ -10983,6 +11081,6 @@
    }
   }
  },
- "updated": "2026-12-16T05:02:51Z",
+ "updated": "2026-12-16T20:16:44Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
