@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:48:31Z",
+ "updated": "2026-12-16T02:17:30Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -53,7 +53,7 @@
    "p_model": 0.656,
    "model_logit_sd": 0.62,
    "weight_model": 0.54,
-   "p": 0.56
+   "p": 0.561
   },
   {
    "iso": "CR",
@@ -113,7 +113,7 @@
    "p_model": 0.413,
    "model_logit_sd": 0.33,
    "weight_model": 0.54,
-   "p": 0.43
+   "p": 0.429
   },
   {
    "iso": "BR",
@@ -173,7 +173,7 @@
    "p_model": 0.368,
    "model_logit_sd": 0.32,
    "weight_model": 0.64,
-   "p": 0.398
+   "p": 0.397
   },
   {
    "iso": "BO",
