@@ -4334,6 +4334,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzhvQzh3bmlNNEhhc3lSc2ZRcDVEY3JaQkcyeU05WkNEbC1aVndHZlJJU0NWS2VoUTZqcUhIcXNsY1RhdmdCZWxTZGlJUjZ4UnFLZjZ1eGZ1cWRudmRXZ2ZmQklZZWtjd2RTc2FEVi1KenRSa2FsQ2xid2toU2s0LXZad0QyNlpmM1hGYTlLQjdWLWVvb0I5YlNad1dpZU1JVThNcDdsN3FMbUhB?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-12",
+     "firm": "Pollster not named (press)",
+     "approve": 11.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tZWVwRjJrb3ZlNWZzaDNaMWdoTElCTTVNX20wUGRpNWpfQ1JkdExrM2RBUmtHbmVCUGZXVTRpak82Q01EUWJEbEo3NnJCUTRBeU1Rb2Z4UDNvS0dQbDNnU3ZOVE0zdlZL?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Germany",
@@ -4420,7 +4429,11 @@
       "2026-10-30",
       "2026-11-06",
       "2026-11-13",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-27",
+      "2026-12-04",
+      "2026-12-11",
+      "2026-12-12"
      ],
      "values": [
       43.6,
@@ -4496,11 +4509,15 @@
       13.0,
       12.7,
       12.6,
-      12.6,
       12.7,
       12.8,
       12.8,
-      12.8
+      12.9,
+      12.9,
+      12.8,
+      12.7,
+      12.6,
+      12.5
      ]
     },
     "disapprove": {
@@ -10060,6 +10077,6 @@
    }
   }
  },
- "updated": "2026-12-16T05:13:28Z",
+ "updated": "2026-12-16T20:25:48Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
