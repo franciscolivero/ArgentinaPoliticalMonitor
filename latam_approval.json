@@ -4332,6 +4332,15 @@
      "origin": "manual"
     },
     {
+     "date": "2026-10-08",
+     "firm": "CB Consultora",
+     "approve": 68.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://grupoanimal.mx/politica/sheinbaum-70-aprobacion-7-2-calificacion-desempeno-octubre-encuesta"
+    },
+    {
      "date": "2026-10-20",
      "firm": "El Financiero",
      "approve": 69.0,
@@ -4633,20 +4642,20 @@
       60.9,
       61.5,
       62.4,
-      63.6,
-      64.9,
+      63.7,
+      65.0,
       66.1,
       67.0,
       67.6,
       67.9,
       68.0,
-      67.8,
+      67.9,
       67.6,
-      67.2,
+      67.3,
       67.0,
       66.8,
-      66.7,
-      66.7,
+      66.8,
+      66.8,
       66.8,
       66.9
      ]
@@ -9432,7 +9441,7 @@
      "date": "2026-12-07",
      "firm": "Factum",
      "approve": 26.0,
-     "disapprove": null,
+     "disapprove": 52.0,
      "approx": false,
      "origin": "news",
      "source": "https://www.uypress.net/Politica/Segun-Factum-Orsi-se-estabiliza-pero-no-se-recupera--52-de-desaprobacion-y-26-de-aprobacion-uc158623"
@@ -9724,7 +9733,11 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-09"
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-07"
      ],
      "values": [
       15.9,
@@ -9809,10 +9822,14 @@
       55.2,
       54.9,
       54.5,
-      54.2,
-      53.9,
-      53.7,
-      53.7
+      54.1,
+      53.8,
+      53.6,
+      53.4,
+      53.2,
+      53.1,
+      52.9,
+      52.9
      ]
     }
    }
@@ -10966,6 +10983,6 @@
    }
   }
  },
- "updated": "2026-12-15T08:36:02Z",
+ "updated": "2026-12-16T05:02:51Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
