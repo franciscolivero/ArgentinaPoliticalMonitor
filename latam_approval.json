@@ -2691,6 +2691,15 @@
      "source": "https://www.cronicaviva.com.pe/crece-desaprobacion-de-keiko-galarreta-y-todo-el-gabinete/"
     },
     {
+     "date": "2026-10-29",
+     "firm": "CPI",
+     "approve": 59.2,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://hbanoticias.pe/encuesta-cpi-keiko-fujimori-registra-316-de-aprobacion-y-592-de-desaprobacion/"
+    },
+    {
      "date": "2026-10-30",
      "firm": "Ipsos",
      "approve": 40.0,
@@ -2913,22 +2922,22 @@
       53.3,
       52.0,
       50.7,
-      49.3,
-      48.0,
-      46.8,
-      45.5,
-      44.3,
-      43.1,
-      42.0,
-      41.3,
-      40.8,
-      40.6,
-      40.4,
-      40.1,
-      39.6,
+      49.4,
+      48.1,
+      47.0,
+      46.0,
+      45.2,
+      44.6,
+      44.2,
+      43.9,
+      43.7,
+      43.3,
+      42.8,
+      42.1,
+      41.1,
+      40.0,
       38.9,
-      38.2,
-      37.9
+      38.4
      ]
     },
     "disapprove": {
@@ -8875,6 +8884,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUkhhZzhqZ2FNV3A2dVJfdGNTY1dyUkVHdmxzQnZ2ZEV4bEMzTTc0ZjFPelp4SmhWbVVOWlJoT3hkY1UzMnc0Q01jWXJfRXB1SGdpcTNIOExvYW1Oamc1aWpKV3ZLOXhiMGtTR3JpdkRLQTVTNE5DdVlEeldzUkVLOGdUczA?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-13",
+     "firm": "Ipespe",
+     "approve": 50.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.brasil247.com/brasil/lula-chega-ao-fim-do-terceiro-mandato-com-50-de-aprovacao-aponta-pesquisa-ipespe/"
     }
    ],
    "country": "Brazil",
@@ -8943,7 +8961,7 @@
       "2026-11-27",
       "2026-12-04",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-13"
      ],
      "values": [
       45.9,
@@ -8998,15 +9016,15 @@
       45.1,
       45.2,
       45.5,
-      46.0,
-      46.6,
+      46.1,
+      46.7,
       47.3,
-      47.7,
-      48.0,
+      47.9,
       48.2,
-      48.2,
-      48.2,
-      48.2
+      48.4,
+      48.4,
+      48.5,
+      48.5
      ]
     },
     "disapprove": {
@@ -9556,13 +9574,22 @@
      "origin": "manual"
     },
     {
+     "date": "2026-12-06",
+     "firm": "Equipos Consultores",
+     "approve": 28.0,
+     "disapprove": 46.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Gobierno_de_Yamandú_Orsi"
+    },
+    {
      "date": "2026-12-07",
      "firm": "Factum",
      "approve": 26.0,
      "disapprove": 52.0,
      "approx": false,
-     "origin": "news",
-     "source": "https://www.uypress.net/Politica/Segun-Factum-Orsi-se-estabiliza-pero-no-se-recupera--52-de-desaprobacion-y-26-de-aprobacion-uc158623"
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Gobierno_de_Yamandú_Orsi"
     },
     {
      "date": "2026-12-09",
@@ -9572,15 +9599,6 @@
      "approx": true,
      "origin": "news",
      "source": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
-    },
-    {
-     "date": "2026-12-12",
-     "firm": "Equipos Consultores",
-     "approve": 28.0,
-     "disapprove": 46.0,
-     "approx": true,
-     "origin": "news",
-     "source": "https://elmegafono.uy/28-aprueba-la-gestion-de-orsi-y-un-46-la-desaprueba/"
     }
    ],
    "country": "Uruguay",
@@ -9678,7 +9696,7 @@
       "2026-11-22",
       "2026-11-29",
       "2026-12-06",
-      "2026-12-12"
+      "2026-12-09"
      ],
      "values": [
       39.0,
@@ -9765,12 +9783,12 @@
       26.1,
       25.9,
       25.9,
-      25.9,
       26.0,
       26.1,
       26.2,
       26.2,
-      26.1
+      26.2,
+      26.2
      ]
     },
     "disapprove": {
@@ -9864,7 +9882,7 @@
       "2026-11-22",
       "2026-11-29",
       "2026-12-06",
-      "2026-12-12"
+      "2026-12-09"
      ],
      "values": [
       15.9,
@@ -9949,14 +9967,14 @@
       55.2,
       54.8,
       54.4,
-      54.0,
-      53.6,
-      53.2,
-      52.8,
-      52.2,
-      51.6,
-      50.9,
-      50.4
+      53.9,
+      53.5,
+      53.0,
+      52.5,
+      52.0,
+      51.4,
+      50.8,
+      50.6
      ]
     }
    }
@@ -11110,6 +11128,6 @@
    }
   }
  },
- "updated": "2026-12-17T17:14:18Z",
+ "updated": "2026-12-18T16:46:42Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
