@@ -1,7 +1,7 @@
-run 2026-12-17 17:21 UTC · 4 new poll(s)
+run 2026-12-18 16:55 UTC · 1 new poll(s)
 
 GB United Kingdom  105 polls  manual 4, news 3, wikipedia 98
-FR France          201 polls  manual 14, news 10, wikipedia 177
+FR France          202 polls  manual 14, news 11, wikipedia 177
 DE Germany          58 polls  manual 27, news 30, pollster 1
 IT Italy           178 polls  manual 14, news 10, wikipedia 154
 ES Spain            80 polls  manual 14, news 4, wikipedia 62
@@ -21,33 +21,32 @@ log:
   · PL Wikipedia Opinion_polling_on_the_incumbent_Tusk_government: 49 rows
   · PT Wikipedia Opinion_polling_for_the_next_Portuguese_legislative_election: 46 rows
   · DeutschlandTrend: 3 new readings
-  · backfill Google News DE: 397 new headlines since 2025-05-06
-  · backfill Google News NO: 63 new headlines since 2024-12-17
-  · backfill Google News FI: 17 new headlines since 2024-12-17
+  · backfill Google News DE: 389 new headlines since 2025-05-06
+  · backfill Google News NO: 68 new headlines since 2024-12-18
+  · backfill Google News FI: 15 new headlines since 2024-12-18
   · backfill Google News IS: 1 new headlines since 2024-12-21
-  · backfill Google News CH: 32 new headlines since 2026-01-01
-  · backfill Google News HR: 0 new headlines since 2024-12-17
-  · Google News: 3729 unique articles read
+  · backfill Google News CH: 28 new headlines since 2026-01-01
+  · backfill Google News HR: 0 new headlines since 2024-12-18
+  · Google News: 3701 unique articles read
   · DE Pollster not named (press) ≈2025-11-24: skipped press reading (disapprove 55.0 vs median 69.0 of 8 polls)
   · DE Pollster not named (press) ≈2026-06-03: skipped press reading (disapprove 21.0 vs median 79.5 of 22 polls)
+  · IT Pollster not named (press) ≈2026-07-29: skipped press reading (approve 52.7 vs median 37.0 of 54 polls)
   · DE Pollster not named (press) ≈2026-07-29: skipped press reading (approve 65.0 vs median 15.0 of 17 polls)
   · DE Pollster not named (press) ≈2026-08-31: skipped press reading (disapprove 56.0 vs median 83.0 of 19 polls)
   · DE Infratest dimap ≈2026-09-27: skipped press reading (disapprove 20.0 vs median 83.5 of 20 polls)
   · FR Pollster not named (press) ≈2026-10-07: skipped press reading (disapprove 15.0 vs median 82.0 of 8 polls)
-  · FR Pollster not named (press) ≈2026-10-07: skipped press reading (approve 54.0 vs median 15.0 of 10 polls)
+  · FR Pollster not named (press) ≈2026-10-07: skipped press reading (approve 54.0 vs median 15.0 of 11 polls)
   · IT Pollster not named (press) ≈2026-10-17: skipped press reading (approve 49.0 vs median 36.5 of 47 polls)
-  · FR Pollster not named (press) ≈2026-11-02: skipped press reading (disapprove 13.0 vs median 82.0 of 7 polls)
+  + FR Pollster not named (press) ≈2026-10-25: None/90.0 [news]
+  · FR Pollster not named (press) ≈2026-11-02: skipped press reading (disapprove 13.0 vs median 82.0 of 8 polls)
   · DE Pollster not named (press) ≈2026-11-29: skipped press reading (approve 27.0 vs median 12.0 of 11 polls)
   · GB Pollster not named (press) ≈2026-12-10: skipped press reading (disapprove 52.0 vs median 33.0 of 61 polls)
-  + FR Pollster not named (press) ≈2026-12-12: 13.0/None [news]
-  + IT YouTrend ≈2026-12-12: None/62.0 [news]
-  · IT Pollster not named (press) ≈2026-12-13: skipped press reading (disapprove 78.0 vs median 60.6 of 34 polls)
-  · articles PL: 3 read, 0 poll reading(s)
-  · articles DE: 1 read, 0 poll reading(s)
+  · IT Pollster not named (press) ≈2026-12-13: skipped press reading (disapprove 78.0 vs median 60.5 of 35 polls)
+  · articles CH: 1 read, 0 poll reading(s)
+  · articles PL: 5 read, 0 poll reading(s)
   · articles ES: 5 read, 0 poll reading(s)
-  · articles GB: 5 read, 2 poll reading(s)
-  · articles IT: 2 read, 1 poll reading(s)
-  · articles: 16 read in 33s
-  + GB More in Common ≈2026-12-12: 29.0/None [news]
+  · articles GB: 5 read, 1 poll reading(s)
+  · articles IT: 1 read, 0 poll reading(s)
+  · articles FR: 1 read, 0 poll reading(s)
+  · articles: 18 read in 34s
   · GB Opinium ≈2026-12-09: skipped press reading (disapprove 52.0 vs median 33.0 of 64 polls)
-  + IT Termometro Politico ≈2026-10-19: None/52.6 [news]

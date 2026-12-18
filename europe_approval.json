@@ -2804,6 +2804,15 @@
      "origin": "manual"
     },
     {
+     "date": "2026-10-25",
+     "firm": "Pollster not named (press)",
+     "approve": null,
+     "disapprove": 90.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3M5ZU5pS3ZOdS1WaWxOQ3kxVEdTdkcyYm9YUWp0UkxGclRleW1sT1JTQnhyMkpUM0tHWHFrT0ZJWDN3UWppUlAyWF9mM2lKN3RoUk82ZVFJcDE0d3lWV1VvZmtzOGtZTlM5OGdESWtPQU1kWm9PazY3OEVzeHloV0poRWhZVTZKQnEzdDNYQ2g2b3lYVHlDVzA3NDRSZjg?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-02",
      "firm": "Elabe",
      "approve": 13.0,
@@ -3818,26 +3827,26 @@
       75.2,
       75.1,
       74.9,
-      74.8,
       74.7,
-      74.7,
+      74.6,
+      74.6,
+      74.6,
       74.8,
-      75.1,
-      75.6,
-      76.3,
-      77.2,
-      78.2,
-      79.2,
-      80.2,
-      80.9,
-      81.5,
-      81.9,
+      75.2,
+      75.9,
+      76.8,
+      78.0,
+      79.4,
+      80.6,
+      81.6,
       82.2,
-      82.4,
       82.6,
-      82.7,
-      82.9,
-      83.0
+      82.8,
+      83.0,
+      83.0,
+      83.1,
+      83.2,
+      83.2
      ]
     }
    }
@@ -10119,6 +10128,6 @@
    }
   }
  },
- "updated": "2026-12-17T17:21:13Z",
+ "updated": "2026-12-18T16:55:39Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
