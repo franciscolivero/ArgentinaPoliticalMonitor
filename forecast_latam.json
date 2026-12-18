@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:42:43Z",
+ "updated": "2026-12-18T16:51:16Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -119,16 +119,16 @@
    "iso": "BR",
    "country": "Brazil",
    "president": "Luiz Inácio Lula da Silva",
-   "approval": 48.2,
-   "approval_asof": "2026-12-12",
+   "approval": 48.5,
+   "approval_asof": "2026-12-13",
    "next_election": "2030-10-06",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.8,
-   "p_model": 0.405,
+   "p_model": 0.409,
    "model_logit_sd": 0.32,
    "weight_model": 0.47,
-   "p": 0.428
+   "p": 0.43
   },
   {
    "iso": "EC",
@@ -179,16 +179,16 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 37.9,
+   "approval": 38.4,
    "approval_asof": "2026-12-12",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.275,
+   "p_model": 0.281,
    "model_logit_sd": 0.36,
    "weight_model": 0.38,
-   "p": 0.383
+   "p": 0.385
   },
   {
    "iso": "PA",
@@ -209,13 +209,13 @@
    "iso": "UY",
    "country": "Uruguay",
    "president": "Yamandú Orsi",
-   "approval": 26.1,
-   "approval_asof": "2026-12-12",
+   "approval": 26.2,
+   "approval_asof": "2026-12-09",
    "next_election": "2029-10-28",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.168,
+   "p_model": 0.169,
    "model_logit_sd": 0.57,
    "weight_model": 0.65,
    "p": 0.266
