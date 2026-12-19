@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:51:16Z",
+ "updated": "2026-12-19T11:59:36Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -127,7 +127,7 @@
    "years_to_election": 3.8,
    "p_model": 0.409,
    "model_logit_sd": 0.32,
-   "weight_model": 0.47,
+   "weight_model": 0.48,
    "p": 0.43
   },
   {
@@ -139,7 +139,7 @@
    "next_election": "2029-02-11",
    "date_precision": "approx",
    "president_running": 0,
-   "years_to_election": 2.2,
+   "years_to_election": 2.1,
    "p_model": 0.386,
    "model_logit_sd": 0.32,
    "weight_model": 0.78,
@@ -262,8 +262,8 @@
    "years_to_election": 1.3,
    "p_model": 0.177,
    "model_logit_sd": 0.54,
-   "weight_model": 0.93,
-   "p": 0.195
+   "weight_model": 0.94,
+   "p": 0.194
   }
  ]
 }
