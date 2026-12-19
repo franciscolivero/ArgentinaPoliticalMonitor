@@ -4513,10 +4513,19 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Sheinbaum_presidency"
     },
     {
+     "date": "2026-12-03",
+     "firm": "TResearch",
+     "approve": 68.7,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zYmtmeGEzcU1ialVYSkhWbTRqa1lsTklneDZ0Y0hSS1ZPVmxZdlZtS2JHQzZXSzBseG5QMXBuTWZkTmw3bldyaE0yb0Vtc2ZqMXdFQXF3VzVwY0JfZDRKZDBrTkxTbUVnQXJxaE1n?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-12-14",
      "firm": "AtlasIntel",
      "approve": 68.0,
-     "disapprove": null,
+     "disapprove": 28.0,
      "approx": false,
      "origin": "news",
      "source": "https://quierotv.mx/2026/12/16/sheinbaum-aprobacion-llega-a-68-tras-anuncio-de-aumento-al-salario-minimo"
@@ -4727,15 +4736,15 @@
       67.9,
       67.6,
       67.3,
-      67.0,
+      67.1,
       66.9,
-      66.8,
-      66.8,
       66.9,
       67.0,
-      67.2,
+      67.1,
       67.3,
-      67.3
+      67.4,
+      67.6,
+      67.6
      ]
     },
     "disapprove": {
@@ -4839,7 +4848,10 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-27"
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-14"
      ],
      "values": [
       15.8,
@@ -4940,8 +4952,11 @@
       29.8,
       29.8,
       29.8,
-      29.8,
-      29.8
+      29.7,
+      29.7,
+      29.6,
+      29.5,
+      29.5
      ]
     }
    }
@@ -5872,6 +5887,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUkVndlNCMjluMjVWLWg3c3FiYmZaV0tsZXJYcnBERHpFVVVjbHAyS2QyZmtGc1NxcEtKX0haSFg0NGxHTXo3TW5Hb2VkeHMyT3d1Zkh6M0pDdDlXM01yVjcxNjlvQ1AwOUZpaHNad1FYRy1XTWJSbWE5WDJfQ29LWmFBcjBPNWxQbVVWS0I2cVJhTzVLVmdRQ3lyWWkwY1FnNnp0b082RDQ3QThjLVpHRjJidy1YOTdtb1psZDVpc3Rua0JOYmc4TWFVN19udFFxcDhBeHBEWVNYZTVQendrdUU2NlF5VjRkQnlSMlNINlJSMHRZdlpxd3hmZEhBWUlTT05jTtIBhAJBVV95cUxQeFRUMGFzSUFPdU5idDM4cUl3VVBWcW5FV3p3eXdIQVQ5dkVJWVdKQmVWSjdHZXRTdnI4YjVDNFlFSEJqZ2pMMzl6MEdRMjNWTTVpS1EwLXFOeDh4Vkt4TlptZ1FBUm1sV0Q3dkQxQmQ2VVZSSnE0VldaUEpXRXRpMnVfcHl0eWYtLVZvQjhLZEdLVV9pRHFIeFVKR2FpNUlvWmtfSEV1RzRVRFVrbTloN0lNbFlkWWlLeWU3dGJDTHBfbEUzdy1velJndkFRTDZYYUhHb1l2cjRJdEJoUjV6OHhUNEdYSHhXaUJQY2FfT0tmcHhsQk1UQnVET3RkaHZ0NjdmVg?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "Pollster not named (press)",
+     "approve": 91.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHlwMklJQXU3dnZjdXI5aXJVd1kyTFBTUmVPY2hreDFCVWc0bHZtUlpGeUN3SWU2UUppS0x5Q05jYlh6alVLdUFNWmpsLWdpQjMzRlJsTzJJNmZpSl9aVGRvZ2lYaWNITDNBaEZ3TlkzUUNwWUdaUlA4Z1NnLWxGbkhBb29Ia3k3dHplYVdERFczQU9NNTBkWEZxa0VDZWZEN2xjQWtMUThHYTV4RW9IVHB2SEZ3NnVSb1h0dW1EaVh6dzlSa1JEaHN3?oc=5",
+     "origin": "news"
     }
    ],
    "country": "El Salvador",
@@ -5960,7 +5984,9 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-30"
+      "2026-12-01",
+      "2026-12-08",
+      "2026-12-14"
      ],
      "values": [
       85.1,
@@ -6036,14 +6062,16 @@
       85.2,
       85.7,
       86.0,
-      86.0,
+      85.9,
       85.7,
       85.3,
-      84.9,
+      84.8,
+      84.4,
+      84.2,
+      84.2,
       84.5,
-      84.2,
-      84.2,
-      84.3
+      85.0,
+      85.5
      ]
     },
     "disapprove": {
@@ -8660,6 +8688,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-10-12",
+     "firm": "Quaest",
+     "approve": 42.0,
+     "disapprove": 53.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUNDSkhDWW5RUW9MUm1yQ3VxTzdTb1lTREF2d3dWSVBWUVlQYkZGajA0N1BxVmhpelJYOS14S2Z3LUZEWjFTX2FTRnR5US1IOXIyWDgzTkJlYzdXQ280QUFWQXZnZGlsQ09ZZEc4UG1jMExZSFdIazlUQXo4R0daZkRiZ3dZQU1vMl91OG5qLTMydllOZlphb3AxMlg?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-10-13",
      "firm": "Quaest",
      "approve": 45,
@@ -9008,18 +9045,18 @@
       48.0,
       48.0,
       47.8,
-      47.4,
-      46.8,
-      46.2,
+      47.3,
+      46.7,
+      46.1,
       45.6,
-      45.3,
+      45.2,
       45.1,
       45.2,
       45.5,
-      46.1,
+      46.0,
       46.7,
       47.3,
-      47.9,
+      47.8,
       48.2,
       48.4,
       48.4,
@@ -9136,18 +9173,18 @@
       48.3,
       48.2,
       48.3,
-      48.4,
+      48.5,
       48.7,
-      49.0,
+      49.1,
       49.3,
-      49.4,
+      49.5,
       49.5,
       49.4,
-      49.1,
-      48.8,
-      48.4,
-      47.9,
-      47.4,
+      49.2,
+      48.9,
+      48.5,
+      48.0,
+      47.5,
       47.0,
       46.7,
       46.6,
@@ -9592,6 +9629,24 @@
      "source": "https://es.wikipedia.org/wiki/Gobierno_de_Yamandú_Orsi"
     },
     {
+     "date": "2026-12-07",
+     "firm": "Usina de Percepción Ciudadana",
+     "approve": 27.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://ladiaria.com.uy/politica/articulo/2026/12/la-aprobacion-de-orsi-cosse-los-ministros-y-la-oposicion-que-dicen-los-ultimos-datos-de-2026-de-la-usina/"
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Cifra",
+     "approve": 35.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://ladiaria.com.uy/politica/articulo/2026/12/la-aprobacion-de-orsi-cosse-los-ministros-y-la-oposicion-que-dicen-los-ultimos-datos-de-2026-de-la-usina/"
+    },
+    {
      "date": "2026-12-09",
      "firm": "Factum",
      "approve": 21.0,
@@ -9599,6 +9654,15 @@
      "approx": true,
      "origin": "news",
      "source": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "Nómade",
+     "approve": 25.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://grupormultimedio.com/orsi-registra-47-de-desaprobacion-y-lustemberg-pierde-13-puntos-de-aprobacion-segun-nomade-id214254/"
     }
    ],
    "country": "Uruguay",
@@ -9696,7 +9760,8 @@
       "2026-11-22",
       "2026-11-29",
       "2026-12-06",
-      "2026-12-09"
+      "2026-12-13",
+      "2026-12-14"
      ],
      "values": [
       39.0,
@@ -9780,15 +9845,16 @@
       27.3,
       26.8,
       26.4,
+      26.2,
       26.1,
-      25.9,
-      25.9,
-      26.0,
-      26.1,
-      26.2,
-      26.2,
-      26.2,
-      26.2
+      26.3,
+      26.6,
+      26.9,
+      27.2,
+      27.4,
+      27.5,
+      27.6,
+      27.6
      ]
     },
     "disapprove": {
@@ -11128,6 +11194,6 @@
    }
   }
  },
- "updated": "2026-12-18T16:46:42Z",
+ "updated": "2026-12-19T15:52:36Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
