@@ -4358,6 +4358,15 @@
      "origin": "news"
     },
     {
+     "date": "2026-12-03",
+     "firm": "Pollster not named (press)",
+     "approve": 18.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd0V1c3VLNXJWb3lWdk9iTnp6RDlvWHUzZEVVWERpU0lFdU94Mm5zall0b3Z5OTQxZlVNcW1SMlZkMVVUM3FqZDFjVDM5c3VSSEJJcmpZR19nUUpPVkRLSWtFTVZ1QnFIT2NncTRRN3NYeF9FeDFXTk9iMkxaanB3RjFibjVBaGdDS2FJVDZhVm5fSGItU2laSXFaUzNMTnlhRW9tTUhoRllJdjhUT2g0WUNPaU5ka04wOVpaaWlROUs0WEFFLUZkd04wVV8xbmtUYi1qMWhxRFJJbXBmZnlJMWxSOWtkU0hQU2h1S0JTUjI2YW55?oc=5",
+     "origin": "news"
+    },
+    {
      "date": "2026-12-06",
      "firm": "Pollster not named (press)",
      "approve": null,
@@ -4542,13 +4551,13 @@
       12.6,
       12.7,
       12.8,
-      12.8,
-      12.9,
-      12.9,
-      12.8,
-      12.7,
-      12.6,
-      12.5
+      13.0,
+      13.1,
+      13.2,
+      13.3,
+      13.4,
+      13.5,
+      13.5
      ]
     },
     "disapprove": {
@@ -8612,6 +8621,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
+    },
+    {
+     "date": "2026-12-13",
+     "firm": "CBOS",
+     "approve": 35.0,
+     "disapprove": 52.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
     }
    ],
    "country": "Poland",
@@ -8768,7 +8786,11 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13"
      ],
      "values": [
       41.4,
@@ -8912,12 +8934,16 @@
       36.2,
       36.3,
       36.5,
-      36.6,
-      36.6,
+      36.7,
+      36.8,
+      36.8,
       36.5,
       36.1,
-      35.5,
-      34.9,
+      35.6,
+      35.0,
+      34.6,
+      34.3,
+      34.2,
       34.3
      ]
     },
@@ -9070,7 +9096,11 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-22",
+      "2026-11-29",
+      "2026-12-06",
+      "2026-12-13"
      ],
      "values": [
       48.6,
@@ -9214,13 +9244,17 @@
       52.4,
       52.2,
       52.1,
-      52.3,
-      52.8,
-      53.8,
-      55.1,
-      56.5,
-      57.7,
-      58.5
+      52.2,
+      52.7,
+      53.6,
+      54.9,
+      56.3,
+      57.5,
+      58.2,
+      58.3,
+      57.9,
+      57.1,
+      56.1
      ]
     }
    }
@@ -10128,6 +10162,6 @@
    }
   }
  },
- "updated": "2026-12-18T16:55:39Z",
+ "updated": "2026-12-19T16:02:17Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
