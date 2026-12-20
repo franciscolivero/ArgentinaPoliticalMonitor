@@ -933,10 +933,10 @@
      "date": "2026-12-11",
      "firm": "YouGov",
      "approve": 45.0,
-     "disapprove": null,
-     "approx": true,
-     "source": "https://www.aol.co.uk/articles/andy-burnham-hit-second-poll-190800000.html",
-     "origin": "news"
+     "disapprove": 45.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
     },
     {
      "date": "2026-12-12",
@@ -946,6 +946,15 @@
      "approx": true,
      "source": "https://periskopi.com/en/2026/12/conservatives-draw-level-labour-burnhams-approval-falls-e8741f",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "More in Common",
+     "approve": 36.0,
+     "disapprove": 38.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_next_United_Kingdom_general_election"
     }
    ],
    "country": "United Kingdom",
@@ -976,7 +985,8 @@
       "2026-11-23",
       "2026-11-30",
       "2026-12-07",
-      "2026-12-12"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "values": [
       37.6,
@@ -994,13 +1004,14 @@
       43.2,
       43.2,
       43.2,
-      43.2,
+      43.3,
       43.3,
       43.3,
       43.2,
       43.1,
-      43.0,
-      42.8
+      42.9,
+      42.7,
+      42.7
      ]
     },
     "disapprove": {
@@ -1026,7 +1037,8 @@
       "2026-11-23",
       "2026-11-30",
       "2026-12-07",
-      "2026-12-11"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "values": [
       26.8,
@@ -1046,11 +1058,12 @@
       34.5,
       35.0,
       35.6,
-      36.3,
-      37.0,
-      37.7,
-      38.3,
-      38.6
+      36.4,
+      37.2,
+      38.0,
+      38.6,
+      39.1,
+      39.1
      ]
     }
    }
@@ -2874,6 +2887,24 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHBFcjZqZGIzVE9oOTR2b3NWYk5fMzhIZE5EMHFyZEMtbUpPQzJrOVotWTJ3WW9fZ0RWRF8zR0Z3X3hJRGwtdlo5ZHpKZHh2U0dJNUZCQWxUMVFUTXVIZzBlSnp1MGU2VUtCRzh1bmt0bVJuaWVzckZ1SmZUV09zTw?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Ipsos",
+     "approve": null,
+     "disapprove": 78.0,
+     "approx": true,
+     "source": "https://www.bfmtv.com/politique/elysee/legere-hausse-de-jugements-favorables-pour-emmanuel-macron-et-sebastien-lecornu-selon-un-sondage_AN-202612200099.html",
+     "origin": "news"
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Ipsos",
+     "approve": 18.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-emmanuel-macron-remonte-dans-lopinion-des-francais-dapres-ce-sondage-marine-le-pen-et-jordan-bardella-font-la-course-en-tete-13712864.php",
+     "origin": "news"
     }
    ],
    "country": "France",
@@ -3122,7 +3153,7 @@
       "2026-11-26",
       "2026-12-03",
       "2026-12-10",
-      "2026-12-12"
+      "2026-12-16"
      ],
      "values": [
       41.6,
@@ -3359,12 +3390,12 @@
       13.8,
       13.6,
       13.5,
-      13.4,
-      13.4,
-      13.4,
-      13.4,
       13.5,
-      13.5
+      13.7,
+      13.9,
+      14.2,
+      14.5,
+      14.7
      ]
     },
     "disapprove": {
@@ -3606,7 +3637,9 @@
       "2026-11-12",
       "2026-11-19",
       "2026-11-26",
-      "2026-12-01"
+      "2026-12-03",
+      "2026-12-10",
+      "2026-12-16"
      ],
      "values": [
       57.6,
@@ -3841,12 +3874,14 @@
       81.6,
       82.2,
       82.6,
-      82.8,
-      83.0,
-      83.0,
-      83.1,
-      83.2,
-      83.2
+      82.7,
+      82.7,
+      82.6,
+      82.3,
+      81.9,
+      81.3,
+      80.7,
+      80.2
      ]
     }
    }
@@ -8623,6 +8658,15 @@
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
     },
     {
+     "date": "2026-12-06",
+     "firm": "United Surveys",
+     "approve": 38.2,
+     "disapprove": 55.6,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
+    },
+    {
      "date": "2026-12-13",
      "firm": "CBOS",
      "approve": 35.0,
@@ -8933,18 +8977,18 @@
       36.1,
       36.2,
       36.3,
-      36.5,
-      36.7,
+      36.6,
       36.8,
+      36.9,
+      36.9,
       36.8,
-      36.5,
-      36.1,
-      35.6,
-      35.0,
-      34.6,
-      34.3,
-      34.2,
-      34.3
+      36.4,
+      35.9,
+      35.5,
+      35.3,
+      35.3,
+      35.4,
+      35.6
      ]
     },
     "disapprove": {
@@ -9240,21 +9284,21 @@
       53.3,
       53.0,
       52.8,
-      52.6,
-      52.4,
-      52.2,
+      52.5,
+      52.3,
       52.1,
-      52.2,
-      52.7,
-      53.6,
-      54.9,
-      56.3,
-      57.5,
-      58.2,
-      58.3,
-      57.9,
-      57.1,
-      56.1
+      51.9,
+      51.8,
+      52.0,
+      52.6,
+      53.5,
+      54.7,
+      55.8,
+      56.5,
+      56.6,
+      56.2,
+      55.7,
+      55.2
      ]
     }
    }
@@ -10162,6 +10206,6 @@
    }
   }
  },
- "updated": "2026-12-19T16:02:17Z",
+ "updated": "2026-12-20T16:18:54Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
