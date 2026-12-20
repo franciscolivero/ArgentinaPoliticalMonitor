@@ -1881,6 +1881,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "Criteria",
+     "approve": 19.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://www.nuevopoder.cl/criteria-aprobacion-de-kast-sigue-en-19-y-desempleo-principal-preocupacion-de-chilenos/"
     }
    ],
    "country": "Chile",
@@ -1929,7 +1938,8 @@
       "2026-11-25",
       "2026-12-02",
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-16",
+      "2026-12-18"
      ],
      "values": [
       44.6,
@@ -1968,11 +1978,12 @@
       25.7,
       25.0,
       24.3,
-      23.8,
-      23.3,
+      23.7,
+      23.2,
       22.8,
-      22.4,
-      22.3
+      22.3,
+      21.9,
+      21.8
      ]
     },
     "disapprove": {
@@ -8905,6 +8916,15 @@
      "source": "https://www.poder360.com.br/poderdata/lula-3-chega-ao-fim-desaprovado-por-50-e-aprovado-por-43/"
     },
     {
+     "date": "2026-12-11",
+     "firm": "AtlasIntel",
+     "approve": 44.0,
+     "disapprove": 49.0,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.cartacapital.com.br/cartaexpressa/a-popularidade-de-lula-apos-a-eleicao-segundo-quaest-atlas-ipec-nexus-e-poderdata/"
+    },
+    {
      "date": "2026-12-12",
      "firm": "AtlasIntel",
      "approve": 50.5,
@@ -9054,14 +9074,14 @@
       45.2,
       45.5,
       46.0,
-      46.7,
+      46.6,
       47.3,
       47.8,
+      48.1,
       48.2,
-      48.4,
-      48.4,
-      48.5,
-      48.5
+      48.3,
+      48.3,
+      48.3
      ]
     },
     "disapprove": {
@@ -11194,6 +11214,6 @@
    }
   }
  },
- "updated": "2026-12-19T15:52:36Z",
+ "updated": "2026-12-20T16:06:25Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
