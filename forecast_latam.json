@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:57:47Z",
+ "updated": "2026-12-20T12:09:14Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -49,7 +49,7 @@
    "next_election": "2030-06-02",
    "date_precision": "approx",
    "president_running": 0,
-   "years_to_election": 3.5,
+   "years_to_election": 3.4,
    "p_model": 0.664,
    "model_logit_sd": 0.63,
    "weight_model": 0.54,
@@ -68,7 +68,7 @@
    "p_model": 0.556,
    "model_logit_sd": 0.46,
    "weight_model": 0.6,
-   "p": 0.513
+   "p": 0.514
   },
   {
    "iso": "DO",
@@ -142,7 +142,7 @@
    "years_to_election": 2.1,
    "p_model": 0.386,
    "model_logit_sd": 0.32,
-   "weight_model": 0.78,
+   "weight_model": 0.79,
    "p": 0.399
   },
   {
