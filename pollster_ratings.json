@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:30:03+00:00",
+ "updated": "2026-12-21T18:51:28+00:00",
  "method": {
   "window_days": 28,
   "min_polls_per_race": 3,
@@ -3741,7 +3741,7 @@
    "n_contests": 6,
    "polls_10y": 28,
    "influence": 80.4,
-   "points": 43.2,
+   "points": 43.1,
    "eligible": true,
    "contests": [
     {
@@ -3752,7 +3752,7 @@
      "objective": 23.7,
      "comparative": 12.7,
      "score": 18.2,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2023-ballotage",
@@ -3762,7 +3762,7 @@
      "objective": 39.8,
      "comparative": 90.1,
      "score": 64.9,
-     "weight": 0.766
+     "weight": 0.765
     },
     {
      "race": "2023-general",
@@ -3772,7 +3772,7 @@
      "objective": 47.1,
      "comparative": 81.9,
      "score": 64.5,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -3782,7 +3782,7 @@
      "objective": 30.1,
      "comparative": 60.6,
      "score": 45.3,
-     "weight": 0.599
+     "weight": 0.598
     },
     {
      "race": "2023-pba-general",
@@ -3792,7 +3792,7 @@
      "objective": 70.6,
      "comparative": 98.3,
      "score": 84.5,
-     "weight": 0.457
+     "weight": 0.456
     },
     {
      "race": "2025-pba-legislativa",
@@ -3814,9 +3814,9 @@
    "performance": 46.3,
    "adjusted": 48.6,
    "n_contests": 5,
-   "polls_10y": 24,
-   "influence": 80.3,
-   "points": 37.2,
+   "polls_10y": 25,
+   "influence": 81.7,
+   "points": 37.9,
    "eligible": true,
    "contests": [
     {
@@ -3827,7 +3827,7 @@
      "objective": 31.7,
      "comparative": 43.2,
      "score": 37.4,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2023-ballotage",
@@ -3837,7 +3837,7 @@
      "objective": 33.0,
      "comparative": 72.9,
      "score": 53.0,
-     "weight": 0.766
+     "weight": 0.765
     },
     {
      "race": "2023-caba-general",
@@ -3847,7 +3847,7 @@
      "objective": 44.5,
      "comparative": 97.9,
      "score": 71.2,
-     "weight": 0.457
+     "weight": 0.456
     },
     {
      "race": "2023-general",
@@ -3857,7 +3857,7 @@
      "objective": 33.9,
      "comparative": 52.2,
      "score": 43.0,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -3867,7 +3867,7 @@
      "objective": 25.0,
      "comparative": 37.1,
      "score": 31.0,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": 0.42,
@@ -3880,7 +3880,7 @@
    "adjusted": 48.3,
    "n_contests": 5,
    "polls_10y": 11,
-   "influence": 43.2,
+   "influence": 43.1,
    "points": 19.7,
    "eligible": true,
    "contests": [
@@ -3892,7 +3892,7 @@
      "objective": 43.0,
      "comparative": 80.2,
      "score": 61.6,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -3912,7 +3912,7 @@
      "objective": 33.0,
      "comparative": 72.9,
      "score": 53.0,
-     "weight": 0.766
+     "weight": 0.765
     },
     {
      "race": "2023-general",
@@ -3922,7 +3922,7 @@
      "objective": 54.3,
      "comparative": 90.0,
      "score": 72.2,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -3932,7 +3932,7 @@
      "objective": 13.4,
      "comparative": 0.8,
      "score": 7.1,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": 0.31,
@@ -3941,7 +3941,7 @@
   },
   {
    "firm": "Management & Fit",
-   "performance": 34.4,
+   "performance": 34.3,
    "adjusted": 44.0,
    "n_contests": 5,
    "polls_10y": 27,
@@ -3967,7 +3967,7 @@
      "objective": 52.5,
      "comparative": 90.5,
      "score": 71.5,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2015-paso",
@@ -3997,7 +3997,7 @@
      "objective": 19.6,
      "comparative": 12.8,
      "score": 16.2,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": -1.22,
@@ -4010,7 +4010,7 @@
    "adjusted": 44.6,
    "n_contests": 6,
    "polls_10y": 27,
-   "influence": 69.4,
+   "influence": 69.3,
    "points": 26.0,
    "eligible": true,
    "contests": [
@@ -4022,7 +4022,7 @@
      "objective": 38.9,
      "comparative": 50.0,
      "score": 44.4,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2019-paso",
@@ -4042,7 +4042,7 @@
      "objective": 27.6,
      "comparative": 25.1,
      "score": 26.3,
-     "weight": 0.457
+     "weight": 0.456
     },
     {
      "race": "2023-general",
@@ -4052,7 +4052,7 @@
      "objective": 43.7,
      "comparative": 76.3,
      "score": 60.0,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -4062,7 +4062,7 @@
      "objective": 19.7,
      "comparative": 13.4,
      "score": 16.6,
-     "weight": 0.599
+     "weight": 0.598
     },
     {
      "race": "2023-pba-general",
@@ -4072,7 +4072,7 @@
      "objective": 36.7,
      "comparative": 18.4,
      "score": 27.5,
-     "weight": 0.457
+     "weight": 0.456
     }
    ],
    "z": -1.01,
@@ -4097,7 +4097,7 @@
      "objective": 82.1,
      "comparative": 99.9,
      "score": 91.0,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2023-ballotage",
@@ -4107,7 +4107,7 @@
      "objective": 43.3,
      "comparative": 94.5,
      "score": 68.9,
-     "weight": 0.766
+     "weight": 0.765
     },
     {
      "race": "2023-general",
@@ -4117,7 +4117,7 @@
      "objective": 55.9,
      "comparative": 91.2,
      "score": 73.5,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -4127,7 +4127,7 @@
      "objective": 32.3,
      "comparative": 69.4,
      "score": 50.9,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4152,7 +4152,7 @@
      "objective": 30.7,
      "comparative": 39.1,
      "score": 34.9,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -4172,7 +4172,7 @@
      "objective": 39.4,
      "comparative": 67.2,
      "score": 53.3,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -4182,7 +4182,7 @@
      "objective": 43.5,
      "comparative": 93.1,
      "score": 68.3,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4217,7 +4217,7 @@
      "objective": 32.2,
      "comparative": 58.2,
      "score": 45.2,
-     "weight": 0.457
+     "weight": 0.456
     },
     {
      "race": "2023-paso",
@@ -4227,7 +4227,7 @@
      "objective": 29.5,
      "comparative": 58.2,
      "score": 43.9,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4240,8 +4240,8 @@
    "adjusted": 49.1,
    "n_contests": 3,
    "polls_10y": 19,
-   "influence": 72.1,
-   "points": 33.8,
+   "influence": 72.0,
+   "points": 33.7,
    "eligible": false,
    "contests": [
     {
@@ -4262,7 +4262,7 @@
      "objective": 27.5,
      "comparative": 31.1,
      "score": 29.3,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -4272,7 +4272,7 @@
      "objective": 38.0,
      "comparative": 85.0,
      "score": 61.5,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4285,8 +4285,8 @@
    "adjusted": 53.0,
    "n_contests": 3,
    "polls_10y": 15,
-   "influence": 53.1,
-   "points": 32.5,
+   "influence": 53.0,
+   "points": 32.4,
    "eligible": false,
    "contests": [
     {
@@ -4307,7 +4307,7 @@
      "objective": 45.8,
      "comparative": 80.0,
      "score": 62.9,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2025-pba-legislativa",
@@ -4330,7 +4330,7 @@
    "adjusted": 50.3,
    "n_contests": 3,
    "polls_10y": 14,
-   "influence": 53.1,
+   "influence": 53.0,
    "points": 27.2,
    "eligible": false,
    "contests": [
@@ -4342,7 +4342,7 @@
      "objective": 45.3,
      "comparative": 74.7,
      "score": 60.0,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2019-general",
@@ -4352,7 +4352,7 @@
      "objective": 36.9,
      "comparative": 63.1,
      "score": 50.0,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -4397,7 +4397,7 @@
      "objective": 39.2,
      "comparative": 51.3,
      "score": 45.2,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2015-paso",
@@ -4430,7 +4430,7 @@
    "adjusted": 44.1,
    "n_contests": 4,
    "polls_10y": 26,
-   "influence": 78.8,
+   "influence": 78.7,
    "points": 25.4,
    "eligible": false,
    "contests": [
@@ -4442,7 +4442,7 @@
      "objective": 28.5,
      "comparative": 29.8,
      "score": 29.1,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -4462,7 +4462,7 @@
      "objective": 19.2,
      "comparative": 8.6,
      "score": 13.9,
-     "weight": 0.766
+     "weight": 0.765
     },
     {
      "race": "2023-general",
@@ -4472,7 +4472,7 @@
      "objective": 42.4,
      "comparative": 73.9,
      "score": 58.1,
-     "weight": 0.761
+     "weight": 0.76
     }
    ],
    "z": null,
@@ -4485,7 +4485,7 @@
    "adjusted": 43.6,
    "n_contests": 4,
    "polls_10y": 38,
-   "influence": 80.7,
+   "influence": 80.6,
    "points": 24.9,
    "eligible": false,
    "contests": [
@@ -4497,7 +4497,7 @@
      "objective": 23.4,
      "comparative": 11.7,
      "score": 17.5,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -4517,7 +4517,7 @@
      "objective": 23.5,
      "comparative": 5.8,
      "score": 14.7,
-     "weight": 0.457
+     "weight": 0.456
     },
     {
      "race": "2023-paso",
@@ -4527,7 +4527,7 @@
      "objective": 25.2,
      "comparative": 38.1,
      "score": 31.7,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4535,103 +4535,13 @@
    "rank": 14
   },
   {
-   "firm": "Aresco",
-   "performance": 42.8,
-   "adjusted": 48.0,
-   "n_contests": 3,
-   "polls_10y": 12,
-   "influence": 49.4,
-   "points": 21.2,
-   "eligible": false,
-   "contests": [
-    {
-     "race": "2015-general",
-     "label": "General 2015",
-     "kind": "general",
-     "ema": 3.35,
-     "objective": 43.3,
-     "comparative": 68.0,
-     "score": 55.6,
-     "weight": 0.381
-    },
-    {
-     "race": "2023-general",
-     "label": "General 2023",
-     "kind": "general",
-     "ema": 4.01,
-     "objective": 36.7,
-     "comparative": 60.3,
-     "score": 48.5,
-     "weight": 0.761
-    },
-    {
-     "race": "2023-pba-general",
-     "label": "PBA gobernador 2023",
-     "kind": "provincial",
-     "ema": 4.28,
-     "objective": 34.3,
-     "comparative": 11.3,
-     "score": 22.8,
-     "weight": 0.457
-    }
-   ],
-   "z": null,
-   "grade": null,
-   "rank": 15
-  },
-  {
-   "firm": "CEOP",
-   "performance": 54.1,
-   "adjusted": 51.1,
-   "n_contests": 3,
-   "polls_10y": 8,
-   "influence": 36.1,
-   "points": 19.5,
-   "eligible": false,
-   "contests": [
-    {
-     "race": "2015-general",
-     "label": "General 2015",
-     "kind": "general",
-     "ema": 3.88,
-     "objective": 37.9,
-     "comparative": 45.6,
-     "score": 41.8,
-     "weight": 0.381
-    },
-    {
-     "race": "2015-paso",
-     "label": "PASO 2015",
-     "kind": "paso",
-     "ema": 0.8,
-     "objective": 81.9,
-     "comparative": 83.8,
-     "score": 82.8,
-     "weight": 0.299
-    },
-    {
-     "race": "2023-paso",
-     "label": "PASO 2023",
-     "kind": "paso",
-     "ema": 7.06,
-     "objective": 30.9,
-     "comparative": 64.1,
-     "score": 47.5,
-     "weight": 0.599
-    }
-   ],
-   "z": null,
-   "grade": null,
-   "rank": 16
-  },
-  {
    "firm": "Hugo Haime & Asociados",
    "performance": 67.5,
    "adjusted": 54.8,
    "n_contests": 3,
-   "polls_10y": 5,
-   "influence": 27.7,
-   "points": 18.7,
+   "polls_10y": 6,
+   "influence": 33.2,
+   "points": 22.4,
    "eligible": false,
    "contests": [
     {
@@ -4662,7 +4572,97 @@
      "objective": 34.1,
      "comparative": 75.2,
      "score": 54.7,
-     "weight": 0.599
+     "weight": 0.598
+    }
+   ],
+   "z": null,
+   "grade": null,
+   "rank": 15
+  },
+  {
+   "firm": "Aresco",
+   "performance": 42.8,
+   "adjusted": 48.0,
+   "n_contests": 3,
+   "polls_10y": 12,
+   "influence": 49.4,
+   "points": 21.2,
+   "eligible": false,
+   "contests": [
+    {
+     "race": "2015-general",
+     "label": "General 2015",
+     "kind": "general",
+     "ema": 3.35,
+     "objective": 43.3,
+     "comparative": 68.0,
+     "score": 55.6,
+     "weight": 0.38
+    },
+    {
+     "race": "2023-general",
+     "label": "General 2023",
+     "kind": "general",
+     "ema": 4.01,
+     "objective": 36.7,
+     "comparative": 60.3,
+     "score": 48.5,
+     "weight": 0.76
+    },
+    {
+     "race": "2023-pba-general",
+     "label": "PBA gobernador 2023",
+     "kind": "provincial",
+     "ema": 4.28,
+     "objective": 34.3,
+     "comparative": 11.3,
+     "score": 22.8,
+     "weight": 0.456
+    }
+   ],
+   "z": null,
+   "grade": null,
+   "rank": 16
+  },
+  {
+   "firm": "CEOP",
+   "performance": 54.1,
+   "adjusted": 51.1,
+   "n_contests": 3,
+   "polls_10y": 8,
+   "influence": 36.1,
+   "points": 19.5,
+   "eligible": false,
+   "contests": [
+    {
+     "race": "2015-general",
+     "label": "General 2015",
+     "kind": "general",
+     "ema": 3.88,
+     "objective": 37.9,
+     "comparative": 45.6,
+     "score": 41.8,
+     "weight": 0.38
+    },
+    {
+     "race": "2015-paso",
+     "label": "PASO 2015",
+     "kind": "paso",
+     "ema": 0.8,
+     "objective": 81.9,
+     "comparative": 83.8,
+     "score": 82.8,
+     "weight": 0.299
+    },
+    {
+     "race": "2023-paso",
+     "label": "PASO 2023",
+     "kind": "paso",
+     "ema": 7.06,
+     "objective": 30.9,
+     "comparative": 64.1,
+     "score": 47.5,
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4675,7 +4675,7 @@
    "adjusted": 50.8,
    "n_contests": 3,
    "polls_10y": 3,
-   "influence": 27.7,
+   "influence": 27.6,
    "points": 14.6,
    "eligible": false,
    "contests": [
@@ -4697,7 +4697,7 @@
      "objective": 40.3,
      "comparative": 56.0,
      "score": 48.1,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2015-paso",
@@ -4745,7 +4745,7 @@
    "adjusted": 42.4,
    "n_contests": 5,
    "polls_10y": 9,
-   "influence": 43.9,
+   "influence": 43.8,
    "points": 13.3,
    "eligible": false,
    "contests": [
@@ -4767,7 +4767,7 @@
      "objective": 42.1,
      "comparative": 63.6,
      "score": 52.9,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2019-paso",
@@ -4787,7 +4787,7 @@
      "objective": 24.7,
      "comparative": 22.0,
      "score": 23.3,
-     "weight": 0.761
+     "weight": 0.76
     },
     {
      "race": "2023-paso",
@@ -4797,7 +4797,7 @@
      "objective": 21.2,
      "comparative": 19.2,
      "score": 20.2,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4822,7 +4822,7 @@
      "objective": 40.9,
      "comparative": 75.3,
      "score": 58.1,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -4841,7 +4841,7 @@
   },
   {
    "firm": "CELAG",
-   "performance": 38.6,
+   "performance": 38.7,
    "adjusted": 47.7,
    "n_contests": 2,
    "polls_10y": 5,
@@ -4867,7 +4867,7 @@
      "objective": 21.6,
      "comparative": 17.5,
      "score": 19.5,
-     "weight": 0.766
+     "weight": 0.765
     }
    ],
    "z": null,
@@ -4881,7 +4881,7 @@
    "n_contests": 2,
    "polls_10y": 4,
    "influence": 21.1,
-   "points": 8.5,
+   "points": 8.4,
    "eligible": false,
    "contests": [
     {
@@ -4892,7 +4892,7 @@
      "objective": 28.9,
      "comparative": 31.5,
      "score": 30.2,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2023-general",
@@ -4902,7 +4902,7 @@
      "objective": 35.9,
      "comparative": 58.1,
      "score": 47.0,
-     "weight": 0.761
+     "weight": 0.76
     }
    ],
    "z": null,
@@ -4927,7 +4927,7 @@
      "objective": 25.5,
      "comparative": 3.3,
      "score": 14.4,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2019-general",
@@ -4937,7 +4937,7 @@
      "objective": 28.7,
      "comparative": 30.7,
      "score": 29.7,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -4972,7 +4972,7 @@
      "objective": 50.0,
      "comparative": 97.3,
      "score": 73.7,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -4997,7 +4997,7 @@
      "objective": 51.0,
      "comparative": 88.3,
      "score": 69.7,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2015-paso",
@@ -5017,7 +5017,7 @@
      "objective": 21.2,
      "comparative": 18.9,
      "score": 20.1,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -5030,7 +5030,7 @@
    "adjusted": 50.2,
    "n_contests": 1,
    "polls_10y": 3,
-   "influence": 13.4,
+   "influence": 13.3,
    "points": 6.9,
    "eligible": false,
    "contests": [
@@ -5042,7 +5042,7 @@
      "objective": 32.7,
      "comparative": 70.5,
      "score": 51.6,
-     "weight": 0.599
+     "weight": 0.598
     }
    ],
    "z": null,
@@ -5055,7 +5055,7 @@
    "adjusted": 43.1,
    "n_contests": 2,
    "polls_10y": 8,
-   "influence": 39.0,
+   "influence": 38.9,
    "points": 6.0,
    "eligible": false,
    "contests": [
@@ -5077,7 +5077,7 @@
      "objective": 16.9,
      "comparative": 4.0,
      "score": 10.4,
-     "weight": 0.761
+     "weight": 0.76
     }
    ],
    "z": null,
@@ -5102,7 +5102,7 @@
      "objective": 26.8,
      "comparative": 44.2,
      "score": 35.5,
-     "weight": 0.766
+     "weight": 0.765
     }
    ],
    "z": null,
@@ -5115,7 +5115,7 @@
    "adjusted": 45.7,
    "n_contests": 1,
    "polls_10y": 11,
-   "influence": 48.2,
+   "influence": 48.1,
    "points": 5.4,
    "eligible": false,
    "contests": [
@@ -5127,7 +5127,7 @@
      "objective": 17.7,
      "comparative": 4.9,
      "score": 11.3,
-     "weight": 0.766
+     "weight": 0.765
     }
    ],
    "z": null,
@@ -5152,7 +5152,7 @@
      "objective": 18.5,
      "comparative": 6.5,
      "score": 12.5,
-     "weight": 0.761
+     "weight": 0.76
     }
    ],
    "z": null,
@@ -5177,7 +5177,7 @@
      "objective": 28.1,
      "comparative": 28.1,
      "score": 28.1,
-     "weight": 0.539
+     "weight": 0.538
     },
     {
      "race": "2019-paso",
@@ -5212,7 +5212,7 @@
      "objective": 14.3,
      "comparative": 1.5,
      "score": 7.9,
-     "weight": 0.761
+     "weight": 0.76
     }
    ],
    "z": null,
@@ -5245,31 +5245,6 @@
    "rank": 34
   },
   {
-   "firm": "Quorus",
-   "performance": 87.9,
-   "adjusted": 54.2,
-   "n_contests": 1,
-   "polls_10y": 0,
-   "influence": 3.0,
-   "points": 2.7,
-   "eligible": false,
-   "contests": [
-    {
-     "race": "2015-ballotage",
-     "label": "Runoff 2015",
-     "kind": "ballotage",
-     "ema": 0.78,
-     "objective": 82.3,
-     "comparative": 93.5,
-     "score": 87.9,
-     "weight": 0.383
-    }
-   ],
-   "z": null,
-   "grade": null,
-   "rank": 35
-  },
-  {
    "firm": "Pulso Research",
    "performance": 22.2,
    "adjusted": 46.9,
@@ -5288,6 +5263,31 @@
      "comparative": 17.9,
      "score": 22.2,
      "weight": 0.537
+    }
+   ],
+   "z": null,
+   "grade": null,
+   "rank": 35
+  },
+  {
+   "firm": "Quorus",
+   "performance": 87.9,
+   "adjusted": 54.2,
+   "n_contests": 1,
+   "polls_10y": 0,
+   "influence": 3.0,
+   "points": 2.6,
+   "eligible": false,
+   "contests": [
+    {
+     "race": "2015-ballotage",
+     "label": "Runoff 2015",
+     "kind": "ballotage",
+     "ema": 0.78,
+     "objective": 82.3,
+     "comparative": 93.5,
+     "score": 87.9,
+     "weight": 0.383
     }
    ],
    "z": null,
@@ -5347,7 +5347,7 @@
      "objective": 33.4,
      "comparative": 25.3,
      "score": 29.3,
-     "weight": 0.381
+     "weight": 0.38
     },
     {
      "race": "2015-paso",
@@ -5442,7 +5442,7 @@
      "objective": 27.3,
      "comparative": 6.2,
      "score": 16.8,
-     "weight": 0.381
+     "weight": 0.38
     }
    ],
    "z": null,
