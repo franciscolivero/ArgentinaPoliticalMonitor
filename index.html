@@ -1266,21 +1266,76 @@
   })();
 
   // ===== Chart 01 — Milei vs Kicillof runoff (poll dots + smoothed average, 2026) =====
-  // Preferred source: encuestas_history.json, written daily by fetch_encuestar.py from the
-  // EncuestAR aggregator (same-origin, no CORS). Falls back to the embedded headToHead2026
-  // snapshot if the file is missing (e.g. opened straight off disk / offline).
+  // Sources: encuestas_history.json (EncuestAR aggregator, written daily by fetch_encuestar.py)
+  // plus the Milei-vs-Kicillof ballotage polls found in the press (runoff_matchups.csv, written
+  // daily by fetch_runoff_matchups.py). A press poll that EncuestAR already lists (same firm,
+  // within MATCH_DAYS) is dropped, so no poll counts twice. Press polls are drawn as open dots.
+  // The average is recomputed here over both sets, with the same kernel as fetch_encuestar.py
+  // (Gaussian, 16-day bandwidth, one point a week, archived polls left out).
+  // Falls back to the embedded headToHead2026 snapshot if the EncuestAR file is missing.
   (function(){
-    function render(src, live){
-      var polls=src.polls||[], avg=src.avg||{dates:[],milei:[],kicillof:[]};
+    var BW_DAYS=16, STEP_DAYS=7, MATCH_DAYS=10;
+    function dnum(d){ return Date.parse(d+'T00:00:00Z')/864e5; }
+    function dstr(n){ return new Date(n*864e5).toISOString().slice(0,10); }
+    function firmKey(f){
+      return (f||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+        .replace(/\b(consultora|consultores|consulting|asociados|grupo)\b/g,'').replace(/[^a-z0-9 ]/g,' ')
+        .trim().split(/\s+/)[0]||'';
+    }
+    function parseCSV(t){
+      var lines=t.replace(/\r/g,'').split('\n').filter(function(l){return l.trim();});
+      var head=lines.shift().split(',');
+      return lines.map(function(l){
+        var out=[], cur='', q=false;
+        for(var i=0;i<l.length;i++){ var ch=l[i];
+          if(ch=='"'){ q=!q; } else if(ch==',' && !q){ out.push(cur); cur=''; } else cur+=ch; }
+        out.push(cur);
+        var o={}; head.forEach(function(h,i){ o[h]=out[i]; }); return o;
+      });
+    }
+    // press polls not already in EncuestAR; identical figures within a week are one poll
+    function pressPolls(rows, enc){
+      var out=[];
+      rows.filter(function(r){ return r.opponent==='Kicillof' && isFinite(+r.milei) && isFinite(+r.opponent_share); })
+        .sort(function(a,b){ return a.end_date<b.end_date?-1:(a.end_date>b.end_date?1:0); })
+        .forEach(function(r){
+          var d=dnum(r.end_date), k=firmKey(r.firm), m=+r.milei, o=+r.opponent_share;
+          var inEnc=enc.some(function(p){ return firmKey(p.firm)===k && Math.abs(dnum(p.date)-d)<=MATCH_DAYS; });
+          var dup=out.some(function(p){ return Math.abs(dnum(p.date)-d)<=7 &&
+            ((p.milei===m && p.kicillof===o) || (firmKey(p.firm)===k)); });
+          if(!inEnc && !dup) out.push({date:r.end_date, firm:r.firm, milei:m, kicillof:o, archived:false, press:true, url:r.source});
+        });
+      return out;
+    }
+    function smooth(polls){
+      var comp=polls.filter(function(p){return !p.archived;});
+      if(comp.length<2) comp=polls.slice();
+      if(comp.length<2) return {dates:[],milei:[],kicillof:[]};
+      var xs=comp.map(function(p){return dnum(p.date);}), d0=Math.min.apply(null,xs), d1=Math.max.apply(null,xs);
+      var grid=[]; for(var g=d0; g<=d1; g+=STEP_DAYS) grid.push(g);
+      if(grid[grid.length-1]!==d1) grid.push(d1);
+      var out={dates:[],milei:[],kicillof:[]};
+      grid.forEach(function(g){
+        var sw=0, sm=0, sk=0;
+        comp.forEach(function(p,i){ var w=Math.exp(-0.5*Math.pow((xs[i]-g)/BW_DAYS,2)); sw+=w; sm+=w*p.milei; sk+=w*p.kicillof; });
+        if(sw>0){ out.dates.push(dstr(g)); out.milei.push(+(sm/sw).toFixed(1)); out.kicillof.push(+(sk/sw).toFixed(1)); }
+      });
+      return out;
+    }
+    function render(src, live, press){
+      var enc=src.polls||[];
+      press=press||[];
+      var polls=enc.concat(press).sort(function(a,b){return a.date<b.date?-1:(a.date>b.date?1:0);});
+      var avg=press.length?smooth(polls):(src.avg||{dates:[],milei:[],kicillof:[]});
       // dots: dim archived (incomplete-ficha) polls further so the eye tracks the average
-      function dots(key,color,label){
-        return {x:polls.map(function(p){return p.date;}),
-          y:polls.map(function(p){return p[key];}),
-          customdata:polls.map(function(p){return [p.firm, fmtDay(p.date), p.archived?T('idx.archived'):''];}),
-          mode:'markers', type:'scatter', name:label,
-          marker:{size:10,color:color,
-            opacity:polls.map(function(p){return p.archived?0.14:0.30;}),
-            line:{color:color,width:1}},
+      function dots(set,key,color,label,open){
+        return {x:set.map(function(p){return p.date;}),
+          y:set.map(function(p){return p[key];}),
+          customdata:set.map(function(p){return [p.firm, fmtDay(p.date), (p.archived?T('idx.archived'):'')+(p.press?T('idx.press'):'')];}),
+          mode:'markers', type:'scatter', name:label, legendgroup:key, showlegend:false,
+          marker:open
+            ? {size:9,symbol:'circle-open',color:color,opacity:0.65,line:{color:color,width:1.6}}
+            : {size:10,color:color,opacity:set.map(function(p){return p.archived?0.14:0.30;}),line:{color:color,width:1}},
           hovertemplate:'<b>'+label+'</b><br>%{customdata[0]} · %{customdata[1]}%{customdata[2]}<br>%{y:.1f}%<extra></extra>'};
       }
       function avgline(key,color,label){
@@ -1288,8 +1343,9 @@
           line:{color:color,width:3,shape:'spline',smoothing:0.6},
           hovertemplate:T('idx.pollAvg',{n:label})+'<br>%{y:.1f}%<extra></extra>'};
       }
-      var data=[dots('milei',C.milei,'Milei (LLA)'),dots('kicillof',C.kicillof,'Kicillof (FP)'),
-                avgline('milei',C.milei,'Milei'),avgline('kicillof',C.kicillof,'Kicillof')];
+      var data=[dots(enc,'milei',C.milei,'Milei (LLA)'),dots(enc,'kicillof',C.kicillof,'Kicillof (FP)')];
+      if(press.length) data.push(dots(press,'milei',C.milei,'Milei (LLA)',true),dots(press,'kicillof',C.kicillof,'Kicillof (FP)',true));
+      data.push(avgline('milei',C.milei,'Milei'),avgline('kicillof',C.kicillof,'Kicillof'));
       var lM=avg.milei[avg.milei.length-1], lK=avg.kicillof[avg.kicillof.length-1],
           lD=avg.dates[avg.dates.length-1];
       var ann=[];
@@ -1297,17 +1353,17 @@
       if(lD){
         ann.push({x:lD,y:lM,xanchor:'left',xshift:10,showarrow:false,text:'<b>Milei '+lM.toFixed(0)+'%</b>',font:{family:'Archivo',size:12.5,color:C.milei}});
         ann.push({x:lD,y:lK,xanchor:'left',xshift:10,showarrow:false,text:'<b>Kicillof '+lK.toFixed(0)+'%</b>',font:{family:'Archivo',size:12.5,color:C.kicillof}});
+        if(Math.abs(lM-lK)<2.5){ var hi=lM>=lK?0:1; ann[hi].yshift=8; ann[1-hi].yshift=-8; }
       }
       Plotly.newPlot('chart-h2h',data,
         lay({margin:{l:48,r:96,t:14,b:40},
           yaxis:{ticksuffix:'%',range:[25,58],gridcolor:'#E9EEF3',linecolor:C.line,tickfont:{size:11,color:C.muted}},
           xaxis:{type:'date',range:xspan([polls.map(function(p){return p.date;}),avg.dates]),gridcolor:'#E9EEF3',linecolor:C.line,tickfont:{size:11,color:C.muted}},
           annotations:ann}),CONFIG);
-      var n=polls.length;
       ledger('ledger-h2h',[
-        (live?'Live source: <b>EncuestAR</b> (auto-updated daily)':'Source: <b>EncuestAR</b> · embedded fallback'),
-        n+' ballotage polls · dots = individual firms · line = smoothed average',
-        'Ballotage-only scenario, one methodology, so dots are comparable']);
+        (live?'Live sources: <b>EncuestAR</b> + <b>press</b> (auto-updated daily)':'Source: <b>EncuestAR</b> · embedded fallback'),
+        enc.length+' EncuestAR polls (filled dots)'+(press.length?' · '+press.length+' press polls not in EncuestAR (open dots)':''),
+        'Ballotage-only scenario · line = smoothed average of all polls']);
     }
     // embedded fallback rebuilt from the curated headToHead2026 block
     function embedded(){
@@ -1315,9 +1371,12 @@
       return {polls:(h.polls||[]).map(function(p){return {date:p.date,firm:p.firm,milei:p.milei,kicillof:p.kicillof,archived:false};}),
               avg:h.avg||{dates:[],milei:[],kicillof:[]}};
     }
+    var csv=fetch('runoff_matchups.csv',{cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(parseCSV).catch(function(){ return []; });
     fetch('encuestas_history.json',{cache:'no-store'})
       .then(function(r){ if(!r.ok) throw 0; return r.json(); })
-      .then(function(j){ if(!(j.polls&&j.polls.length)) throw 0; render(j,true); })
+      .then(function(j){ if(!(j.polls&&j.polls.length)) throw 0;
+        return csv.then(function(rows){ render(j,true,pressPolls(rows,j.polls)); }); })
       .catch(function(){ render(embedded(),false); });
   })();
 
