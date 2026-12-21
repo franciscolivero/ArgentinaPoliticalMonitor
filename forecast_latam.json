@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:51:16Z",
+ "updated": "2026-12-21T20:21:11Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180458,
-    0.18515121218838854
+    -6.491552207180453,
+    0.18515121218838843
    ]
   },
   "lambda": 0.03,
@@ -44,16 +44,16 @@
    "iso": "MX",
    "country": "Mexico",
    "president": "Claudia Sheinbaum",
-   "approval": 67.6,
-   "approval_asof": "2026-12-14",
+   "approval": 65.7,
+   "approval_asof": "2026-12-17",
    "next_election": "2030-06-02",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.4,
-   "p_model": 0.664,
-   "model_logit_sd": 0.63,
+   "p_model": 0.642,
+   "model_logit_sd": 0.59,
    "weight_model": 0.54,
-   "p": 0.565
+   "p": 0.553
   },
   {
    "iso": "CR",
@@ -179,16 +179,16 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 38.4,
-   "approval_asof": "2026-12-12",
+   "approval": 37.5,
+   "approval_asof": "2026-12-16",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.281,
-   "model_logit_sd": 0.36,
+   "p_model": 0.271,
+   "model_logit_sd": 0.37,
    "weight_model": 0.38,
-   "p": 0.385
+   "p": 0.381
   },
   {
    "iso": "PA",
@@ -224,16 +224,16 @@
    "iso": "CL",
    "country": "Chile",
    "president": "José Antonio Kast",
-   "approval": 21.8,
+   "approval": 21.6,
    "approval_asof": "2026-12-18",
    "next_election": "2029-11-18",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.14,
+   "p_model": 0.139,
    "model_logit_sd": 0.66,
    "weight_model": 0.64,
-   "p": 0.251
+   "p": 0.25
   },
   {
    "iso": "GT",
