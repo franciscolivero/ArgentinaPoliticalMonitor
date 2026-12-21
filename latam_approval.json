@@ -1883,13 +1883,31 @@
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     },
     {
+     "date": "2026-12-17",
+     "firm": "Black & White",
+     "approve": 18.0,
+     "disapprove": 69.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
      "date": "2026-12-18",
      "firm": "Criteria",
      "approve": 19.0,
-     "disapprove": null,
+     "disapprove": 72.0,
      "approx": false,
-     "origin": "news",
-     "source": "https://www.nuevopoder.cl/criteria-aprobacion-de-kast-sigue-en-19-y-desempleo-principal-preocupacion-de-chilenos/"
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "Cadem",
+     "approve": 21.0,
+     "disapprove": 75.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     }
    ],
    "country": "Chile",
@@ -1976,14 +1994,14 @@
       27.7,
       26.6,
       25.7,
-      25.0,
+      24.9,
       24.3,
       23.7,
       23.2,
-      22.8,
-      22.3,
-      21.9,
-      21.8
+      22.7,
+      22.2,
+      21.8,
+      21.6
      ]
     },
     "disapprove": {
@@ -2028,7 +2046,8 @@
       "2026-11-25",
       "2026-12-02",
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-16",
+      "2026-12-18"
      ],
      "values": [
       41.6,
@@ -2062,16 +2081,17 @@
       59.1,
       60.2,
       61.5,
-      62.7,
+      62.6,
       63.7,
       64.7,
       65.5,
       66.3,
-      66.9,
-      67.4,
-      67.9,
-      68.2,
-      68.3
+      67.0,
+      67.6,
+      68.1,
+      68.5,
+      68.9,
+      69.0
      ]
     }
    }
@@ -2899,6 +2919,15 @@
      "approx": false,
      "origin": "news",
      "source": "https://caretas.pe/politica/desaprobacion-de-keiko-fujimori-sube-a-casi-60-gestion-en-seguridad-y-el-nino-entre-las-mayores-desilusiones-encuesta-cpi/"
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Datum",
+     "approve": 34.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://www.americatv.com.pe/noticias/actualidad/datum-aprobacion-keiko-fujimori-cae-al-34-diciembre-n525546"
     }
    ],
    "country": "Peru",
@@ -2926,7 +2955,7 @@
       "2026-11-25",
       "2026-12-02",
       "2026-12-09",
-      "2026-12-12"
+      "2026-12-16"
      ],
      "values": [
       54.3,
@@ -2941,14 +2970,14 @@
       44.6,
       44.2,
       43.9,
-      43.7,
-      43.3,
-      42.8,
-      42.1,
-      41.1,
-      40.0,
-      38.9,
-      38.4
+      43.6,
+      43.2,
+      42.7,
+      41.9,
+      40.8,
+      39.7,
+      38.5,
+      37.5
      ]
     },
     "disapprove": {
@@ -4540,6 +4569,15 @@
      "approx": false,
      "origin": "news",
      "source": "https://quierotv.mx/2026/12/16/sheinbaum-aprobacion-llega-a-68-tras-anuncio-de-aumento-al-salario-minimo"
+    },
+    {
+     "date": "2026-12-17",
+     "firm": "Mitofsky",
+     "approve": 58.9,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZEVHUk5VZk1ZNXZXc2JQVi1UbnQtb3c4dDdnTHU2dE1RSk5PLXhqNGNyelJXdlJZa0NtMGZ5eG1VMWFkMHV6ekNSVWxRNTVYbUxDdGpjbkRHU3hzaDl0NWl1UHozeS1KN2N3RTdkcXU0Vmk4YU43QTVWVWJDeXVBZWFsMlgtckZfOElnRWVNeUI0ckFhbDIyR250LVZVeVlkTEVxLUthU1VXNnNvb2JNUHBEMGtsRkh5?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Mexico",
@@ -4650,7 +4688,7 @@
       "2026-11-29",
       "2026-12-06",
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-17"
      ],
      "values": [
       80.3,
@@ -4747,15 +4785,15 @@
       67.9,
       67.6,
       67.3,
-      67.1,
-      66.9,
-      66.9,
       67.0,
-      67.1,
-      67.3,
-      67.4,
-      67.6,
-      67.6
+      66.9,
+      66.8,
+      66.7,
+      66.7,
+      66.5,
+      66.3,
+      66.0,
+      65.7
      ]
     },
     "disapprove": {
@@ -8946,7 +8984,7 @@
      "date": "2026-12-13",
      "firm": "Ipespe",
      "approve": 50.0,
-     "disapprove": null,
+     "disapprove": 47.0,
      "approx": true,
      "origin": "news",
      "source": "https://www.brasil247.com/brasil/lula-chega-ao-fim-do-terceiro-mandato-com-50-de-aprovacao-aponta-pesquisa-ipespe/"
@@ -9146,7 +9184,7 @@
       "2026-11-27",
       "2026-12-04",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-13"
      ],
      "values": [
       49.0,
@@ -9202,14 +9240,14 @@
       49.4,
       49.2,
       48.9,
-      48.5,
-      48.0,
-      47.5,
+      48.4,
+      47.9,
+      47.4,
       47.0,
-      46.7,
+      46.8,
       46.6,
-      46.5,
-      46.5
+      46.6,
+      46.6
      ]
     }
    }
@@ -11214,6 +11252,6 @@
    }
   }
  },
- "updated": "2026-12-20T16:06:25Z",
+ "updated": "2026-12-21T20:13:22Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
