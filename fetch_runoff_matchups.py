@@ -22,7 +22,12 @@ How it works
   6. The fieldwork end date is read when the article gives it ("entre el 21 y el 24 de agosto");
      otherwise publication date − 5 days, flagged date_approx=1.
   7. Duplicates are dropped: same pollster and rival, within 20 days, Milei's two-way share within
-     1.5 points (this also folds "total" and "valid votes only" versions of the same poll).
+     1.5 points (this also folds "total" and "valid votes only" versions of the same poll). The same
+     two figures for the same rival under two pollsters are one poll read twice: the reading whose
+     pollster is named closest to the numbers wins, and a copy of a stored poll is never added.
+     Only the story is read (related-news boxes and the next story of an infinite scroll are cut),
+     and pollster names that are also ordinary words ("Dicen", "Tendencias") count only when
+     capitalised.
   Hand-entered rows (origin=manual) are never changed.
 
 Usage:
@@ -104,6 +109,11 @@ def fold(s):
     return "".join(unicodedata.normalize("NFKD", c)[0].lower() if c.strip() else c for c in s)
 
 
+# Pollster names that are also ordinary words ("los números dicen", "las tendencias"): they count
+# as a pollster only when the article writes them with a capital letter.
+COMMON_WORD_FIRMS = {"dicen", "tendencias", "proyeccion", "circuitos", "afiches", "trends", "fixer", "aragon"}
+
+
 def firm_patterns():
     table = dict(FIRM_EXTRA)
     try:
@@ -116,7 +126,8 @@ def firm_patterns():
     pats = []
     for alias, canon in sorted(table.items(), key=lambda kv: -len(kv[0])):
         if len(alias) >= 4:
-            pats.append((re.compile(r"(?<![a-z])" + re.escape(alias) + r"(?![a-z])"), canon))
+            pats.append((re.compile(r"(?<![a-z])" + re.escape(alias) + r"(?![a-z])"), canon,
+                         alias in COMMON_WORD_FIRMS))
     return pats
 
 
@@ -227,18 +238,25 @@ def fieldwork_end(text, pub, pos=None):
     return pub - datetime.timedelta(days=5), True
 
 
-def firm_near(f, pos, pats):
-    best = None
-    for rx, canon in pats:
+def firm_near(f, pos, pats, text=None):
+    """(pollster, distance in characters to the numbers): the one named closest before `pos`,
+    else the first one named after it."""
+    def hits(rx, common):
         for m in rx.finditer(f):
+            if common and text is not None and not text[m.start()].isupper():
+                continue            # "dicen" the verb, not Dicen the pollster
+            yield m
+    best = None
+    for rx, canon, common in pats:
+        for m in hits(rx, common):
             if m.start() <= pos and (best is None or m.start() > best[0]):
                 best = (m.start(), canon)
     if best is None:   # named only after the numbers
-        for rx, canon in pats:
-            m = rx.search(f)
+        for rx, canon, common in pats:
+            m = next(hits(rx, common), None)
             if m and (best is None or m.start() < best[0]):
                 best = (m.start(), canon)
-    return best[1] if best else None
+    return (best[1], abs(pos - best[0])) if best else (None, None)
 
 
 # ---------- fetching ----------
@@ -278,11 +296,18 @@ def article_text(url):
     soup = BeautifulSoup(r.content, "lxml")
     for t in soup(["script", "style", "nav", "footer", "aside", "form"]):
         t.decompose()
-    root = soup.find("article") or soup.body or soup
+    # related-news boxes, "most read" lists and the next story of an infinite scroll carry other
+    # polls; reading them is how one outlet's page lent another pollster's figures to Haime
+    for t in soup.find_all(True, attrs={"class": RELATED_RX}) + soup.find_all(True, attrs={"id": RELATED_RX}):
+        t.decompose()
+    root = (soup.find(attrs={"itemprop": "articleBody"}) or soup.find("article")
+            or soup.find("main") or soup.body or soup)
     parts = [el.get_text(" ", strip=True) for el in root.find_all(["h1", "h2", "h3", "p", "li"])]
     return "\n".join(p for p in parts if p)
 
 
+RELATED_RX = re.compile(r"relacionad|related|recomend|mas-?leid|most-?read|te-puede|tambien|"
+                        r"sidebar|widget|newsletter|next-?article|siguiente|outbrain|taboola", re.I)
 RELEVANT = re.compile(r"balotaje|ballotage|segunda vuelta|mano a mano|escenario", re.I)
 MAX_ARTICLES = 40          # per run; the 21-day lookback means anything missed today is retried tomorrow
 MAX_GOOGLE_DECODES = 15    # decoding a Google News link takes a request of its own
@@ -368,11 +393,11 @@ def main():
         f = fold(text)
         for rival, mil, riv, pos in pairs:
             end, approx = fieldwork_end(text, pub, pos)
-            firm = firm_near(f, pos, pats)
+            firm, dist = firm_near(f, pos, pats, text)
             if firm:
                 found.append({"end_date": end.isoformat(), "firm": firm, "opponent": rival, "milei": fmt(mil),
                               "opponent_share": fmt(riv), "date_approx": "1" if approx else "0",
-                              "origin": "news", "source": url})
+                              "origin": "news", "source": url, "_dist": dist})
     # one reading per poll: group what the press reported for the same pollster and rival within
     # MATCH_DAYS; keep the figure most outlets agree on (ties: the one with fewer undecided, i.e.
     # the full-sample number rather than a subgroup), and nothing if the poll is already stored.
@@ -387,8 +412,22 @@ def main():
                 break
         else:
             groups.append([r])
+    # The same two figures for the same rival within MATCH_DAYS under two pollsters are one poll
+    # read twice (a page that also carried another story): keep the reading whose pollster is
+    # named closest to the numbers, and never one that copies a poll already stored.
+    def twin(a, b):
+        return a["firm"] != b["firm"] and a["opponent"] == b["opponent"] and \
+            float(a["milei"]) == float(b["milei"]) and float(a["opponent_share"]) == float(b["opponent_share"]) and \
+            abs((datetime.date.fromisoformat(a["end_date"]) - datetime.date.fromisoformat(b["end_date"])).days) <= MATCH_DAYS
     for g in groups:
         if any(same(r, g[0]) for r in rows):
+            continue
+        if any(twin(r, g[0]) for r in rows):
+            print(f"    · skip {g[0]['firm']} {g[0]['end_date']}: same figures already stored under another pollster")
+            continue
+        rivals = [h for h in groups if h is not g and twin(h[0], g[0])]
+        if rivals and min(r["_dist"] for r in g) > min(r["_dist"] for h in rivals for r in h):
+            print(f"    · skip {g[0]['firm']} {g[0]['end_date']}: same figures read closer to another pollster")
             continue
         def support(c):
             return sum(abs(two_way(c["milei"], c["opponent_share"]) - two_way(o["milei"], o["opponent_share"])) <= 1.5
