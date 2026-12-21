@@ -1773,7 +1773,7 @@
   (function(){
     var SLUG='argentina-presidential-election-winner';
     var GAMMA='https://gamma-api.polymarket.com/events?slug='+SLUG;
-    var HIST='https://clob.polymarket.com/prices-history';
+    var HIST='https://data-api.polymarket.com/v2/prices-history';  // CLOB /prices-history retired (410) Dec 2026
     var MAXN=4;  // number of leading candidates to plot
 
     function cleanName(s){ return (s||'').replace(/\s*\(.*$/,'').replace(/^Will\s+/i,'').replace(/\s+win.*$/i,'').trim(); }
@@ -1788,7 +1788,7 @@
       var traces=[], ann=[];
       series.forEach(function(s){
         var xs=s.points.map(function(p){return p[0];}), ys=s.points.map(function(p){return p[1];});
-        traces.push({x:xs,y:ys,mode:'lines',name:s.name,type:'scatter',
+        traces.push({x:xs,y:ys,mode:(xs.length<8?'lines+markers':'lines'),marker:{size:6,color:s.color},name:s.name,type:'scatter',
           line:{color:s.color, width:(/Milei/.test(s.name)?3:2), shape:'spline', smoothing:0.4},
           hovertemplate:'<b>'+s.name+'</b><br>%{x|%d %b %Y}: %{y:.0f}%<extra></extra>'});
         var last=ys.length?ys[ys.length-1]:null, lastx=xs.length?xs[xs.length-1]:null;
@@ -1832,7 +1832,7 @@
     // ---- preferred: committed history file (written server-side by the GitHub Action, no CORS) ----
     function fromHistoryFile(){
       return getJSON('polymarket_history.json').then(function(j){
-        var series=(j.candidates||[]).filter(function(c){return c.points&&c.points.length>1;})
+        var series=(j.candidates||[]).filter(function(c){return c.points&&c.points.length>0;})
           .map(function(c){return {name:c.name, color:candColor(c.name), points:c.points};});
         if(!series.length) throw 0;
         drawSeries(series); markSource('file');
@@ -1850,9 +1850,16 @@
         mk.sort(function(a,b){ return b.price-a.price; });
         var pick=mk.slice(0,MAXN);
         return Promise.all(pick.map(function(c){
-          return getJSON(HIST+'?market='+c.token+'&interval=max&fidelity=1440')
+          return getJSON(HIST+'?token_id='+c.token+'&interval=max&bucket_seconds=86400')
             .then(function(h){
-              var pts=(h.history||[]).map(function(d){ return [new Date(d.t*1000).toISOString().slice(0,10), +(d.p*100).toFixed(1)]; });
+              var rows=(h&&(h.data||h.history))||[], byDay={};
+              rows.forEach(function(d){
+                var t=d.timestamp!=null?d.timestamp:d.t, p=+(d.price!=null?d.price:d.p);
+                if(t==null||!isFinite(p)) return;
+                var day=(typeof t==='string'&&!/^\d+$/.test(t))?t.slice(0,10):new Date((+t>1e11?+t:+t*1000)).toISOString().slice(0,10);
+                byDay[day]=+(p<=1?p*100:p).toFixed(1);
+              });
+              var pts=Object.keys(byDay).sort().map(function(k){ return [k,byDay[k]]; });
               return {name:c.name, color:candColor(c.name), points:pts};
             }).catch(function(){ return {name:c.name, color:candColor(c.name), points:[]}; });
         }));
