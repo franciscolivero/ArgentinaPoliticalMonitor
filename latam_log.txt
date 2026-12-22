@@ -1,4 +1,4 @@
-run 2026-12-21 20:13 UTC · 5 new poll(s)
+run 2026-12-22 17:59 UTC · 2 new poll(s)
 
 CL Chile        211 polls  manual 12, news 39, pollster 14, wikipedia 146
 BO Bolivia       23 polls  manual 13, news 10
@@ -10,7 +10,7 @@ EC Ecuador       33 polls  manual 11, news 8, wikipedia 14
 SV El Salvador   34 polls  manual 17, news 9, pollster 1, wikipedia 7
 PA Panama        14 polls  manual 14
 GT Guatemala     15 polls  manual 13, wikipedia 2
-BR Brazil       160 polls  manual 14, news 146
+BR Brazil       161 polls  manual 14, news 147
 HN Honduras       9 polls  manual 9
 UY Uruguay       51 polls  manual 9, news 10, wikipedia 32
 PY Paraguay      12 polls  manual 12
@@ -22,9 +22,6 @@ log:
   · CL Cadem: 4 new wave(s) from 4 unread PDF(s)
   · CL Criteria: listing failed (401 Client Error: Unauthorized for url: https://www.criteria.cl/wp-json/wp/v2/media?search=Agenda_Criteria&per_page=100&page=1&mime_type=application%2Fpdf&after=2026-03-11T00%3A00%3A00)
   · CL Criteria: 0 new wave(s) from 0 unread PDF(s)
-  + CL Cadem ≈2026-12-18: 21.0/75.0 [wikipedia]
-  ~ CL Criteria 2026-12-18: replaced press copy with wikipedia
-  + CL Black & White ≈2026-12-17: 18.0/69.0 [wikipedia]
   · MX Wikipedia Opinion_polling_on_the_Sheinbaum_presidency: 55 rows
   · EC Wikipedia (es) Segundo_gobierno_de_Daniel_Noboa: 14 rows
   · SV Wikipedia Opinion_polling_on_the_Nayib_Bukele_presidency: 26 rows
@@ -32,20 +29,24 @@ log:
   · UY Wikipedia (es) Gobierno_de_Yamandú_Orsi: 32 rows
   · CID Gallup SV 2026-10-27: 94.0%
   · CID Gallup CR 2026-08-17: 74.0%
-  · Google News: 3198 unique articles read
+  · CB Global Data listing failed (Expecting value: line 1 column 1 (char 0))
+  · Google News: 3221 unique articles read
+  · google articles CR: 1 read, 0 poll reading(s)
   · google articles CO: 1 read, 0 poll reading(s)
-  · google articles PE: 1 read, 1 poll reading(s)
-  · google articles MX: 4 read, 1 poll reading(s)
+  · google articles PE: 2 read, 0 poll reading(s)
+  · google articles UY: 1 read, 1 poll reading(s)
+  · google articles MX: 4 read, 0 poll reading(s)
   · google articles BR: 4 read, 3 poll reading(s)
-  · google articles CL: 4 read, 2 poll reading(s)
-  · google articles: 14 read in 18s
-  + PE Datum ≈2026-12-16: 34.0/None [news]
-  · articles PE: 1 read, 1 poll reading(s)
-  · articles MX: 4 read, 0 poll reading(s)
-  · articles BR: 3 read, 2 poll reading(s)
-  · articles CL: 6 read, 3 poll reading(s)
-  · articles: 11 articles read in 24s
+  · google articles CL: 4 read, 1 poll reading(s)
+  · google articles: 17 read in 29s
+  + BR Paraná Pesquisas ≈2026-11-21: 61.0/None [news]
+  · articles CR: 1 read, 0 poll reading(s)
+  · articles DO: 1 read, 0 poll reading(s)
+  · articles MX: 2 read, 0 poll reading(s)
+  · articles CL: 6 read, 6 poll reading(s)
+  · articles: 9 articles read in 21s
   · MX Pollster not named (press) ≈2026-02-22: skipped press reading (approve 56.0 vs median 69.2 of 37 polls)
+  · CL Panel Ciudadano UDD ≈2026-03-11: skipped press reading (approve 78.0 vs median 40.0 of 76 polls)
   · BO Pollster not named (press) ≈2026-04-01: skipped press reading (approve 27.0 vs median 52.9 of 13 polls)
   · UY Factum ≈2026-05-14: skipped press reading (approve 8.0 vs median 29.0 of 19 polls)
   · UY Pollster not named (press) ≈2026-05-30: skipped press reading (approve 48.0 vs median 26.0 of 17 polls)
@@ -63,8 +64,8 @@ log:
   · UY Factum ≈2026-08-27: skipped press reading (approve 55.0 vs median 26.0 of 20 polls)
   · BO Pollster not named (press) ≈2026-08-29: skipped press reading (approve 21.0 vs median 41.1 of 9 polls)
   · BO Ipsos Ciesmori ≈2026-08-30: skipped press reading (approve 21.0 vs median 41.1 of 9 polls)
-  · BR PoderData ≈2026-09-14: skipped press reading (approve 75.0 vs median 47.3 of 98 polls)
-  · BR Real Time Big Data ≈2026-09-25: skipped press reading (approve 79.0 vs median 47.6 of 95 polls)
+  · BR PoderData ≈2026-09-14: skipped press reading (approve 75.0 vs median 47.4 of 99 polls)
+  · BR Real Time Big Data ≈2026-09-25: skipped press reading (approve 79.0 vs median 47.7 of 96 polls)
   · CO Pollster not named (press) ≈2026-09-26: skipped press reading (approve 72.4 vs median 49.7 of 15 polls)
   · CL Cadem ≈2026-10-04: skipped press reading (approve 65.0 vs median 29.0 of 117 polls)
   · PE Pollster not named (press) ≈2026-10-10: skipped press reading (approve 28.3 vs median 43.3 of 42 polls)
@@ -75,14 +76,15 @@ log:
   · CR Pollster not named (press) ≈2026-10-17: skipped press reading (approve 72.8 vs median 59.0 of 10 polls)
   · CL Cadem ≈2026-10-21: skipped press reading (approve 92.0 vs median 28.2 of 103 polls)
   · CL Cadem ≈2026-10-22: skipped press reading (approve 92.0 vs median 28.2 of 102 polls)
+  · CL Criteria ≈2026-10-23: skipped press reading (approve 64.0 vs median 28.2 of 101 polls)
   · CL Pulso Ciudadano ≈2026-10-28: skipped press reading (approve 67.5 vs median 28.1 of 98 polls)
   · CL Pulso Ciudadano ≈2026-10-28: skipped press reading (approve 67.5 vs median 28.1 of 98 polls)
   · CL Criteria ≈2026-10-28: skipped press reading (approve 65.0 vs median 28.1 of 98 polls)
-  · CL Pulso Ciudadano ≈2026-10-28: skipped press reading (approve 67.5 vs median 28.1 of 98 polls)
   · CL Criteria ≈2026-10-30: skipped press reading (approve 65.0 vs median 28.1 of 96 polls)
   · CL Black White ≈2026-11-02: skipped press reading (approve 68.0 vs median 28.1 of 96 polls)
   · CL Criteria ≈2026-11-04: skipped press reading (approve 67.0 vs median 28.0 of 94 polls)
   · CL Criteria ≈2026-11-04: skipped press reading (approve 67.0 vs median 28.0 of 94 polls)
+  · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 28.0 of 93 polls)
   · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 28.0 of 93 polls)
   · CL Cadem ≈2026-11-05: skipped press reading (approve 68.0 vs median 28.0 of 93 polls)
   · CL Criteria ≈2026-11-06: skipped press reading (approve 67.0 vs median 28.0 of 92 polls)
@@ -92,7 +94,6 @@ log:
   · CL Criteria ≈2026-11-13: skipped press reading (approve 72.0 vs median 28.0 of 88 polls)
   · CL Criteria ≈2026-11-18: skipped press reading (approve 68.0 vs median 28.0 of 87 polls)
   · CL Cadem ≈2026-11-19: skipped press reading (approve 69.0 vs median 28.0 of 87 polls)
-  · CL Cadem ≈2026-11-19: skipped press reading (approve 69.0 vs median 28.0 of 87 polls)
   · CL Criteria ≈2026-11-25: skipped press reading (approve 68.0 vs median 27.0 of 80 polls)
   · CL Pulso Ciudadano ≈2026-11-25: skipped press reading (approve 67.5 vs median 27.0 of 80 polls)
   · CL Pulso Ciudadano ≈2026-11-25: skipped press reading (approve 60.8 vs median 27.0 of 80 polls)
@@ -101,11 +102,8 @@ log:
   · CL Criteria ≈2026-11-27: skipped press reading (approve 64.0 vs median 27.0 of 77 polls)
   · CL CEP ≈2026-11-27: skipped press reading (approve 69.0 vs median 27.0 of 77 polls)
   · CL Criteria ≈2026-12-02: skipped press reading (approve 74.0 vs median 26.0 of 75 polls)
-  · BO Pollster not named (press) ≈2026-12-05: skipped press reading (approve 22.0 vs median 40.7 of 4 polls)
   · BO Pollster not named (press) ≈2026-12-06: skipped press reading (approve 22.0 vs median 40.7 of 4 polls)
   · VE Pollster not named (press) ≈2026-12-08: skipped press reading (approve 63.0 vs median 28.8 of 7 polls)
   · PE Pollster not named (press) ≈2026-12-09: skipped press reading (approve 55.0 vs median 42.0 of 35 polls)
-  · CL Cadem ≈2026-12-11: skipped press reading (approve 73.0 vs median 25.5 of 70 polls)
   · PE CPI ≈2026-12-14: skipped press reading (approve 59.2 vs median 40.0 of 29 polls)
-  + MX Mitofsky ≈2026-12-17: 58.9/None [news]
   · Google News queries failed: 0

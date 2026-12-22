@@ -8864,6 +8864,15 @@
      "origin": "manual"
     },
     {
+     "date": "2026-11-21",
+     "firm": "Paraná Pesquisas",
+     "approve": 61.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://abcdoabc.com.br/gilvan-aprovacao-74-santo-andre-pesquisa/"
+    },
+    {
      "date": "2026-11-25",
      "firm": "Quaest",
      "approve": 48.0,
@@ -9107,19 +9116,19 @@
       46.7,
       46.1,
       45.6,
+      45.3,
       45.2,
-      45.1,
-      45.2,
-      45.5,
-      46.0,
-      46.6,
-      47.3,
-      47.8,
-      48.1,
-      48.2,
-      48.3,
-      48.3,
-      48.3
+      45.4,
+      45.9,
+      46.7,
+      47.7,
+      48.7,
+      49.4,
+      49.7,
+      49.8,
+      49.7,
+      49.5,
+      49.4
      ]
     },
     "disapprove": {
@@ -11252,6 +11261,6 @@
    }
   }
  },
- "updated": "2026-12-21T20:13:22Z",
+ "updated": "2026-12-22T17:59:10Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
