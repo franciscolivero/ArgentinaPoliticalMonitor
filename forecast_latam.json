@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:38:43Z",
+ "updated": "2026-12-22T18:04:21Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180453,
-    0.18515121218838843
+    -6.491552207180458,
+    0.18515121218838854
    ]
   },
   "lambda": 0.03,
@@ -101,6 +101,21 @@
    "p": 0.441
   },
   {
+   "iso": "BR",
+   "country": "Brazil",
+   "president": "Luiz Inácio Lula da Silva",
+   "approval": 49.4,
+   "approval_asof": "2026-12-13",
+   "next_election": "2030-10-06",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 3.8,
+   "p_model": 0.422,
+   "model_logit_sd": 0.33,
+   "weight_model": 0.48,
+   "p": 0.436
+  },
+  {
    "iso": "CO",
    "country": "Colombia",
    "president": "Abelardo de la Espriella",
@@ -114,21 +129,6 @@
    "model_logit_sd": 0.33,
    "weight_model": 0.55,
    "p": 0.432
-  },
-  {
-   "iso": "BR",
-   "country": "Brazil",
-   "president": "Luiz Inácio Lula da Silva",
-   "approval": 48.3,
-   "approval_asof": "2026-12-13",
-   "next_election": "2030-10-06",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 3.8,
-   "p_model": 0.406,
-   "model_logit_sd": 0.32,
-   "weight_model": 0.48,
-   "p": 0.428
   },
   {
    "iso": "EC",
