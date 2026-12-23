@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:29:40Z",
+ "updated": "2026-12-23T18:00:11Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -104,16 +104,16 @@
    "iso": "BR",
    "country": "Brazil",
    "president": "Luiz Inácio Lula da Silva",
-   "approval": 49.4,
-   "approval_asof": "2026-12-13",
+   "approval": 49.7,
+   "approval_asof": "2026-12-19",
    "next_election": "2030-10-06",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.8,
-   "p_model": 0.422,
+   "p_model": 0.426,
    "model_logit_sd": 0.33,
    "weight_model": 0.48,
-   "p": 0.436
+   "p": 0.438
   },
   {
    "iso": "CO",
@@ -179,16 +179,16 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 37.5,
-   "approval_asof": "2026-12-16",
+   "approval": 35.9,
+   "approval_asof": "2026-12-17",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.271,
-   "model_logit_sd": 0.37,
+   "p_model": 0.254,
+   "model_logit_sd": 0.39,
    "weight_model": 0.38,
-   "p": 0.381
+   "p": 0.374
   },
   {
    "iso": "PA",
@@ -224,16 +224,16 @@
    "iso": "CL",
    "country": "Chile",
    "president": "José Antonio Kast",
-   "approval": 21.6,
+   "approval": 21.4,
    "approval_asof": "2026-12-18",
    "next_election": "2029-11-18",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.139,
-   "model_logit_sd": 0.66,
+   "p_model": 0.138,
+   "model_logit_sd": 0.67,
    "weight_model": 0.64,
-   "p": 0.25
+   "p": 0.249
   },
   {
    "iso": "GT",
