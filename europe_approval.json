@@ -7506,6 +7506,15 @@
      "origin": "manual"
     },
     {
+     "date": "2026-10-30",
+     "firm": "Sociometrica",
+     "approve": 26.7,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://www.moncloa.com/2026/11/03/brecha-desaprobacion-sanchez-feijoo-3460476/",
+     "origin": "news"
+    },
+    {
      "date": "2026-11-01",
      "firm": "SocioMétrica",
      "approve": 26.7,
@@ -7926,19 +7935,19 @@
       30.5,
       30.5,
       30.6,
+      30.5,
+      30.5,
       30.6,
-      30.6,
-      30.7,
-      31.1,
-      31.8,
+      30.8,
+      31.2,
+      31.9,
       32.7,
-      33.9,
-      35.1,
-      36.1,
-      36.9,
-      37.3,
-      37.7,
-      37.8
+      33.6,
+      34.5,
+      35.2,
+      35.9,
+      36.4,
+      36.6
      ]
     },
     "disapprove": {
@@ -10278,6 +10287,6 @@
    }
   }
  },
- "updated": "2026-12-23T18:11:10Z",
+ "updated": "2026-12-24T17:55:32Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
