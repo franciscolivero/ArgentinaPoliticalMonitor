@@ -1,15 +1,15 @@
-11/38 charts published
-  ✓ ar-runoff: https://datawrapper.dwcdn.net/DG8e6/76/
-  ✓ ar-espacio: https://datawrapper.dwcdn.net/6mul2/76/
-  ✓ ar-alianza: https://datawrapper.dwcdn.net/h9457/76/
-  ✓ ar-approval: https://datawrapper.dwcdn.net/KF748/75/
-  ✓ ar-icg: https://datawrapper.dwcdn.net/oF6mg/75/
-  ✓ ar-icg-comp: https://datawrapper.dwcdn.net/eoZvu/75/
-  ✓ ar-icg-pres: https://datawrapper.dwcdn.net/W9JHs/75/
-  ✓ ar-icg-votes: https://datawrapper.dwcdn.net/b2IuX/75/
-  ✓ ar-polymarket: https://datawrapper.dwcdn.net/9p7Rn/75/
-  ✓ ar-governors: https://datawrapper.dwcdn.net/Otsj8/75/
-  ✓ ar-prov-shift: https://datawrapper.dwcdn.net/KoMp9/43/
+0/38 charts published
+  ! ar-runoff: POST /charts/DG8e6/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-espacio: POST /charts/6mul2/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-alianza: POST /charts/h9457/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-approval: POST /charts/KF748/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-icg: POST /charts/oF6mg/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-icg-comp: POST /charts/eoZvu/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-icg-pres: POST /charts/W9JHs/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-icg-votes: POST /charts/b2IuX/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-polymarket: POST /charts/9p7Rn/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-governors: POST /charts/Otsj8/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ! ar-prov-shift: POST /charts/KoMp9/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! ar-forecast: POST /charts/aXRSz/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! latam-forecast: POST /charts/XjAXr/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! latam-ranking: POST /charts/qkV1I/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}

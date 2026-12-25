@@ -4,7 +4,7 @@
   "title": "Milei vs. Kicillof: intención de voto en un ballotage",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/DG8e6/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/DG8e6/76/",
   "style_version": 5,
   "type": "d3-lines"
@@ -14,7 +14,7 @@
   "title": "Intención de voto nacional por espacio",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/6mul2/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/6mul2/76/",
   "style_version": 5,
   "type": "d3-lines"
@@ -24,7 +24,7 @@
   "title": "Si La Libertad Avanza y el PRO fueran juntos",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/h9457/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/h9457/76/",
   "style_version": 5,
   "type": "d3-lines"
@@ -34,7 +34,7 @@
   "title": "Aprobación de Javier Milei, promedio de encuestas",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/KF748/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/KF748/75/",
   "style_version": 5,
   "type": "d3-lines"
@@ -44,7 +44,7 @@
   "title": "Índice de Confianza en el Gobierno (UTDT)",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/oF6mg/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/oF6mg/75/",
   "style_version": 5,
   "type": "d3-lines"
@@ -54,7 +54,7 @@
   "title": "Componentes del ICG",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/eoZvu/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/eoZvu/75/",
   "style_version": 5,
   "type": "d3-lines"
@@ -64,7 +64,7 @@
   "title": "Confianza en el gobierno por presidente, según mes de gestión",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/W9JHs/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/W9JHs/75/",
   "style_version": 5,
   "type": "d3-lines"
@@ -74,7 +74,7 @@
   "title": "Confianza en el gobierno y voto del oficialismo, 2005–2025",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/b2IuX/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/b2IuX/75/",
   "style_version": 5,
   "type": "d3-scatter-plot"
@@ -84,7 +84,7 @@
   "title": "Polymarket: probabilidad de ganar la presidencia en 2027",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/9p7Rn/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/9p7Rn/75/",
   "style_version": 5,
   "type": "d3-lines"
@@ -94,7 +94,7 @@
   "title": "Imagen de los gobernadores, Octubre 2026",
   "post": "ar",
   "embed": "https://datawrapper.dwcdn.net/Otsj8/",
-  "published": true,
+  "published": false,
   "public_url": "https://datawrapper.dwcdn.net/Otsj8/75/",
   "style_version": 5,
   "type": "d3-bars-stacked"
@@ -307,7 +307,7 @@
   "type": "d3-dot-plot",
   "embed": "https://datawrapper.dwcdn.net/KoMp9/",
   "public_url": "https://datawrapper.dwcdn.net/KoMp9/43/",
-  "published": true
+  "published": false
  },
  "ar-prov-latest": {
   "id": "UyKoi",
