@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:28:27Z",
+ "updated": "2026-12-25T17:51:58Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -44,16 +44,16 @@
    "iso": "MX",
    "country": "Mexico",
    "president": "Claudia Sheinbaum",
-   "approval": 65.7,
-   "approval_asof": "2026-12-18",
+   "approval": 67.0,
+   "approval_asof": "2026-12-20",
    "next_election": "2030-06-02",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.4,
-   "p_model": 0.642,
-   "model_logit_sd": 0.59,
+   "p_model": 0.657,
+   "model_logit_sd": 0.62,
    "weight_model": 0.54,
-   "p": 0.554
+   "p": 0.562
   },
   {
    "iso": "CR",
@@ -224,16 +224,16 @@
    "iso": "CL",
    "country": "Chile",
    "president": "José Antonio Kast",
-   "approval": 20.9,
-   "approval_asof": "2026-12-21",
+   "approval": 20.6,
+   "approval_asof": "2026-12-23",
    "next_election": "2029-11-18",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.135,
-   "model_logit_sd": 0.68,
+   "p_model": 0.133,
+   "model_logit_sd": 0.69,
    "weight_model": 0.64,
-   "p": 0.247
+   "p": 0.245
   },
   {
    "iso": "GT",
