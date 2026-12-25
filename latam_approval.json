@@ -2052,6 +2052,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-12-23",
+     "firm": "Criteria",
+     "approve": 15.0,
+     "disapprove": 75.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     }
    ],
    "country": "Chile",
@@ -2101,7 +2110,7 @@
       "2026-12-02",
       "2026-12-09",
       "2026-12-16",
-      "2026-12-21"
+      "2026-12-23"
      ],
      "values": [
       44.6,
@@ -2141,11 +2150,11 @@
       25.1,
       24.3,
       23.6,
-      23.0,
-      22.4,
-      21.8,
-      21.3,
-      20.9
+      22.9,
+      22.3,
+      21.7,
+      21.1,
+      20.6
      ]
     },
     "disapprove": {
@@ -2191,7 +2200,7 @@
       "2026-12-02",
       "2026-12-09",
       "2026-12-16",
-      "2026-12-21"
+      "2026-12-23"
      ],
      "values": [
       41.6,
@@ -2231,11 +2240,11 @@
       65.6,
       66.4,
       67.2,
-      67.9,
-      68.6,
-      69.2,
-      69.7,
-      70.1
+      68.0,
+      68.7,
+      69.3,
+      69.9,
+      70.4
      ]
     }
    }
@@ -4760,6 +4769,15 @@
      "approx": true,
      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWUweHotYmVlMXNEbzcycE1qM2x5U282bGVoc0wwOTlZa0tzQm9ZWHNMeHFiZEFEdXVjTDdUWTZ2SXNWS3I0M2dHWHJJdkIyS192a0FTemstaGE2Vk9rWGVVTjI5MXVHOV9BYlZiaTdKY2tKVWdNWUtMVjFhOFR4S3pqVXZNTHdUTG81cU91MTd2emhsT2RLbUhhZjlQVjlBV1o4QUJBNExhVWR0NmtYTmNzU0d3V083Nk9pRG41SkxUaWpZVVlkUUdBaWJWdk3SAc8BQVVfeXFMTTllMHh6LWJlZTFzRG83MnBNajNseVNvNmxlaHNMMDk5WWtLc0JvWVhzTHhxYmRBRHV1Y0w3VFk2dklzVktyNDNnR1hySXZCMktfdmtBU3prLWhhNlZPa1hlVU4yOTF1RzlfQWJWYmk3SmNrSlVnTVlLTFYxYThUeEt6alV2TUx3VExvNXFPdTE3dnpobE9kS21IYWY5UFY5QVdaOEFCQTRMYVVkdDZrWE5jc1NHd1dPNzZPaURuNUpMVGlqWVVZZFFHQWliVnZN?oc=5",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-20",
+     "firm": "El Economista",
+     "approve": 73.0,
+     "disapprove": null,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDQ3NEV0S1VuRnp1dVk5SGhta3VYd1lEZHl5djFBWTBlQ3l5cXgybkdtSzJzUkdpR3NFSC03M0IyZ3pEcV9uWDNDRW9IUjBHblUxMFFTdGhPTG1nZ0lSMmdWOW5qdllGOWFudDRTNUtSb01lanBIYU1tZ1pqZ0VBenJ6bkhrbVBmMEduR2VSdk1nb08yV1FBVmZ0a19nckliTWNEcVZadGVhOUxfeGFfcENqX3dpbk1QbW5UZHVBajBQTmVXaTlOMEhfYTVoRTFCWHBDb3dn0gHbAUFVX3lxTE1CRUFLZ1VlOXJQamhnT3RSLUhCWGM5ckxhUVdpY2RtUWFDSjNEM2R1dVR3UDE2NzFXc2xTenJ1Y0NlUUZaaW5RWG52bWotWjBYOUFIVEtER3NGZTRVcmNqQ1ZFRFFCOVZlYnBwSFhHT3FTVG5VbVhuNC1xSmFrOTlXRVRpWENZUERuWWtuQnVnWldUWWpMWUUyZDlKUWxFd3JlajBTM2dUdzEwdVBDeHFsUUhFTjN2bVd3ZFo1cWNwTk43UHhNVEVOZjlVRFRRME9hT2J1cC13eVU3TQ?oc=5",
+     "origin": "news"
     }
    ],
    "country": "Mexico",
@@ -4870,7 +4888,7 @@
       "2026-11-29",
       "2026-12-06",
       "2026-12-13",
-      "2026-12-18"
+      "2026-12-20"
      ],
      "values": [
       80.3,
@@ -4969,13 +4987,13 @@
       67.2,
       67.0,
       66.8,
-      66.7,
-      66.6,
-      66.5,
-      66.4,
-      66.2,
-      65.9,
-      65.7
+      66.8,
+      66.8,
+      66.8,
+      66.9,
+      66.9,
+      66.9,
+      67.0
      ]
     },
     "disapprove": {
@@ -11499,6 +11517,6 @@
    }
   }
  },
- "updated": "2026-12-24T17:43:30Z",
+ "updated": "2026-12-25T17:42:27Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
