@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:38:55Z",
+ "updated": "2026-12-26T16:54:42Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -224,16 +224,16 @@
    "iso": "CL",
    "country": "Chile",
    "president": "José Antonio Kast",
-   "approval": 20.6,
-   "approval_asof": "2026-12-23",
+   "approval": 20.0,
+   "approval_asof": "2026-12-24",
    "next_election": "2029-11-18",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 2.9,
-   "p_model": 0.133,
-   "model_logit_sd": 0.69,
+   "p_model": 0.13,
+   "model_logit_sd": 0.7,
    "weight_model": 0.64,
-   "p": 0.245
+   "p": 0.243
   },
   {
    "iso": "GT",
