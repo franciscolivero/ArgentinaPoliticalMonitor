@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:51:58Z",
+ "updated": "2026-12-26T12:58:11Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -217,7 +217,7 @@
    "years_to_election": 2.8,
    "p_model": 0.179,
    "model_logit_sd": 0.54,
-   "weight_model": 0.65,
+   "weight_model": 0.66,
    "p": 0.272
   },
   {
@@ -263,7 +263,7 @@
    "p_model": 0.177,
    "model_logit_sd": 0.54,
    "weight_model": 0.94,
-   "p": 0.194
+   "p": 0.193
   }
  ]
 }
