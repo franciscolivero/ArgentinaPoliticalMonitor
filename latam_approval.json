@@ -2054,10 +2054,37 @@
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     },
     {
+     "date": "2026-12-21",
+     "firm": "Pulso Ciudadano",
+     "approve": 17.1,
+     "disapprove": 74.4,
+     "approx": true,
+     "origin": "news",
+     "source": "https://lahora.cl/cronica/2026/12/26/encuesta-pulso-ciudadano-kast-toco-fondo-con-apenas-un-17-1-de-aprobacion/"
+    },
+    {
      "date": "2026-12-23",
      "firm": "Criteria",
      "approve": 15.0,
      "disapprove": 75.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-12-23",
+     "firm": "Black & White",
+     "approve": 16.0,
+     "disapprove": 74.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-12-24",
+     "firm": "Activa",
+     "approve": 17.1,
+     "disapprove": 74.4,
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
@@ -2110,7 +2137,8 @@
       "2026-12-02",
       "2026-12-09",
       "2026-12-16",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "values": [
       44.6,
@@ -2149,12 +2177,13 @@
       25.9,
       25.1,
       24.3,
-      23.6,
-      22.9,
-      22.3,
-      21.7,
-      21.1,
-      20.6
+      23.5,
+      22.7,
+      22.0,
+      21.3,
+      20.6,
+      20.0,
+      20.0
      ]
     },
     "disapprove": {
@@ -2200,7 +2229,8 @@
       "2026-12-02",
       "2026-12-09",
       "2026-12-16",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "values": [
       41.6,
@@ -2237,14 +2267,15 @@
       62.6,
       63.7,
       64.7,
-      65.6,
-      66.4,
-      67.2,
-      68.0,
-      68.7,
+      65.7,
+      66.6,
+      67.5,
+      68.4,
       69.3,
-      69.9,
-      70.4
+      70.1,
+      70.8,
+      71.4,
+      71.5
      ]
     }
    }
@@ -11517,6 +11548,6 @@
    }
   }
  },
- "updated": "2026-12-25T17:42:27Z",
+ "updated": "2026-12-26T16:52:12Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
