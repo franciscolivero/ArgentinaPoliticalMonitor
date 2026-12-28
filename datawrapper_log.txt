@@ -8,6 +8,7 @@
   ! ar-icg-pres: POST /charts/W9JHs/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! ar-icg-votes: POST /charts/b2IuX/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! ar-polymarket: POST /charts/9p7Rn/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
+  ~ retitled ar-governors
   ! ar-governors: POST /charts/Otsj8/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! ar-prov-shift: POST /charts/KoMp9/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
   ! ar-forecast: POST /charts/aXRSz/publish: 402 {"statusCode":402,"error":"Payment Required","message":"Insufficient API credits"}
