@@ -574,7 +574,7 @@
       "fc.lS": "Polling + horizon uncertainty",
       "fc.hM": "Dashboard head-to-head ≈ 35; Tendencias snapshot 32.8",
       "fc.hK": "Dashboard head-to-head ≈ 25; Tendencias snapshot 26.3",
-      "fc.hIcg": "Drives the fundamentals logistic. Jun-2026 reading: 2.07. Election windows: 2011 → 2.50 (won) · 2019 → 2.04 (lost) · 2023 → 1.17 (lost).",
+      "fc.hIcg": "Drives the fundamentals logistic. Dec-2026 reading: 1.94. Election windows: 2011 → 2.50 (won) · 2019 → 2.04 (lost) · 2023 → 1.17 (lost).",
       "fc.hW": "16 months out, polls deserve limited weight; slide toward 100% as the election nears.",
       "fc.hT": "Share of the non-Milei/non-Kicillof vote breaking to Milei in a runoff. Empirical anchor: incumbents captured 23% (2023) and 40% (2015); the default is capped at the best capture ever observed.",
       "fc.hS": "2023 final-stretch miss ≈ 3.3 pts RMSE; inflated for the ~16-month horizon. Shocks are fat-tailed (Student-t, df 5).",

@@ -159,8 +159,8 @@
         </div>
         <div class="ctrl">
           <label><span data-i18n="fc.lIcg">ICG del gobierno (UTDT)</span> <span class="val" id="vicg">—</span></label>
-          <input type="range" id="icg" min="0.8" max="3.2" step="0.01" value="2.07">
-          <div class="hint" data-i18n="fc.hIcg">Alimenta la logística de fundamentos. Dato de junio de 2026: 2,07. Ventanas electorales: 2011 → 2,50 (ganó) · 2019 → 2,04 (perdió) · 2023 → 1,17 (perdió).</div>
+          <input type="range" id="icg" min="0.8" max="3.2" step="0.01" value="1.94">
+          <div class="hint" data-i18n="fc.hIcg">Alimenta la logística de fundamentos. Dato de diciembre de 2026: 1,94. Ventanas electorales: 2011 → 2,50 (ganó) · 2019 → 2,04 (perdió) · 2023 → 1,17 (perdió).</div>
         </div>
         <div class="ctrl">
           <label><span data-i18n="fc.lW">Peso de las encuestas frente a los fundamentos</span> <span class="val" id="vw">—</span></label>
@@ -209,7 +209,7 @@
     var FUND={a:-2.0789, b:0.8727,
       elections:[{y:"2007",icg:1.917,won:1},{y:"2011",icg:2.503,won:1},{y:"2015",icg:1.868,won:0},{y:"2019",icg:2.040,won:0},{y:"2023",icg:1.174,won:0}]};
     var TAU={a:-0.0675, b:0.2516, lo:0.20, hi:0.40}; // empirical line, default capped at observed max
-    var DEF={m:35,k:26,icg:2.07,w:55,s:4.5};
+    var DEF={m:35,k:26,icg:1.94,w:55,s:4.5};
     DEF.t=Math.round(Math.min(Math.max(TAU.a+TAU.b*DEF.icg,TAU.lo),TAU.hi)*100);
 
     // Seeded PRNG (mulberry32): the same inputs always give the same numbers, so the headline does
