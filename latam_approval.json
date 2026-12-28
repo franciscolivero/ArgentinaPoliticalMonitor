@@ -2088,6 +2088,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
+    },
+    {
+     "date": "2026-12-24",
+     "firm": "Cadem",
+     "approve": 21.0,
+     "disapprove": 74.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://es.wikipedia.org/wiki/Anexo:Encuestas_de_aprobación_del_gobierno_de_José_Antonio_Kast"
     }
    ],
    "country": "Chile",
@@ -2179,10 +2188,10 @@
       24.3,
       23.5,
       22.7,
-      22.0,
-      21.3,
+      21.9,
+      21.2,
       20.6,
-      20.0,
+      20.1,
       20.0
      ]
     },
@@ -2273,8 +2282,8 @@
       68.4,
       69.3,
       70.1,
-      70.8,
-      71.4,
+      70.9,
+      71.5,
       71.5
      ]
     }
@@ -3364,6 +3373,15 @@
      "approx": false,
      "origin": "news",
      "source": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-es-uno-de-los-10-presidentes-mas-populares-de-latinoamerica-segun-encuesta-internacional/"
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "AtlasIntel",
+     "approve": 53.0,
+     "disapprove": null,
+     "approx": false,
+     "origin": "news",
+     "source": "https://es-us.noticias.yahoo.com/espriella-cierra-2026-10-presidentes-215723682.html"
     }
    ],
    "country": "Colombia",
@@ -3405,13 +3423,13 @@
       49.7,
       49.3,
       49.0,
+      48.9,
       48.8,
-      48.7,
-      48.7,
-      48.8,
-      49.0,
+      48.9,
       49.1,
-      49.2
+      49.4,
+      49.7,
+      49.7
      ]
     },
     "disapprove": {
@@ -11548,6 +11566,6 @@
    }
   }
  },
- "updated": "2026-12-27T17:22:54Z",
+ "updated": "2026-12-28T21:29:48Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
