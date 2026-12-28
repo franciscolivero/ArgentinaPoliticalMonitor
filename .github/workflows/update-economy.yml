@@ -1,0 +1,50 @@
+name: Update economy
+
+# Daily: reads INDEC's API (CPI, wages, EMAE, poverty) and Di Tella's ICC, and writes economy.json
+# and charts_data/ar-eco-*.csv for economy.html. Days with nothing new end without a commit.
+#
+# Needs the repository secret INDEC_API_TOKEN (Settings > Secrets and variables > Actions).
+# INDEC tokens last about 180 days: when the run fails with HTTP 401, create a new one at
+# https://api.indec.gob.ar/ and replace the secret.
+
+on:
+  schedule:
+    - cron: "41 21 * * *"     # daily, 21:41 UTC (18:41 Argentina), after INDEC's 16:00 releases
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: economy
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+
+      - name: Fetch series
+        env:
+          INDEC_API_TOKEN: ${{ secrets.INDEC_API_TOKEN }}
+        run: python fetch_economy.py
+
+      - name: Commit (if changed)
+        if: always()          # one failed source must not hold back the others
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add economy.json charts_data/ar-eco-*.csv
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "Update economy ($(date -u +%Y-%m-%d))"
+            git pull --rebase
+            git push
+          fi

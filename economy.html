@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0F2238">
+<title data-i18n="eco.title">Monitor económico de la Argentina</title>
+<meta name="description" content="Inflación, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con datos oficiales del INDEC y de la Universidad Di Tella. Por Francisco M. Olivero." data-i18n-attr="content:eco.desc">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px 32px; margin-top:32px; max-width:760px}
+  .stats a{display:block; color:inherit; text-decoration:none; border-top:2px solid var(--rule); padding-top:10px}
+  .stats a:hover{border-top-color:var(--celeste)}
+  .stats .v{display:block; font-stretch:62%; font-weight:750; font-size:42px; line-height:1; color:var(--celeste-deep)}
+  .stats .l{display:block; margin-top:6px; font-size:15px; font-weight:600; color:var(--ink); line-height:1.3}
+  .stats .p{display:block; margin-top:2px; font-size:13.5px; color:var(--muted); line-height:1.4}
+  .sub{margin:-4px 0 10px; font-size:14.5px; color:var(--muted); max-width:62ch; line-height:1.45}
+  .empty{height:200px; display:flex; align-items:center; color:var(--muted); font-size:15px; max-width:44ch}
+  @media (max-width:600px){ .stats{grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px} .stats .v{font-size:34px} }
+</style>
+<link rel="canonical" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/economy.html">
+<link rel="alternate" hreflang="es" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/economy.html">
+<link rel="alternate" hreflang="en" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/economy.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/economy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monitor Argentina 2027">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Monitor económico de la Argentina" data-i18n-attr="content:eco.ogTitle">
+<meta property="og:description" content="Inflación, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con datos oficiales del INDEC y de la Universidad Di Tella. Por Francisco M. Olivero." data-i18n-attr="content:eco.ogDesc">
+<meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/economy.html">
+<meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/economy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monitor económico de la Argentina">
+<meta name="twitter:description" content="Inflación, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con datos oficiales del INDEC y de la Universidad Di Tella. Por Francisco M. Olivero.">
+<meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/economy.png">
+<script src="i18n.js"></script>
+<script src="share.js" defer></script>
+<script src="engage.js" defer></script>
+</head>
+<body>
+<div class="frame">
+
+<aside class="rail">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">Argentina 2027</span>
+    <span class="brand-by" data-i18n="c.byline">Monitor político de Francisco M. Olivero</span>
+  </a>
+  <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:c.langLabel"><a href="?lang=es" data-lang="es" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
+  <div>
+    <a class="subscribe" href="https://lagentepide.substack.com/subscribe?utm_source=monitor&amp;utm_medium=web&amp;utm_campaign=economy" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="c.railSubscribe">Newsletter semanal</span></a>
+    <span class="subscribe-note" data-i18n="c.railSubscribeNote">Una actualización semanal del monitor en tu correo, gratis.</span>
+  </div>
+
+  <nav class="nav-group" aria-label="Monitor">
+    <h3>Monitor</h3>
+    <a href="index.html" data-i18n="c.backMonitor">← Volver al monitor</a>
+    <a href="governors.html" class="out" data-i18n="c.navGovernors">Gobernadores</a>
+    <a href="scenario.html" class="out" data-i18n="c.navScenario">Armá tu escenario</a>
+    <a href="forecast.html" class="out" data-i18n="c.navForecastPage">Explorá el modelo</a>
+    <a href="pollsters.html" class="out" data-i18n="c.navPollsters">Ranking de encuestadoras</a>
+    <a href="latam.html" class="out" data-i18n="c.navLatam">Aprobación en América Latina</a>
+    <a href="europe.html" class="out" data-i18n="c.navEurope">Aprobación en Europa</a>
+  </nav>
+  <nav class="nav-group" aria-label="Economía" data-i18n-attr="aria-label:c.navEconomy">
+    <h3 data-i18n="c.navEconomy">Economía</h3>
+    <a href="#inflation" data-i18n="eco.nInfl">Inflación</a>
+    <a href="#wages" data-i18n="eco.nWages">Salarios</a>
+    <a href="#emae">EMAE</a>
+    <a href="#sectors" data-i18n="eco.nSectors">Sectores</a>
+    <a href="#poverty" data-i18n="eco.nPov">Pobreza</a>
+    <a href="#icc" data-i18n="eco.nIcc">Confianza</a>
+    <a href="#sources" data-i18n="c.sources">Fuentes</a>
+  </nav>
+  <div class="rail-foot"><span data-i18n="c.updated">Actualizado</span> <span id="updated">—</span></div>
+</aside>
+
+<main id="top">
+  <header class="hero">
+    <h1 data-i18n="c.navEconomy">Economía</h1>
+    <p class="stand" data-i18n="eco.stand">Precios, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con el último dato oficial de cada serie.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <section class="block" id="inflation">
+    <h2 data-i18n="eco.tInfl">Inflación mensual</h2>
+    <p class="sub" data-i18n="eco.sInfl">Variación del IPC nacional respecto del mes anterior, desde enero de 2023.</p>
+    <div class="key" data-i18n-html="eco.keyInfl"><span><i style="background:#75AADB"></i>Nivel general</span><span><i style="background:#0F2238"></i>Núcleo (sin regulados ni estacionales)</span></div>
+    <div class="plot" id="p-inflation" style="height:360px"></div>
+  </section>
+
+  <section class="block" id="wages">
+    <h2 data-i18n="eco.tWages">Poder de compra del salario, por tipo de empleo</h2>
+    <p class="sub" data-i18n="eco.sWages">Índice de salarios descontada la inflación. Noviembre de 2023 = 100: por encima de 100, el salario compra más que ese mes; por debajo, menos.</p>
+    <div class="key" data-i18n-html="eco.keyWages"><span><i style="background:#2F6FA8"></i>Privado registrado</span><span><i style="background:#C2701C"></i>Público</span><span><i style="background:#24875A"></i>Privado no registrado</span></div>
+    <div class="plot" id="p-wages" style="height:400px"></div>
+  </section>
+
+  <section class="block" id="emae">
+    <h2 data-i18n="eco.tEmae">Actividad económica (EMAE)</h2>
+    <p class="sub" data-i18n="eco.sEmae">Índice sin efectos estacionales, 2004 = 100.</p>
+    <div class="plot" id="p-emae" style="height:360px"></div>
+  </section>
+
+  <section class="block" id="sectors">
+    <h2 data-i18n="eco.tSectors">Actividad por sector</h2>
+    <p class="sub" data-i18n="eco.sSectors">Variación respecto del mismo mes del año anterior.</p>
+    <div class="plot" id="p-sectors" style="height:540px"></div>
+  </section>
+
+  <section class="block" id="poverty">
+    <h2 data-i18n="eco.tPov">Pobreza e indigencia</h2>
+    <p class="sub" data-i18n="eco.sPov">Porcentaje de personas en los 31 aglomerados urbanos que mide el INDEC, por semestre.</p>
+    <div class="key" data-i18n-html="eco.keyPov"><span><i style="background:#2F6FA8"></i>Pobreza</span><span><i style="background:#C8443A"></i>Indigencia</span></div>
+    <div class="plot" id="p-poverty" style="height:360px"></div>
+  </section>
+
+  <section class="block" id="icc">
+    <h2 data-i18n="eco.tIcc">Confianza del consumidor (ICC)</h2>
+    <p class="sub" data-i18n="eco.sIcc">Índice de la Universidad Di Tella, de 0 a 100. Más alto es más confianza.</p>
+    <div class="plot" id="p-icc" style="height:360px"></div>
+  </section>
+
+  <footer class="sources" id="sources">
+    <h2 data-i18n="c.sources">Fuentes</h2>
+    <ul data-i18n-html="eco.srcList">
+      <li><b>INDEC</b>, por medio de su <a href="https://api.indec.gob.ar/" target="_blank" rel="noopener">API oficial</a>: índice de precios al consumidor (nacional, base diciembre de 2016), índice de salarios, estimador mensual de actividad económica (EMAE, general y por sectores) e incidencia de la pobreza y la indigencia (EPH). Los últimos datos suelen ser provisorios y el INDEC los revisa.</li>
+      <li><b>Universidad Torcuato Di Tella</b>: Índice de Confianza del Consumidor (ICC), en la serie que publica <a href="https://datos.gob.ar/" target="_blank" rel="noopener">datos.gob.ar</a>.</li>
+      <li><b>Poder de compra</b>: cálculo propio, índice de salarios dividido por el IPC, con noviembre de 2023 (el último mes completo antes del cambio de gobierno) igual a 100. No es una cifra que publique el INDEC.</li>
+      <li><b>Salario no registrado</b>: el INDEC aclara que esta serie tiene un rezago de cinco meses, porque sale de promedios trimestrales móviles de la EPH. Por eso cada valor se compara con los precios de cinco meses antes, y su línea termina antes que las otras dos. Además viene de una encuesta a hogares y no de los registros de las empresas, así que es menos precisa.</li>
+      <li><b>Pobreza</b>: el segundo semestre de 2019 no incluye Gran Resistencia y el segundo de 2020 no incluye Ushuaia-Río Grande.</li>
+      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El IPC, los salarios, el EMAE y el ICC son mensuales; la pobreza, semestral.</li>
+    </ul>
+  </footer>
+</main>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var CDNS=["https://cdn.plot.ly/plotly-2.35.2.min.js","https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js","https://unpkg.com/plotly.js-dist-min@2.35.2/plotly.min.js"];
+  function load(i){ if(window.Plotly) return go(); if(i>=CDNS.length) return;
+    var s=document.createElement('script'); s.src=CDNS[i]; s.async=true;
+    s.onload=function(){ window.Plotly?go():load(i+1); }; s.onerror=function(){ load(i+1); };
+    document.head.appendChild(s); }
+  load(0);
+
+  var C={ink:'#0F2238', muted:'#5B6B7C', line:'#DDE3EA', grid:'#E9EEF3', bar:'#75AADB', blue:'#2F6FA8', orange:'#C2701C', green:'#24875A', red:'#C8443A'};
+  var T=window.T, I=window.I18N, ES=window.LANG==='es';
+  var CONFIG={displayModeBar:'hover', displaylogo:false, responsive:true,
+    modeBarButtonsToRemove:['select2d','lasso2d','autoScale2d','toggleSpikelines'],
+    toImageButtonOptions:{format:'png', scale:2, filename:'argentina-economia-francisco-olivero'}};
+  var FONT='Archivo, sans-serif';
+  function f1(v){ var s=Math.abs(v).toFixed(1); if(ES) s=s.replace('.',','); return (v<0&&+Math.abs(v).toFixed(1)!==0?'−':'')+s; }
+  function sg(v){ return (+v.toFixed(1)>0?'+':'')+f1(v); }
+  function last(a){ for(var i=a.length-1;i>=0;i--) if(a[i]!=null) return i; return -1; }
+  function iso(m){ return m+'-01'; }
+  function sem(d){ return T('eco.sem'+d.slice(6),{y:d.slice(0,4)}); }
+  function semX(d){ return d.slice(0,4)+(d.slice(6)==='1'?'-04-01':'-10-01'); }
+  function ax(o){ return Object.assign({gridcolor:C.grid, linecolor:C.line, tickfont:{size:11.5,color:C.muted}, zeroline:false},o||{}); }
+  function lay(o,src){
+    src=src||'INDEC';
+    var b={paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)', showlegend:false, hovermode:'x unified',
+      font:{family:FONT, size:13, color:C.ink},
+      hoverlabel:{bgcolor:'#fff', bordercolor:C.line, font:{family:FONT, size:13, color:C.ink}, align:'left'}};
+    Object.assign(b,o||{});
+    b.margin=b.margin||{l:40,r:52,t:22,b:36}; b.margin.b+=22;
+    b.annotations=(b.annotations||[]).concat([{xref:'paper',yref:'paper',x:1,y:0,xanchor:'right',yanchor:'bottom',
+      yshift:-(b.margin.b-2),showarrow:false,text:T('eco.credit',{s:src}),font:{family:FONT,size:11,color:'#6B7178'}}]);
+    return I.plotLayout(b);
+  }
+  // Change of government, marked on every time series.
+  function gov(){ return [{type:'line',xref:'x',yref:'paper',x0:'2023-12-10',x1:'2023-12-10',y0:0,y1:1,line:{color:'#9AA7B4',width:1,dash:'dot'},layer:'below'}]; }
+  function govNote(){ return {x:'2023-12-10',xref:'x',yref:'paper',y:1,yanchor:'bottom',xanchor:'left',showarrow:false,text:T('eco.gov'),font:{family:FONT,size:11.5,color:C.muted}}; }
+  function endLabel(x,y,text){ return {x:x,y:y,xanchor:'left',xshift:7,showarrow:false,text:'<b>'+text+'</b>',font:{family:FONT,size:12.5,color:C.ink}}; }
+  function range(first,lastX,padDays){ var h=new Date(lastX+'T00:00:00Z'); h.setUTCDate(h.getUTCDate()+(padDays||20)); return [first,h.toISOString().slice(0,10)]; }
+  function draw(id,d,fn){
+    var el=document.getElementById('p-'+id);
+    if(!d){ el.outerHTML='<div class="empty">'+T('eco.loadError')+'</div>'; return; }
+    fn(el);
+  }
+
+  function go(){
+    CONFIG=I.plotCfg(CONFIG);
+    fetch('economy.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(render)
+      .catch(function(){ [].forEach.call(document.querySelectorAll('.plot'),function(p){ if(!p.data) p.innerHTML='<div class="empty">'+T('eco.loadError')+'</div>'; }); });
+  }
+
+  function render(E){
+    if(E.updated) document.getElementById('updated').textContent=I.day(E.updated);
+    var P=E.cpi, W=E.wages, A=E.emae, S=E.sectors, V=E.poverty, K=E.icc;
+
+    // ---- latest figures ----
+    var st=[];
+    function stat(id,v,l,p){ st.push('<a href="#'+id+'"><span class="v">'+v+'</span><span class="l">'+l+'</span><span class="p">'+p+'</span></a>'); }
+    function end(a){ return a[a.length-1]; }
+    if(P) stat('inflation',f1(end(P.general_mom))+'%',T('eco.kInfl'),T('eco.kInflP',{m:I.month(end(P.dates)),y:f1(end(P.general_yoy))}));
+    if(W) stat('wages',sg(end(W.registered_real)-100)+'%',T('eco.kWages'),T('eco.kWagesP',{m:I.month(end(W.dates))}));
+    if(A) stat('emae',sg(end(A.yoy))+'%',T('eco.kEmae'),T('eco.kEmaeP',{m:I.month(end(A.dates)),v:sg(end(A.mom))}));
+    if(V) stat('poverty',f1(end(V.poverty))+'%',T('eco.kPov'),T('eco.kPovP',{s:sem(end(V.dates)),v:f1(end(V.indigence))}));
+    if(K){ var n=K.national.length; stat('icc',f1(K.national[n-1]),T('eco.kIcc'),T('eco.kIccP',{m:I.month(end(K.dates)),v:sg(K.national[n-1]-K.national[n-2])})); }
+    document.getElementById('stats').innerHTML=st.join('');
+
+    // ---- inflation ----
+    draw('inflation',P,function(el){
+      var k=P.dates.indexOf('2023-01'), d=P.dates.slice(k), g=P.general_mom.slice(k), c=P.core_mom.slice(k), x=d.map(iso);
+      Plotly.newPlot(el,[
+        {type:'bar',name:T('eco.general'),x:x,y:g,marker:{color:C.bar},customdata:d.map(function(m,i){return [I.month(m),f1(g[i]),f1(P.general_yoy[k+i])];}),
+          hovertemplate:T('eco.hInfl')+'<extra></extra>'},
+        {type:'scatter',mode:'lines',name:T('eco.core'),x:x,y:c,line:{color:C.ink,width:2},customdata:c.map(f1),
+          hovertemplate:T('eco.core')+': %{customdata}%<extra></extra>'}],
+        lay({bargap:0.25,shapes:gov(),margin:{l:40,r:16,t:22,b:36},
+          annotations:[govNote(),{x:end(x),y:Math.max(end(g),end(c)),yanchor:'bottom',yshift:4,showarrow:false,text:'<b>'+f1(end(g))+'%</b>',font:{family:FONT,size:12.5,color:C.ink}}],
+          yaxis:ax({ticksuffix:'%',rangemode:'tozero'}),xaxis:ax({type:'date',showgrid:false,hoverformat:'%b %Y',nticks:8})}),CONFIG);
+    });
+
+    // ---- real wages by type of employment ----
+    draw('wages',W,function(el){
+      var k=W.dates.indexOf('2017-01'), t=[], ann=[govNote()];
+      [['private',C.blue],['public',C.orange],['informal',C.green]].forEach(function(s){
+        var y=W[s[0]+'_real'].slice(k), j=last(y), d=W.dates.slice(k,k+j+1); y=y.slice(0,j+1);
+        t.push({type:'scatter',mode:'lines',name:T('eco.w_'+s[0]),x:d.map(iso),y:y,line:{color:s[1],width:2.4},customdata:y.map(function(v){return v==null?'':f1(v);}),
+          hovertemplate:T('eco.w_'+s[0])+': %{customdata}<extra></extra>'});
+        ann.push(endLabel(iso(d[j]),y[j],T('eco.e_'+s[0])+' '+f1(y[j])));
+      });
+      Plotly.newPlot(el,t,lay({annotations:ann,margin:{l:40,r:100,t:22,b:36},
+        shapes:gov().concat([{type:'line',xref:'paper',x0:0,x1:1,y0:100,y1:100,line:{color:'#9AA7B4',width:1},layer:'below'}]),
+        yaxis:ax({}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range('2017-01-01',iso(end(W.dates)))})}),CONFIG);
+    });
+
+    // ---- activity ----
+    draw('emae',A,function(el){
+      var k=A.dates.indexOf('2017-01'), d=A.dates.slice(k), y=A.sa.slice(k), x=d.map(iso);
+      Plotly.newPlot(el,[{type:'scatter',mode:'lines',name:'EMAE',x:x,y:y,line:{color:C.blue,width:2.4},
+        customdata:d.map(function(m,i){return [f1(y[i]),sg(A.mom[k+i]),sg(A.yoy[k+i])];}),hovertemplate:T('eco.hEmae')+'<extra></extra>'}],
+        lay({annotations:[govNote(),endLabel(end(x),end(y),f1(end(y)))],shapes:gov(),
+          yaxis:ax({}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range('2017-01-01',end(x))})}),CONFIG);
+    });
+
+    // ---- sectors ----
+    draw('sectors',S,function(el){
+      document.querySelector('#sectors .sub').textContent=T('eco.sSectorsM',{m:I.month(end(S.dates)).replace(/^./,function(c){return c.toUpperCase();}),a:I.month(S.dates[S.dates.length-13])});
+      var rows='ABCDEFGHIJKLMNO'.split('').map(function(c){ return {n:T('eco.sec'+c),v:end(S[c+'_yoy'])}; }).filter(function(r){return r.v!=null;});
+      rows.sort(function(a,b){return a.v-b.v;});
+      var lo=Math.min(0,rows[0].v), hi=Math.max(0,end(rows).v), pad=(hi-lo)*(innerWidth<600?0.42:0.12);
+      Plotly.newPlot(el,[{type:'bar',orientation:'h',y:rows.map(function(r){return r.n;}),x:rows.map(function(r){return r.v;}),
+        marker:{color:rows.map(function(r){return r.v<0?C.red:C.green;})},text:rows.map(function(r){return sg(r.v)+'%';}),textposition:'outside',cliponaxis:false,
+        textfont:{family:FONT,size:12.5,color:C.ink},hovertemplate:'<b>%{y}</b><br>%{text}<extra></extra>'}],
+        lay({hovermode:'closest',bargap:0.34,margin:{l:10,r:16,t:6,b:30},
+          xaxis:ax({ticksuffix:'%',zeroline:true,zerolinecolor:'#9AA7B4',nticks:innerWidth<600?4:6,range:[lo<0?lo-pad:0,hi>0?hi+pad:0]}),
+          yaxis:{automargin:true,tickfont:{size:innerWidth<600?11:13,color:C.ink},ticksuffix:'  '}}),CONFIG);
+    });
+
+    // ---- poverty ----
+    draw('poverty',V,function(el){
+      var x=V.dates.map(semX), ann=[govNote()], t=[['poverty',C.blue],['indigence',C.red]].map(function(s){
+        var y=V[s[0]]; ann.push(endLabel(end(x),end(y),f1(end(y))+'%'));
+        return {type:'scatter',mode:'lines+markers',name:T('eco.'+s[0]),x:x,y:y,line:{color:s[1],width:2.4},marker:{size:8,color:s[1],line:{color:'#fff',width:1.5}},
+          customdata:V.dates.map(function(d,i){return [sem(d),f1(y[i])];}),
+          hovertemplate:T('eco.'+s[0])+', %{customdata[0]}: %{customdata[1]}%<extra></extra>'};
+      });
+      Plotly.newPlot(el,t,lay({hovermode:'closest',annotations:ann,shapes:gov(),yaxis:ax({ticksuffix:'%',rangemode:'tozero'}),
+        xaxis:ax({type:'date',dtick:innerWidth<600?'M24':'M12',tick0:'2017-01-01',tickformat:'%Y',tickangle:0,nticks:8,range:range('2016-07-01',end(x),60)})}),CONFIG);
+    });
+
+    // ---- consumer confidence ----
+    draw('icc',K,function(el){
+      var x=K.dates.map(iso), y=K.national;
+      Plotly.newPlot(el,[{type:'scatter',mode:'lines',name:'ICC',x:x,y:y,line:{color:C.blue,width:2.2},
+        customdata:y.map(function(v,i){return [f1(v),f1(K.personal[i]),f1(K.macro[i]),f1(K.durables[i])];}),hovertemplate:T('eco.hIcc')+'<extra></extra>'}],
+        lay({annotations:[govNote(),endLabel(end(x),end(y),f1(end(y)))],shapes:gov(),yaxis:ax({}),
+          xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range(x[0],end(x),60)})},'Di Tella'),CONFIG);
+    });
+
+    // scrollspy
+    var links=[].slice.call(document.querySelectorAll('.nav-group a[href^="#"]'));
+    var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+    function spy(){ var y=scrollY+120, cur=-1;
+      secs.forEach(function(s,i){ if(s&&s.getBoundingClientRect().top+scrollY<=y) cur=i; });
+      links.forEach(function(a,i){a.classList.toggle('active',i===cur);}); }
+    window.addEventListener('scroll',spy,{passive:true}); spy();
+  }
+})();
+</script>
+</body>
+</html>

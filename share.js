@@ -172,6 +172,14 @@
     },
     latam: { ranking: 'charts_data/latam-ranking.csv', forecast: 'charts_data/latam-forecast.csv' },
     europe: { ranking: 'charts_data/europe-ranking.csv' },
+    economy: {
+      inflation: 'charts_data/ar-eco-cpi.csv',
+      wages: 'charts_data/ar-eco-wages.csv',
+      emae: 'charts_data/ar-eco-emae.csv',
+      sectors: 'charts_data/ar-eco-sectors.csv',
+      poverty: 'charts_data/ar-eco-poverty.csv',
+      icc: 'charts_data/ar-eco-icc.csv'
+    },
     forecast: { model: 'charts_data/ar-forecast.csv' },
     pollsters: {
       misses: 'pollster_polls.csv',
@@ -188,6 +196,7 @@
       rivals: function(gd){ return line(gd, {suffix: STR.pts, prefix: STR.milei + ' '}); }
     },
     governors: { provinces: function(){ return ''; } },
+    economy: { inflation: latestPct, poverty: latestPct },
     forecast: {
       model: function(){
         var el = document.getElementById('prob'), t = el && el.textContent.trim();
@@ -195,6 +204,12 @@
       }
     }
   };
+
+  // Latest value of the first trace, with one decimal (inflation and poverty are quoted that way).
+  function latestPct(gd){
+    var s = lastNum(gd.data[0].y).toFixed(1);
+    return STR.latest + ': ' + (LANG === 'es' ? s.replace('.', ',') : s) + '%';
+  }
 
   function dataFor(id){
     var m = DATA[page] || {};
