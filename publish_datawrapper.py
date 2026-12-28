@@ -211,6 +211,10 @@ def main():
                 api("PATCH", f"/charts/{cid}", token, json={"title": title, "type": typ, "metadata": meta})
                 st["style_version"], st["type"] = STYLE_VERSION, typ
                 report.append(f"  ~ restyled {key}")
+            elif st.get("title") != title:         # e.g. the month in the governors chart; styling untouched
+                api("PATCH", f"/charts/{cid}", token, json={"title": title})
+                report.append(f"  ~ retitled {key}")
+            st["title"] = title
             state[key] = st
             api("PUT", f"/charts/{cid}/data", token, data=csv_text.encode("utf-8"),
                 headers={"Content-Type": "text/csv; charset=utf-8"})
