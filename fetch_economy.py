@@ -1,6 +1,7 @@
 """Economic monitor data -> economy.json + charts_data/ar-eco-*.csv (read by economy.html).
 
-INDEC's official API (https://api.indec.gob.ar/docs): CPI, wages, EMAE (total and by sector), poverty.
+INDEC's official API (https://api.indec.gob.ar/docs): CPI, wages, EMAE (total and by sector), poverty,
+goods exports by sector.
 Di Tella's consumer confidence index (ICC): the open-data CSV published by datos.gob.ar.
 
 The INDEC token is read from the INDEC_API_TOKEN environment variable (a GitHub Actions secret).
@@ -53,6 +54,21 @@ def indec(table, order, **filters):
     return rows
 
 
+def indec_grouped(table, order, **params):
+    """Rows of an aggregated query (select with .sum()). Content-Range counts the rows before
+    grouping, so the end is the first page that is not full."""
+    token = os.environ.get("INDEC_API_TOKEN", "").strip()
+    if not token:
+        raise PermissionError("INDEC_API_TOKEN is not set")
+    rows = []
+    while True:
+        batch = get(API + table, params={**params, "order": order, "limit": PAGE, "offset": len(rows)},
+                    headers={"Authorization": "Bearer " + token}).json()
+        rows += batch
+        if len(batch) < PAGE:
+            return rows
+
+
 def month(p):
     p = str(p)
     return f"{p[:4]}-{p[4:6]}"
@@ -78,8 +94,8 @@ def table(rows, key, value="valor", nd=4):
 
 def cpi():
     rows = indec("ipc_nacional", "periodo,clasificador,codigo,tipo_de_indicador",
-                 region="eq.Nacional", codigo="in.(0,N,R,E)")
-    name = {"0": "general", "N": "core", "R": "regulated", "E": "seasonal"}
+                 region="eq.Nacional", codigo="in.(0,N,R,E,B,S)")
+    name = {"0": "general", "N": "core", "R": "regulated", "E": "seasonal", "B": "goods", "S": "services"}
     kind = {"Indice": "index", "v_m": "mom", "v_ia": "yoy", "v_acum": "ytd"}
     return table(rows, lambda r: f"{name[r['codigo']]}_{kind[r['tipo_de_indicador']]}")
 
@@ -127,6 +143,34 @@ def poverty():
     return out
 
 
+# Mining is not one of INDEC's headings: it is taken out of primary products (metal ores) and of
+# industrial manufactures (precious metals). Lithium stays in industry, inside chemicals: the API
+# does not separate it.
+MINING = {"111", "310"}
+SECTOR = {"1": "agro", "2": "agro", "3": "industry", "4": "energy"}   # anything else: not disclosed
+
+
+def exports():
+    """Goods exports in millions of dollars, by month and over the last 12 months."""
+    rows = indec_grouped("comercio_exterior_exportacion_bienes", "Periodo,rubro_cod,subrubro_cod",
+                         select="Periodo,rubro_cod,subrubro_cod,valor_FOB.sum()", Periodo="gte.200401")
+    names = ("agro", "industry", "energy", "mining", "undisclosed")
+    cell = {}
+    for r in rows:
+        k = "mining" if r["subrubro_cod"] in MINING else SECTOR.get(r["rubro_cod"], "undisclosed")
+        cell.setdefault(month(r["Periodo"]), dict.fromkeys(names, 0.0))[k] += (r["sum"] or 0) / 1e6
+    dates = sorted(cell)
+    y, m = map(int, dates[0].split("-"))
+    if dates != [f"{y + (m - 1 + i) // 12}-{(m - 1 + i) % 12 + 1:02d}" for i in range(len(dates))]:
+        raise RuntimeError("exports: months missing")
+    out = {"dates": dates}
+    for k in names:
+        out[k] = [round(cell[d][k], 2) for d in dates]
+        out[k + "_12m"] = [round(sum(cell[d][k] for d in dates[i - 11:i + 1]), 1) if i >= 11 else None
+                           for i in range(len(dates))]
+    return out
+
+
 def icc():
     text = get(ICC_URL).content.decode("utf-8-sig")
     rows = [r for r in csv.DictReader(io.StringIO(text)) if r["icc_nacional"]]
@@ -141,7 +185,8 @@ def icc():
 
 # block -> (main series, allowed range); a value outside it means the source changed, not the economy
 CHECKS = {"cpi": ("general_mom", -5, 60), "wages": ("private_real", 30, 200), "emae": ("sa", 80, 250),
-          "sectors": ("D_yoy", -60, 100), "poverty": ("poverty", 5, 90), "icc": ("national", 10, 90)}
+          "sectors": ("D_yoy", -60, 100), "poverty": ("poverty", 5, 90),
+          "exports": ("agro_12m", 10000, 200000), "icc": ("national", 10, 90)}
 
 
 def check(name, new, old):
@@ -162,7 +207,7 @@ def main():
     data = {k: prev[k] for k in CHECKS if k in prev}
     failed = []
     for name, fn in (("cpi", cpi), ("wages", lambda: wages(data["cpi"])), ("emae", emae),
-                     ("sectors", sectors), ("poverty", poverty), ("icc", icc)):
+                     ("sectors", sectors), ("poverty", poverty), ("exports", exports), ("icc", icc)):
         try:
             new = fn()
             check(name, new, data.get(name))
