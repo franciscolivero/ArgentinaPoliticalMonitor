@@ -174,6 +174,8 @@
     europe: { ranking: 'charts_data/europe-ranking.csv' },
     economy: {
       inflation: 'charts_data/ar-eco-cpi.csv',
+      'goods-services': 'charts_data/ar-eco-cpi.csv',
+      'goods-exports': 'charts_data/ar-eco-exports.csv',
       wages: 'charts_data/ar-eco-wages.csv',
       emae: 'charts_data/ar-eco-emae.csv',
       sectors: 'charts_data/ar-eco-sectors.csv',
@@ -196,7 +198,7 @@
       rivals: function(gd){ return line(gd, {suffix: STR.pts, prefix: STR.milei + ' '}); }
     },
     governors: { provinces: function(){ return ''; } },
-    economy: { inflation: latestPct, poverty: latestPct },
+    economy: { inflation: latestPct, poverty: latestPct, 'goods-services': function(){ return ''; } },
     forecast: {
       model: function(){
         var el = document.getElementById('prob'), t = el && el.textContent.trim();

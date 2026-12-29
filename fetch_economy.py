@@ -147,13 +147,16 @@ def poverty():
 # industrial manufactures (precious metals). Lithium stays in industry, inside chemicals: the API
 # does not separate it.
 MINING = {"111", "310"}
+# INDEC withholds the sector of part of the sales since 2018 (statistical secrecy), so earlier years
+# are not comparable; in 2018 itself most fuel exports were withheld.
+EXPORTS_FROM = "201901"
 SECTOR = {"1": "agro", "2": "agro", "3": "industry", "4": "energy"}   # anything else: not disclosed
 
 
 def exports():
     """Goods exports in millions of dollars, by month and over the last 12 months."""
     rows = indec_grouped("comercio_exterior_exportacion_bienes", "Periodo,rubro_cod,subrubro_cod",
-                         select="Periodo,rubro_cod,subrubro_cod,valor_FOB.sum()", Periodo="gte.200401")
+                         select="Periodo,rubro_cod,subrubro_cod,valor_FOB.sum()", Periodo="gte." + EXPORTS_FROM)
     names = ("agro", "industry", "energy", "mining", "undisclosed")
     cell = {}
     for r in rows:
