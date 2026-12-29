@@ -101,49 +101,14 @@ def dot_label(name):
     return f"{name} · encuestas"
 
 
-def _firm_key(name):
-    import re, unicodedata
-    s = "".join(c for c in unicodedata.normalize("NFD", name or "") if not unicodedata.combining(c)).lower()
-    s = re.sub(r"\b(consultora|consultores|consulting|asociados|grupo)\b", "", s)
-    return (re.sub(r"[^a-z0-9 ]", " ", s).split() or [""])[0]
-
-
-def runoff_polls():
-    """Milei-Kicillof polls as index.html (chart 01) uses them: EncuestAR's table plus the press polls in
-    runoff_matchups.csv that it does not list. EncuestAR can go weeks without adding polls."""
-    day = datetime.date.fromisoformat
-    enc = (load("encuestas_history.json") or {}).get("polls", [])
-    press, path = [], HERE / "runoff_matchups.csv"
-    rows = []
-    if path.exists():
-        with open(path, encoding="utf-8") as f:
-            rows = sorted((r for r in csv.DictReader(f) if r["opponent"] == "Kicillof" and r["milei"] and r["opponent_share"]),
-                          key=lambda r: r["end_date"])
-    for r in rows:
-        d, k, m, o = day(r["end_date"]), _firm_key(r["firm"]), float(r["milei"]), float(r["opponent_share"])
-        if any(_firm_key(p["firm"]) == k and abs((day(p["date"]) - d).days) <= 10 for p in enc):
-            continue
-        if any(abs((day(p["date"]) - d).days) <= 7 and ((p["milei"], p["kicillof"]) == (m, o) or _firm_key(p["firm"]) == k)
-               for p in press):
-            continue
-        press.append({"date": r["end_date"], "firm": r["firm"], "milei": m, "kicillof": o})
-    return sorted([p for p in enc if not p.get("archived")] + press, key=lambda p: p["date"])
-
-
 def runoff():
-    """Table and average of the runoff: Gaussian kernel, 16 days, one point a week, as in index.html."""
-    import math
-    polls = runoff_polls()
-    xs = [datetime.date.fromisoformat(p["date"]).toordinal() for p in polls]
-    a = {"dates": [], "milei": [], "kicillof": []}
-    for g in (sorted({*range(xs[0], xs[-1] + 1, 7), xs[-1]}) if xs else []):
-        w = [math.exp(-0.5 * ((x - g) / 16) ** 2) for x in xs]
-        a["dates"].append(datetime.date.fromordinal(g).isoformat())
-        for k in ("milei", "kicillof"):
-            a[k].append(round(sum(wi * p[k] for wi, p in zip(w, polls)) / sum(w), 1))
-    t = with_dots([("Milei", a["dates"], a["milei"]), ("Kicillof", a["dates"], a["kicillof"])],
-                  [(dot_label("Milei"), [(p["date"], p["milei"]) for p in polls]),
-                   (dot_label("Kicillof"), [(p["date"], p["kicillof"]) for p in polls])])
+    e = load("encuestas_history.json") or {}
+    a = e.get("avg") or {}
+    polls = [p for p in e.get("polls", []) if not p.get("archived")]
+    t = with_dots([("Milei", a.get("dates", []), a.get("milei", [])),
+                   ("Kicillof", a.get("dates", []), a.get("kicillof", []))],
+                  [(dot_label("Milei"), [(p["date"], p.get("milei")) for p in polls]),
+                   (dot_label("Kicillof"), [(p["date"], p.get("kicillof")) for p in polls])])
     return t, a
 
 

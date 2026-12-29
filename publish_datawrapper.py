@@ -108,7 +108,7 @@ def build_specs():
                   lines_meta({"Javier Milei": C["milei"], "Axel Kicillof": C["kicillof"], "Sergio Massa": C["gris"],
                               "Patricia Bullrich": "#A88BE6"}, dots=False), "ar"))
     t, _, month = P.governors()
-    specs.append(("ar-governors", f"Imagen de los gobernadores, {(month or '').lower()}".strip(", "), "d3-bars-stacked", t,
+    specs.append(("ar-governors", f"Imagen de los gobernadores, {month or ''}".strip(", "), "d3-bars-stacked", t,
                   {"visualize": {"custom-colors": {"Positiva": C["pos"], "Negativa": C["neg"], "NS/NC": C["ns"]},
                                  "show-values": True, "sort-bars": False},
                    "describe": {"source-name": SOURCE + " · CB Consultora", "number-append": "%"}}, "ar"))

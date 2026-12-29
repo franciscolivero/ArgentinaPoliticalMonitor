@@ -6,10 +6,9 @@ draft_posts.py — writes this week's three Substack drafts from the monitor's d
     posts/AAAA-MM-DD-latam.md       presidential ranking, then one chart + paragraph per country
     posts/AAAA-MM-DD-europa.md      ranking of European heads of government, then one chart + paragraph per country
 
-Every number and every week-on-week / month-on-month change is filled in from the repo. The charts of
-the Argentina post are images (post_images/, make_post_images.py). In the other two, each chart line is
-the Datawrapper address from datawrapper_charts.json: in Substack, paste it on its own line and the
-live chart appears. The wording follows the author's house style (see the note above
+Every number and every week-on-week / month-on-month change is filled in from the repo. Each chart
+line is the Datawrapper address from datawrapper_charts.json: in Substack, paste it on its own line
+and the live chart appears. The wording follows the author's house style (see the note above
 argentina()): numbers and changes only, one interpretive sentence at most, link to the monitor.
 
 Usage:  python draft_posts.py [--date AAAA-MM-DD]
@@ -17,12 +16,10 @@ Usage:  python draft_posts.py [--date AAAA-MM-DD]
 
 import sys, json, datetime, pathlib
 import post_data as P
-from publish_datawrapper import build_specs
 
 HERE = pathlib.Path(__file__).parent
 STATE = HERE / "datawrapper_charts.json"
 SIGN = "F.M.O."
-TITLES = {}      # chart key -> title, filled on first use by image()
 
 
 def embed(key, state):
@@ -30,14 +27,6 @@ def embed(key, state):
     if s and s.get("published") and s.get("embed"):
         return s["embed"]
     return f"[gráfico {key}: todavía no publicado en Datawrapper; ver datawrapper_log.txt]"
-
-
-def image(key, today):
-    """Charts of the Argentina post: images drawn by make_post_images.py, titled as in
-    publish_datawrapper.py. ?v= keeps Substack from reusing last week's copy."""
-    if not TITLES:
-        TITLES.update((s[0], s[1]) for s in build_specs())
-    return f"![{TITLES[key]}]({PAGES}post_images/{key}.png?v={today.isoformat()})"
 
 
 def trend_word(d, small=1.0):
@@ -48,22 +37,12 @@ def trend_word(d, small=1.0):
     return "en alza" if d > 0 else "en baja"
 
 
-def _ylist(xs):
+def ylist(xs):
     """'a, b y c' (Spanish list with 'y' before the last item)."""
     xs = list(xs)
     if not xs:
         return ""
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " y " + xs[-1]
-
-
-def ylist(items):
-    """'a, b y c', with 'e' before an i- sound (e Ignacio, e industria)."""
-    items = list(items)
-    s = _ylist(items)
-    last = str(items[-1]) if items else ""
-    if len(items) > 1 and last.lower().startswith(("i", "hi", "í")) and s.endswith(" y " + last):
-        s = s[:-len(last) - 3] + " e " + last
-    return s
 
 
 def month_span(a, b):
@@ -360,7 +339,7 @@ def argentina(today, state):
                 txt += f"; Polymarket, {P.pct(100 * L1['p_market'])}"
             w(txt + ".")
             w("")
-        w(image("ar-forecast", today))
+        w(embed("ar-forecast", state))
         w("")
 
     w("## La aprobación de Milei")
@@ -376,7 +355,7 @@ def argentina(today, state):
     w(f"El promedio ubica la aprobación de la gestión en {P.pct(a_now, 1)} y la desaprobación en "
       f"{P.pct(d_now, 1)}, un saldo neto de {P.num(a_now - d_now, 1)} puntos.{then}")
     w("")
-    w(image("ar-approval", today))
+    w(embed("ar-approval", state))
     w("")
     if new_polls:
         lst = "; ".join(f"{poll_source(p['firm'])[0]} ({P.pct(p['approve'])} aprueba"
@@ -396,7 +375,7 @@ def argentina(today, state):
         txt += " Es un empate técnico."
     w(txt)
     w("")
-    w(image("ar-runoff", today))
+    w(embed("ar-runoff", state))
     w("")
 
     w("## La primera vuelta, por espacio")
@@ -409,11 +388,11 @@ def argentina(today, state):
       f"{P.pct(esv('Peronismo'), 1)} ({P.delta(esv('Peronismo'), esv('Peronismo', t30))}). Los indecisos {verb} "
       f"{'en ' if verb == 'se ubican' else 'a '}{P.pct(und, 1)} ({P.delta(und, und30)}).")
     w("")
-    w(image("ar-espacio", today))
+    w(embed("ar-espacio", state))
     w("")
     w(f"Si se suma el PRO, el bloque LLA + PRO llega a {P.pct(esv('Alianza LLA+PRO'), 1)}.")
     w("")
-    w(image("ar-alianza", today))
+    w(embed("ar-alianza", state))
     w("")
 
     w("## Confianza en el gobierno")
@@ -421,7 +400,7 @@ def argentina(today, state):
     w(f"El Índice de Confianza en el Gobierno de la Di Tella fue de {P.num(i_now['value'])} en "
       f"{P.fmonth(i_now['date'])}, contra {P.num(i_prev['value'])} el mes anterior.")
     w("")
-    w(image("ar-icg", today))
+    w(embed("ar-icg", state))
     w("")
     parts = []
     for k, v in comp["series"].items():
@@ -431,7 +410,7 @@ def argentina(today, state):
         f"{n} {P.num(v)} ({'sin cambios' if d is None or abs(d) < 0.005 else ('+' if d > 0 else '−') + P.num(abs(d))})"
         for n, v, d in parts) + ".")
     w("")
-    w(image("ar-icg-comp", today))
+    w(embed("ar-icg-comp", state))
     w("")
     others = {k: v for k, v in at_m.items() if k != "Milei"}
     above = sorted(k for k, v in others.items() if v > at_m.get("Milei", 0))
@@ -445,7 +424,7 @@ def argentina(today, state):
     w(f"En su mes {maxm} de gestión, Milei está en {P.num(at_m.get('Milei'))}: {rel} en el mismo punto de "
       f"sus mandatos.")
     w("")
-    w(image("ar-icg-pres", today))
+    w(embed("ar-icg-pres", state))
     w("")
     alliance = esv("Alianza LLA+PRO")
     refs = [x for x in (alliance, a_now) if x is not None]
@@ -466,7 +445,7 @@ def argentina(today, state):
       f"actual, el voto implícito es {P.pct(reg['implied'], 1)} y la recta de ajuste lo lleva a "
       f"{P.pct(reg['fitted'], 1)}. {cmp}")
     w("")
-    w(image("ar-icg-votes", today))
+    w(embed("ar-icg-votes", state))
     w("")
 
     if cands:
@@ -479,7 +458,7 @@ def argentina(today, state):
             bits.append(f"{c['name']} {P.pct(pts[-1][1])} ({P.delta(pts[-1][1], old, 0)})")
         w("En Polymarket, la probabilidad de ganar en 2027 (y su cambio en 30 días): " + "; ".join(bits) + ".")
         w("")
-        w(image("ar-polymarket", today))
+        w(embed("ar-polymarket", state))
         w("")
 
     if govs:
@@ -496,7 +475,7 @@ def argentina(today, state):
           ylist(f"{g['gov']} ({g['prov']}, {P.pct(g['pos'], 1)})" for g in top) + "; abajo, " +
           ylist(f"{g['gov']} ({g['prov']}, {P.pct(g['pos'], 1)})" for g in reversed(bot)) + ".")
         w("")
-        w(image("ar-governors", today))
+        w(embed("ar-governors", state))
         w("")
         line = ""
         if ch:
@@ -533,7 +512,7 @@ def argentina(today, state):
         w(f"![Imagen positiva de Milei, Kicillof y Bullrich, provincia por provincia]({PAGES}post_images/"
           f"ar-prov-small-multiples.png?v={today.isoformat()})")
         w("")
-        w(image("ar-prov-shift", today))
+        w(embed("ar-prov-shift", state))
         w("")
         line = (f"En {month_only(a, today)} Milei tenía mejor imagen que Kicillof en {f['milei_ahead']} de los "
                 f"{f['n']} distritos; en {month_only(b, today)}, en {l['milei_ahead']}.")
