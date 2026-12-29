@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0F2238">
 <title data-i18n="eco.title">Monitor económico de la Argentina</title>
-<meta name="description" content="Inflación, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con datos oficiales del INDEC y de la Universidad Di Tella. Por Francisco M. Olivero." data-i18n-attr="content:eco.desc">
+<meta name="description" content="Inflación, salarios, dólar, reservas, sector externo, actividad y pobreza en la Argentina, con datos oficiales del INDEC, el Banco Central y la Universidad Di Tella. Por Francisco M. Olivero." data-i18n-attr="content:eco.desc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
@@ -31,14 +31,14 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Monitor económico de la Argentina" data-i18n-attr="content:eco.ogTitle">
-<meta property="og:description" content="Inflación, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con datos oficiales del INDEC y de la Universidad Di Tella. Por Francisco M. Olivero." data-i18n-attr="content:eco.ogDesc">
+<meta property="og:description" content="Inflación, salarios, dólar, reservas, sector externo, actividad y pobreza en la Argentina, con datos oficiales del INDEC, el Banco Central y la Universidad Di Tella. Por Francisco M. Olivero." data-i18n-attr="content:eco.ogDesc">
 <meta property="og:url" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/economy.html">
 <meta property="og:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/economy.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Monitor económico de la Argentina">
-<meta name="twitter:description" content="Inflación, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con datos oficiales del INDEC y de la Universidad Di Tella. Por Francisco M. Olivero.">
+<meta name="twitter:description" content="Inflación, salarios, dólar, reservas, sector externo, actividad y pobreza en la Argentina, con datos oficiales del INDEC, el Banco Central y la Universidad Di Tella. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/economy.png">
 <script src="i18n.js"></script>
 <script src="share.js" defer></script>
@@ -77,6 +77,10 @@
     <a href="#emae">EMAE</a>
     <a href="#sectors" data-i18n="eco.nSectors">Sectores</a>
     <a href="#goods-exports" data-i18n="eco.nExp">Exportaciones</a>
+    <a href="#dollar" data-i18n="eco.nUsd">Dólar</a>
+    <a href="#reserves" data-i18n="eco.nRes">Reservas</a>
+    <a href="#bcra-purchases" data-i18n="eco.nBuy">Compras del BCRA</a>
+    <a href="#external" data-i18n="eco.nExt">Sector externo</a>
     <a href="#poverty" data-i18n="eco.nPov">Pobreza</a>
     <a href="#icc" data-i18n="eco.nIcc">Confianza</a>
     <a href="#sources" data-i18n="c.sources">Fuentes</a>
@@ -87,7 +91,7 @@
 <main id="top">
   <header class="hero">
     <h1 data-i18n="c.navEconomy">Economía</h1>
-    <p class="stand" data-i18n="eco.stand">Precios, salarios, actividad, pobreza y confianza del consumidor en la Argentina, con el último dato oficial de cada serie.</p>
+    <p class="stand" data-i18n="eco.stand">Precios, salarios, actividad, dólar, reservas, sector externo, pobreza y confianza del consumidor en la Argentina, con el último dato oficial de cada serie.</p>
     <div class="stats" id="stats"></div>
   </header>
 
@@ -132,6 +136,33 @@
     <div class="plot" id="p-goods-exports" style="height:420px"></div>
   </section>
 
+  <section class="block" id="dollar">
+    <h2 data-i18n="eco.tUsd">Dólar oficial</h2>
+    <p class="sub" data-i18n="eco.sUsd">Pesos por dólar, cotización de cada día hábil desde enero de 2023.</p>
+    <div class="key" data-i18n-html="eco.keyUsd"><span><i style="background:#2F6FA8"></i>Minorista (promedio de los bancos, venta)</span><span><i style="background:#0F2238"></i>Mayorista (referencia del BCRA)</span></div>
+    <div class="plot" id="p-dollar" style="height:360px"></div>
+    <p class="sub" id="fx-others" style="margin:10px 0 0"></p>
+  </section>
+
+  <section class="block" id="reserves">
+    <h2 data-i18n="eco.tRes">Reservas internacionales del BCRA</h2>
+    <p class="sub" data-i18n="eco.sRes">Reservas brutas, en miles de millones de dólares, por día.</p>
+    <div class="plot" id="p-reserves" style="height:360px"></div>
+  </section>
+
+  <section class="block" id="bcra-purchases">
+    <h2 data-i18n="eco.tBuy">Compras netas de dólares del BCRA</h2>
+    <p class="sub" data-i18n="eco.sBuy">Millones de dólares por mes. Por encima de cero, el Banco Central compró más de lo que vendió.</p>
+    <div class="plot" id="p-bcra-purchases" style="height:360px"></div>
+  </section>
+
+  <section class="block" id="external">
+    <h2 data-i18n="eco.tExt">Sector externo: por dónde entran y salen los dólares</h2>
+    <p class="sub" data-i18n="eco.sExt">Cuenta corriente del balance cambiario, en miles de millones de dólares, acumulado de los últimos 12 meses. Por encima de cero, entraron más dólares de los que salieron.</p>
+    <div class="key" data-i18n-html="eco.keyExt"><span><i style="background:#0F2238"></i>Total</span><span><i style="background:#24875A"></i>Bienes</span><span><i style="background:#C2701C"></i>Servicios</span><span><i style="background:#C8443A"></i>Intereses y utilidades</span></div>
+    <div class="plot" id="p-external" style="height:420px"></div>
+  </section>
+
   <section class="block" id="poverty">
     <h2 data-i18n="eco.tPov">Pobreza e indigencia</h2>
     <p class="sub" data-i18n="eco.sPov">Porcentaje de personas en los 31 aglomerados urbanos que mide el INDEC, por semestre.</p>
@@ -149,12 +180,16 @@
     <h2 data-i18n="c.sources">Fuentes</h2>
     <ul data-i18n-html="eco.srcList">
       <li><b>INDEC</b>, por medio de su <a href="https://api.indec.gob.ar/" target="_blank" rel="noopener">API oficial</a>: índice de precios al consumidor (nacional, base diciembre de 2016), índice de salarios, estimador mensual de actividad económica (EMAE, general y por sectores), exportaciones de bienes e incidencia de la pobreza y la indigencia (EPH). Los últimos datos suelen ser provisorios y el INDEC los revisa.</li>
+      <li><b>Banco Central (BCRA)</b>, por medio de sus <a href="https://www.bcra.gob.ar/apis-banco-central/" target="_blank" rel="noopener">API oficiales</a>: reservas, tipo de cambio minorista y mayorista, compras de divisas y balance cambiario. El último dato diario suele tener entre uno y cinco días; el balance cambiario sale con uno o dos meses de demora.</li>
+      <li><b>Dólar</b>: son cotizaciones oficiales. El BCRA no publica en sus API el dólar MEP, el contado con liquidación ni el informal.</li>
+      <li><b>Reservas</b>: son brutas, es decir, no descuentan las deudas en dólares del BCRA ni los depósitos en dólares que los bancos guardan en él. Cambian también por pagos de deuda, préstamos y el precio del oro, así que no suben lo mismo que las compras.</li>
+      <li><b>Sector externo</b>: el balance cambiario cuenta los dólares que pasaron por el mercado oficial cuando se cobraron o pagaron. Por eso el saldo de bienes no coincide con la balanza comercial del INDEC, que registra los embarques. El total incluye además las transferencias corrientes, que son muy chicas.</li>
       <li><b>Universidad Torcuato Di Tella</b>: Índice de Confianza del Consumidor (ICC), en la serie que publica <a href="https://datos.gob.ar/" target="_blank" rel="noopener">datos.gob.ar</a>.</li>
       <li><b>Poder de compra</b>: cálculo propio, índice de salarios dividido por el IPC, con noviembre de 2023 (el último mes completo antes del cambio de gobierno) igual a 100. No es una cifra que publique el INDEC.</li>
       <li><b>Salario no registrado</b>: el INDEC aclara que esta serie tiene un rezago de cinco meses, porque sale de promedios trimestrales móviles de la EPH. Por eso cada valor se compara con los precios de cinco meses antes, y su línea termina antes que las otras dos. Además viene de una encuesta a hogares y no de los registros de las empresas, así que es menos precisa.</li>
       <li><b>Exportaciones</b>: INDEC, comercio exterior de bienes, en dólares corrientes y sin servicios. Agro suma productos primarios y manufacturas de origen agropecuario, incluida la pesca. Minería suma metales preciosos y minerales metalíferos; el litio queda en industria, porque el INDEC lo publica dentro de los productos químicos. El INDEC reserva el sector de parte de las ventas por secreto estadístico (línea gris), así que cada sector exporta algo más de lo que se ve. En combustibles lo reservado bajó con los años: la línea muestra el 64% de esas ventas en 2019 y el 84% en 2025, por lo que exagera su crecimiento.</li>
       <li><b>Pobreza</b>: el segundo semestre de 2019 no incluye Gran Resistencia y el segundo de 2020 no incluye Ushuaia-Río Grande.</li>
-      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El IPC, los salarios, el EMAE, las exportaciones y el ICC son mensuales; la pobreza, semestral.</li>
+      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El dólar, las reservas y las compras del BCRA son diarios; el IPC, los salarios, el EMAE, las exportaciones, el balance cambiario y el ICC, mensuales; la pobreza, semestral.</li>
     </ul>
   </footer>
 </main>
@@ -199,20 +234,23 @@
   function govNote(){ return {x:'2023-12-10',xref:'x',yref:'paper',y:1,yanchor:'bottom',xanchor:'left',showarrow:false,text:T('eco.gov'),font:{family:FONT,size:11.5,color:C.muted}}; }
   function endLabel(x,y,text){ return {x:x,y:y,xanchor:'left',xshift:7,showarrow:false,text:'<b>'+text+'</b>',font:{family:FONT,size:12.5,color:C.ink}}; }
   function range(first,lastX,padDays){ var h=new Date(lastX+'T00:00:00Z'); h.setUTCDate(h.getUTCDate()+(padDays||20)); return [first,h.toISOString().slice(0,10)]; }
-  function draw(id,d,fn){
+  function draw(id,d,fn,err){
     var el=document.getElementById('p-'+id);
-    if(!d){ el.outerHTML='<div class="empty">'+T('eco.loadError')+'</div>'; return; }
+    if(!d){ el.outerHTML='<div class="empty">'+T(err||'eco.loadError')+'</div>'; return; }
     fn(el);
   }
 
   function go(){
     CONFIG=I.plotCfg(CONFIG);
-    fetch('economy.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(render)
+    var json=function(f){ return fetch(f,{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }); };
+    // the central bank's file on its own: if it fails, the rest of the page still draws
+    Promise.all([json('economy.json'),json('bcra.json').catch(function(){ return {}; })]).then(function(d){ render(d[0],d[1]); })
       .catch(function(){ [].forEach.call(document.querySelectorAll('.plot'),function(p){ if(!p.data) p.innerHTML='<div class="empty">'+T('eco.loadError')+'</div>'; }); });
   }
 
-  function render(E){
-    if(E.updated) document.getElementById('updated').textContent=I.day(E.updated);
+  function render(E,B){
+    var upd=[E.updated,B.updated].filter(Boolean).sort().pop();
+    if(upd) document.getElementById('updated').textContent=I.day(upd);
     var P=E.cpi, W=E.wages, A=E.emae, S=E.sectors, V=E.poverty, K=E.icc;
 
     // ---- latest figures ----
@@ -222,6 +260,11 @@
     if(P) stat('inflation',f1(end(P.general_mom))+'%',T('eco.kInfl'),T('eco.kInflP',{m:I.month(end(P.dates)),y:f1(end(P.general_yoy))}));
     if(W) stat('wages',sg(end(W.registered_real)-100)+'%',T('eco.kWages'),T('eco.kWagesP',{m:I.month(end(W.dates))}));
     if(A) stat('emae',sg(end(A.yoy))+'%',T('eco.kEmae'),T('eco.kEmaeP',{m:I.month(end(A.dates)),v:sg(end(A.mom))}));
+    if(B.dollar){ var U=B.dollar; stat('dollar','$'+I.int(end(U.wholesale)),T('eco.kUsd'),T('eco.kUsdP',{d:I.day(end(U.dates)),v:I.int(end(U.retail))})); }
+    if(B.reserves){ var R=B.reserves, ago=new Date(end(R.dates)+'T00:00:00Z'); ago.setUTCDate(ago.getUTCDate()-30); ago=ago.toISOString().slice(0,10);
+      var j30=0; R.dates.forEach(function(d,i){ if(d<=ago) j30=i; });
+      stat('reserves',f1(end(R.gross)/1000),T('eco.kRes'),T('eco.kResP',{d:I.day(end(R.dates)),v:sg((end(R.gross)-R.gross[j30])/1000)})); }
+    if(B.balance) stat('external',sg(end(B.balance.current_12m)/1000),T('eco.kExt'),T('eco.kExtP',{m:I.month(end(B.balance.dates))}));
     if(V) stat('poverty',f1(end(V.poverty))+'%',T('eco.kPov'),T('eco.kPovP',{s:sem(end(V.dates)),v:f1(end(V.indigence))}));
     if(K){ var n=K.national.length; stat('icc',f1(K.national[n-1]),T('eco.kIcc'),T('eco.kIccP',{m:I.month(end(K.dates)),v:sg(K.national[n-1]-K.national[n-2])})); }
     document.getElementById('stats').innerHTML=st.join('');
@@ -301,6 +344,53 @@
       Plotly.newPlot(el,t,lay({annotations:ann,shapes:gov(),margin:{l:40,r:104,t:22,b:36},
         yaxis:ax({rangemode:'tozero'}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range(x[0],end(x),5)})}),CONFIG);
     });
+
+    // ---- official dollar ----
+    draw('dollar',B.dollar,function(el){
+      var U=B.dollar, k=U.dates.findIndex(function(d){return d>='2023-01-01';}), x=U.dates.slice(k), O=U.others, ann=[govNote()];
+      var up=end(U.retail)>=end(U.wholesale)?1:-1;
+      var t=[['retail',C.blue,'eco.usdRetail',up],['wholesale',C.ink,'eco.usdWholesale',-up]].map(function(s){
+        var y=U[s[0]].slice(k), a=endLabel(end(x),end(y),T(s[2])+' $'+I.int(end(y))); a.yshift=9*s[3]; ann.push(a);
+        return {type:'scatter',mode:'lines',name:T(s[2]),x:x,y:y,line:{color:s[1],width:2},customdata:y.map(function(v){return I.num(v,2);}),
+          hovertemplate:T(s[2])+': $%{customdata}<extra></extra>'};
+      });
+      if(O) document.getElementById('fx-others').textContent=T('eco.others',{d:I.day(O.date),e:I.num(O.euro,0),r:I.num(O.real,0),y:I.num(O.yuan,0)});
+      Plotly.newPlot(el,t,lay({annotations:ann,shapes:gov(),margin:{l:48,r:122,t:22,b:36},
+        yaxis:ax({tickprefix:'$',rangemode:'tozero',tickformat:',d'}),xaxis:ax({type:'date',hoverformat:'%d %b %Y',nticks:innerWidth<600?4:8,range:range('2023-01-01',end(x),5)})},'BCRA'),CONFIG);
+    },'eco.loadErrorB');
+
+    // ---- reserves ----
+    draw('reserves',B.reserves,function(el){
+      var R=B.reserves, x=R.dates, y=R.gross.map(function(v){return v/1000;});
+      Plotly.newPlot(el,[{type:'scatter',mode:'lines',name:T('eco.nRes'),x:x,y:y,line:{color:C.blue,width:2},customdata:R.gross.map(function(v){return I.int(v);}),
+        hovertemplate:T('eco.hRes')+'<extra></extra>'}],
+        lay({annotations:[govNote(),endLabel(end(x),end(y),f1(end(y)))],shapes:gov(),
+          yaxis:ax({rangemode:'tozero'}),xaxis:ax({type:'date',hoverformat:'%d %b %Y',nticks:8,range:range(x[0],end(x))})},'BCRA'),CONFIG);
+    },'eco.loadErrorB');
+
+    // ---- net purchases of foreign currency; the last month is still running and is drawn lighter ----
+    draw('bcra-purchases',B.purchases,function(el){
+      var Q=B.purchases, k=Q.dates.indexOf('2023-01'), d=Q.dates.slice(k), y=Q.net.slice(k), n=d.length-1;
+      var names=d.map(function(m,i){ return i===n?T('eco.toDay',{m:I.month(m),d:+Q.through.slice(8)}):I.month(m); });
+      Plotly.newPlot(el,[{type:'bar',x:d.map(iso),y:y,marker:{color:y.map(function(v){return v<0?C.red:C.green;}),opacity:y.map(function(v,i){return i===n?0.55:1;})},
+        customdata:y.map(function(v,i){return [names[i],(v<0?'−':'')+I.int(Math.abs(v))];}),hovertemplate:T('eco.hBuy')+'<extra></extra>'}],
+        lay({hovermode:'closest',bargap:0.25,shapes:gov(),margin:{l:52,r:16,t:22,b:36},
+          annotations:[govNote()].concat(innerWidth<600?[]:[{x:iso(d[n]),y:Math.max(0,y[n]),yanchor:'bottom',yshift:4,showarrow:false,text:'<b>'+I.int(y[n])+'</b>',font:{family:FONT,size:12.5,color:C.ink}}]),
+          yaxis:ax({zeroline:true,zerolinecolor:'#9AA7B4',tickformat:',d'}),xaxis:ax({type:'date',showgrid:false,nticks:innerWidth<600?4:8})},'BCRA'),CONFIG);
+    },'eco.loadErrorB');
+
+    // ---- current account of the foreign exchange balance ----
+    draw('external',B.balance,function(el){
+      var X=B.balance, k=X.current_12m.findIndex(function(v){return v!=null;}), d=X.dates.slice(k), x=d.map(iso), ann=[govNote()];
+      var t=[['goods',C.green,2.2],['services',C.orange,2.2],['income',C.red,2.2],['current',C.ink,3]].map(function(s){
+        var y=X[s[0]+'_12m'].slice(k).map(function(v){return v/1000;}), m=X[s[0]].slice(k), name=T(s[0]==='income'?'eco.xl_income':'eco.xt_'+s[0]);
+        ann.push(endLabel(end(x),end(y),T('eco.xt_'+s[0])+' '+sg(end(y))));
+        return {type:'scatter',mode:'lines',name:name,x:x,y:y,line:{color:s[1],width:s[2]},customdata:y.map(function(v,i){return [sg(v),sg(m[i]/1000)];}),
+          hovertemplate:name+': '+T('eco.hExp')+'<extra></extra>'};
+      });
+      Plotly.newPlot(el,t,lay({annotations:ann,shapes:gov(),margin:{l:40,r:110,t:22,b:36},
+        yaxis:ax({zeroline:true,zerolinecolor:'#9AA7B4'}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range(x[0],end(x),5)})},'BCRA'),CONFIG);
+    },'eco.loadErrorB');
 
     // ---- poverty ----
     draw('poverty',V,function(el){

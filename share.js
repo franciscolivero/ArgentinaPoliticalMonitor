@@ -179,6 +179,10 @@
       wages: 'charts_data/ar-eco-wages.csv',
       emae: 'charts_data/ar-eco-emae.csv',
       sectors: 'charts_data/ar-eco-sectors.csv',
+      dollar: 'charts_data/ar-bcra-dollar.csv',
+      reserves: 'charts_data/ar-bcra-reserves.csv',
+      'bcra-purchases': 'charts_data/ar-bcra-purchases.csv',
+      external: 'charts_data/ar-bcra-balance.csv',
       poverty: 'charts_data/ar-eco-poverty.csv',
       icc: 'charts_data/ar-eco-icc.csv'
     },
@@ -198,7 +202,7 @@
       rivals: function(gd){ return line(gd, {suffix: STR.pts, prefix: STR.milei + ' '}); }
     },
     governors: { provinces: function(){ return ''; } },
-    economy: { inflation: latestPct, poverty: latestPct, 'goods-services': function(){ return ''; } },
+    economy: { 'bcra-purchases': function(){ return ''; }, external: function(){ return ''; }, inflation: latestPct, poverty: latestPct, 'goods-services': function(){ return ''; } },
     forecast: {
       model: function(){
         var el = document.getElementById('prob'), t = el && el.textContent.trim();

@@ -1,7 +1,9 @@
 name: Update economy
 
-# Daily: reads INDEC's API (CPI, wages, EMAE, poverty) and Di Tella's ICC, and writes economy.json
-# and charts_data/ar-eco-*.csv for economy.html. Days with nothing new end without a commit.
+# Daily: reads INDEC's API (CPI, wages, EMAE, poverty) and Di Tella's ICC (fetch_economy.py), and the
+# central bank's APIs (reserves, dollar, foreign exchange; fetch_bcra.py, no key needed). Writes
+# economy.json, bcra.json and their CSVs in charts_data/ for economy.html. Days with nothing new end
+# without a commit.
 #
 # Needs the repository secret INDEC_API_TOKEN (Settings > Secrets and variables > Actions).
 # INDEC tokens last about 180 days: when the run fails with HTTP 401, create a new one at
@@ -35,12 +37,16 @@ jobs:
           INDEC_API_TOKEN: ${{ secrets.INDEC_API_TOKEN }}
         run: python fetch_economy.py
 
+      - name: Fetch central bank series
+        if: always()
+        run: python fetch_bcra.py
+
       - name: Commit (if changed)
         if: always()          # one failed source must not hold back the others
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add economy.json charts_data/ar-eco-*.csv
+          git add economy.json bcra.json charts_data/ar-eco-*.csv charts_data/ar-bcra-*.csv
           if git diff --cached --quiet; then
             echo "No change"
           else
