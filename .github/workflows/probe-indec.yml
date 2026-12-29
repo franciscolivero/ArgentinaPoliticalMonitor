@@ -1,0 +1,45 @@
+name: Probe INDEC (temporary)
+on:
+  push:
+    branches: [claude/charming-galileo-wcuv3g]
+    paths: [".github/workflows/probe-indec.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - env:
+          INDEC_API_TOKEN: ${{ secrets.INDEC_API_TOKEN }}
+        run: |
+          python - <<'P'
+          import os,requests,collections
+          H={"Authorization":"Bearer "+os.environ["INDEC_API_TOKEN"].strip(),"Prefer":"count=exact"}
+          def q(t,**p):
+              r=requests.get("https://api.indec.gob.ar/v1/"+t,params=p,headers=H,timeout=60)
+              return r.status_code,r.headers.get("Content-Range"),r.json()
+          X="comercio_exterior_exportacion_bienes"
+          s,c,d=q("comercio_exterior_nomenclaturas",nombre_columna="not.ilike.*pais*",limit=1000,order="nombre_columna,codigo");print("NOM",s,c)
+          for r in d: print("N|",r["nombre_columna"],"|",r["codigo"],"|",r["codigo_descripcion"])
+          s,c,d=q("comercio_exterior_nomenclaturas",nombre_columna="ilike.*pais*",limit=1000);print("PAISES",s,c,[(r["codigo"],r["codigo_descripcion"]) for r in d if any(w in r["codigo_descripcion"].lower() for w in("total","indet","confid","resto","otros"))])
+          print("AGG",q(X,select="Periodo,rubro_cod,valor_FOB.sum()",Periodo="eq.202610"))
+          s,c,d=q(X,order="Periodo.desc",limit=2);print("LAST",s,c,d)
+          for m in ("202610","202310"):
+              rows=[];n=1
+              while len(rows)<n:
+                  s,c,d=q(X,Periodo="eq."+m,order="rubro_cod,subrubro_cod,pais_cod",limit=1000,offset=len(rows));n=int(c.split("/")[1]);rows+=d
+                  if not d: break
+              t=collections.Counter();nul=collections.Counter()
+              for r in rows:
+                  k=(r["rubro_cod"],r["subrubro_cod"])
+                  if r["valor_FOB"] is None: nul[k]+=1
+                  else: t[k]+=r["valor_FOB"]
+              print("MES",m,len(rows),"nulos",sum(nul.values()),"total",round(sum(t.values())/1e6,2))
+              for k in sorted(set(t)|set(nul),key=str): print("S|",m,k,round(t[k]/1e6,3),"nul",nul[k])
+          s,c,d=q("ipc_nacional",region="eq.Nacional",codigo="in.(B,S)",tipo_de_indicador="eq.v_m",order="periodo.desc",limit=4);print("BS",s,c,d)
+          P
