@@ -472,6 +472,13 @@ def economy():
     return e if e and all(k in e for k in need) else None
 
 
+def bcra():
+    """bcra.json (central bank series), or None while any of its blocks is missing."""
+    b = load("bcra.json")
+    need = ("reserves", "dollar", "purchases", "balance", "credit")
+    return b if b and all(k in b for k in need) else None
+
+
 def sectors_now(e):
     """[(name, year-on-year change)] for the latest month, best first."""
     rows = [(n, e["sectors"][c + "_yoy"][-1]) for c, n in SECTOR_ES.items()]

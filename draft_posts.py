@@ -180,6 +180,56 @@ def rose(v, up="subió", down="cayó"):
     return f"{up if v > 0 else down} {P.pct(abs(v), 1)}" if abs(v) >= 0.05 else "no cambió"
 
 
+def bcra_section(b, today, w, img):
+    """Central bank series of economy.html: dollar, reserves, external sector and credit."""
+    mon = lambda m: month_only(m, today)
+    whole = lambda v: f"{round(v):,}".replace(",", ".")
+    bn = lambda v: P.num(abs(v) / 1000, 1)
+    usd, res, buy, bal, cr = (b[k] for k in ("dollar", "reserves", "purchases", "balance", "credit"))
+    back = lambda d, n: (datetime.date.fromisoformat(d) - datetime.timedelta(days=n)).isoformat()
+
+    w("### Dólar y reservas")
+    w("")
+    d, v = usd["dates"][-1], usd["wholesale"]
+    ch = lambda n: (v[-1] / P.at(usd["dates"], v, back(d, n)) - 1) * 100
+    w(f"El dólar oficial mayorista cerró a {whole(v[-1])} pesos el {P.fdate(d)} y el minorista, a {whole(usd['retail'][-1])}. "
+      f"En 30 días el mayorista {rose(ch(30))}; en un año {rose(ch(365))}.")
+    img("dollar", "Dólar oficial, minorista y mayorista")
+    d, g = res["dates"][-1], res["gross"]
+    df = g[-1] - P.at(res["dates"], g, back(d, 30))
+    n, m = buy["net"], buy["dates"]
+    side = lambda x: f"{'compró' if x >= 0 else 'vendió'} {whole(abs(x))} millones"
+    w(f"Las reservas brutas del Banco Central eran de {whole(g[-1])} millones de dólares el {P.fdate(d)}, "
+      f"{whole(abs(df))} millones {'más' if df >= 0 else 'menos'} que 30 días antes.")
+    img("reserves", "Reservas internacionales del Banco Central")
+    year = sum(x for k, x in zip(m, n) if k[:4] == m[-1][:4])
+    w(f"En {mon(m[-1])}, hasta el día {int(buy['through'][8:])}, el Banco Central {side(n[-1])} de dólares netos. En "
+      f"{mon(m[-2])} {side(n[-2])}. En lo que va de {m[-1][:4]} {side(year)}.")
+    img("purchases", "Compras netas de dólares del Banco Central")
+
+    w("### Sector externo")
+    w("")
+    t = lambda k: bal[k + "_12m"][-1]
+    sign = lambda x: "un superávit" if x >= 0 else "un déficit"
+    w(f"En los doce meses hasta {mon(bal['dates'][-1])}, la cuenta corriente del balance cambiario tuvo {sign(t('current'))} de "
+      f"{whole(abs(t('current')))} millones de dólares, contra {sign(bal['current_12m'][-13])} de "
+      f"{whole(abs(bal['current_12m'][-13]))} millones un año antes. Los bienes dejaron un saldo de {P.num(t('goods') / 1000, 1)} mil "
+      f"millones; los servicios, de {P.num(t('services') / 1000, 1)}, y los intereses y utilidades, de {P.num(t('income') / 1000, 1)}.")
+    img("external", "Cuenta corriente del balance cambiario, acumulado de 12 meses")
+    c = [-x for x in bal["cash"]]
+    net = lambda x: f"{'compró' if x >= 0 else 'vendió'} {bn(x)} mil millones de dólares netos"
+    w(f"El sector privado {net(c[-1])} en {mon(bal['dates'][-1])} para ahorrar o invertir en el exterior. En doce meses "
+      f"{net(sum(c[-12:]))}, contra {P.num(sum(c[-24:-12]) / 1000, 1)} mil millones en los doce anteriores.")
+    img("demand", "Compra neta de dólares del sector privado")
+
+    w("### Crédito")
+    w("")
+    r = cr["real"]
+    w(f"Descontada la inflación, en {mon(cr['dates'][-1])} el crédito en pesos al sector privado estaba {rel(r[-1] - 100)} de "
+      f"noviembre de 2023. En el último año {rose((r[-1] / r[-13] - 1) * 100)}.")
+    img("credit", "Crédito en pesos al sector privado, descontada la inflación")
+
+
 def economy_section(e, today, w):
     """'La economía': one paragraph and one image per topic of economy.html. The images come from
     make_post_images.py, not Datawrapper."""
@@ -232,6 +282,10 @@ def economy_section(e, today, w):
       f"la industria, {b('industry')}; el petróleo y la energía, {b('energy')}, y la minería, {b('mining')}. Otros "
       f"{b('undisclosed')} millones figuran sin sector, porque el INDEC reserva ese dato.")
     img("exports", "Exportaciones de bienes por sector, acumulado de 12 meses")
+
+    b = P.bcra()
+    if b:
+        bcra_section(b, today, w, img)
 
     w("### Pobreza")
     w("")
@@ -306,8 +360,10 @@ def argentina(today, state):
             bits.append(f"{P.pct(100 * FB['latest']['p'])} según el modelo combinado")
         w(f"- Pronóstico: Milei tiene {' y '.join(bits)}.")
     if eco:
+        bc = P.bcra()
+        usd = f"; dólar mayorista a {round(bc['dollar']['wholesale'][-1]):,} pesos".replace(",", ".") if bc else ""
         w(f"- Economía: inflación de {P.pct(eco['cpi']['general_mom'][-1], 1)} en "
-          f"{month_only(eco['cpi']['dates'][-1], today)}; pobreza de {P.pct(eco['poverty']['poverty'][-1], 1)}.")
+          f"{month_only(eco['cpi']['dates'][-1], today)}{usd}; pobreza de {P.pct(eco['poverty']['poverty'][-1], 1)}.")
     w("")
 
     if FS or FB:

@@ -8,7 +8,8 @@ make_post_images.py — static images for the Substack posts, for charts Datawra
       on governors.html: panels ordered by Milei's latest reading, shared 0–70% scale.
 
   post_images/ar-eco-{prices,wages,sectors,exports,poverty,icc}.png
-      Economy section of the Argentina post, from economy.json; same series as economy.html.
+  post_images/ar-eco-{dollar,reserves,purchases,external,demand,credit}.png
+      Economy section of the Argentina post, from economy.json and bcra.json; same series as economy.html.
 
 Run by the "Substack charts and drafts" workflow; the drafts link the image by its GitHub Pages
 address, so it can be pasted into Substack straight from the draft.
@@ -108,7 +109,7 @@ def day(p):
     """'2026-11' -> date; '2026-S1' -> middle of the half-year."""
     if "S" in p:
         return datetime.date(int(p[:4]), 4 if p.endswith("1") else 10, 1)
-    return datetime.date(int(p[:4]), int(p[5:7]), 1)
+    return datetime.date(int(p[:4]), int(p[5:7]), int(p[8:10] or 1))
 
 
 def frame(title, sub, source, height=5.6):
@@ -133,7 +134,8 @@ def save(fig, key, **margins):
     plt.close(fig)
 
 
-def line_chart(key, title, sub, source, dates, series, unit="", since=None, zero=True, base=None, marker=None):
+def line_chart(key, title, sub, source, dates, series, unit="", since=None, zero=True, base=None, marker=None,
+               fmt=lambda v: P.num(v, 1)):
     """series: [(label, values, colour)]. Each line is named at its end, with its latest value."""
     fig, ax = frame(title, sub, source)
     ends = []
@@ -152,7 +154,7 @@ def line_chart(key, title, sub, source, dates, series, unit="", since=None, zero
     for e in ends:
         spot.append(max(e[0], spot[-1] + gap) if spot else e[0])
     for (v, x, label, colour), y in zip(ends, spot):
-        name = f"{label} {P.num(v, 1)}{unit}".strip()
+        name = f"{label} {fmt(v)}{unit}".strip()
         ax.annotate(name, (x, y), xytext=(9, 0), textcoords="offset points", va="center", color=INK, fontsize=12,
                     fontweight="bold", annotation_clip=False)
         ax.plot([x], [v], "o", color=colour, ms=7, zorder=4)
@@ -167,6 +169,58 @@ def line_chart(key, title, sub, source, dates, series, unit="", since=None, zero
     ax.xaxis.set_major_locator(mdates.YearLocator(5 if (ax.get_xlim()[1] - ax.get_xlim()[0]) > 5000 else 1))
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
     save(fig, key)
+
+
+def bar_chart(key, title, sub, source, dates, values, fmt, since, colours, partial=False):
+    """Monthly bars; the last one is labelled, and drawn lighter if its month is still running."""
+    fig, ax = frame(title, sub, source)
+    pts = [(day(d), v) for d, v in zip(dates, values) if d >= since]
+    xs, ys = zip(*pts)
+    bars = ax.bar(xs, ys, width=23, color=[colours[0] if v >= 0 else colours[1] for v in ys], zorder=3)
+    if partial:
+        bars[-1].set_alpha(0.55)
+    ax.annotate(fmt(ys[-1]), (xs[-1], ys[-1]), xytext=(12, 0), textcoords="offset points", va="center", color=INK, fontsize=12,
+                fontweight="bold", annotation_clip=False)
+    ax.axhline(0, color=GREY, lw=1, zorder=2)
+    gov = datetime.date(2023, 12, 10)
+    ax.axvline(gov, color=GREY, lw=1, ls=":", zorder=1)
+    ax.annotate("Asume Milei", (gov, 1), xycoords=("data", "axes fraction"), xytext=(3, 3), textcoords="offset points",
+                fontsize=10.5, color=MUTED)
+    ax.grid(axis="y", color=GRID, lw=1)
+    ax.yaxis.set_major_formatter(lambda v, _: fmt(v))
+    ax.xaxis.set_major_locator(mdates.YearLocator(1))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+    save(fig, key, right=0.91)
+
+
+def thousands(v, _=None):
+    return f"{round(v):,}".replace(",", ".").replace("-", "−")
+
+
+def bcra_images():
+    b = P.bcra()
+    if not b:
+        return []
+    u, r, q, x, c = (b[k] for k in ("dollar", "reserves", "purchases", "balance", "credit"))
+    line_chart("dollar", "Dólar oficial", "Pesos por dólar, por día hábil", "BCRA", u["dates"],
+               [("Minorista", u["retail"], BLUE), ("Mayorista", u["wholesale"], INK)], since="2023-01", fmt=thousands)
+    line_chart("reserves", "Reservas internacionales del Banco Central", "Reservas brutas, miles de millones de dólares, por día",
+               "BCRA", r["dates"], [("", [v / 1000 for v in r["gross"]], BLUE)])
+    bar_chart("purchases", "Compras netas de dólares del Banco Central",
+              f"Millones de dólares por mes; el último, hasta el {P.fdate(q['through'])}", "BCRA", q["dates"], q["net"], thousands,
+              "2023-01", (GREEN, RED), partial=True)
+    bn = lambda k: [None if v is None else v / 1000 for v in x[k + "_12m"]]
+    line_chart("external", "Sector externo: por dónde entran y salen los dólares",
+               "Cuenta corriente del balance cambiario, miles de millones de dólares, acumulado de 12 meses", "BCRA", x["dates"],
+               [("Total", bn("current"), INK), ("Bienes", bn("goods"), GREEN), ("Servicios", bn("services"), ORANGE),
+                ("Intereses", bn("income"), RED)], zero=False, base=0)
+    bar_chart("demand", "Compra de dólares del sector privado",
+              "Compras netas para ahorrar o invertir en el exterior, miles de millones de dólares por mes", "BCRA", x["dates"],
+              [-v / 1000 for v in x["cash"]], lambda v: P.num(v, 1), "2017-01", (BLUE, BLUE))
+    line_chart("credit", "Crédito en pesos al sector privado",
+               "Préstamos de los bancos descontada la inflación, noviembre de 2023 = 100", "BCRA e INDEC, elaboración propia",
+               c["dates"], [("", c["real"], BLUE)], zero=False, base=100)
+    return ["dollar", "reserves", "purchases", "external", "demand", "credit"]
 
 
 def economy_images():
@@ -208,7 +262,7 @@ def economy_images():
     ax.xaxis.set_major_formatter(lambda a, _: f"{a:g}%".replace("-", "−"))
     ax.tick_params(axis="y", labelsize=11.5, labelcolor=INK)
     save(fig, "sectors", left=0.34, right=0.97, top=0.86, bottom=0.1)
-    return ["prices", "wages", "sectors", "exports", "poverty", "icc"]
+    return ["prices", "wages", "sectors", "exports", "poverty", "icc"] + bcra_images()
 
 
 def main():

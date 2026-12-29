@@ -8,13 +8,13 @@
 - Confianza en el gobierno (UTDT): 1,94 en diciembre de 2026 (−0,10 contra el mes anterior).
 - Polymarket: Javier Milei 52% de probabilidad de ganar en 2027.
 - Pronóstico: Milei tiene 53% de chances de ganar en 2027 según el modelo de simulación y 50% según el modelo combinado.
-- Economía: inflación de 1,5% en noviembre; pobreza de 32,3%.
+- Economía: inflación de 1,5% en noviembre; dólar mayorista a 1.630 pesos; pobreza de 32,3%.
 
 ## El pronóstico
 
 El modelo de simulación le asigna a Milei un 53% de chances de ganar (−2 pp en 30 días). Simula 40.000 veces la elección con sus dos vueltas: Milei gana en primera vuelta en el 23% de los casos y hay ballotage en el 57%; de esos ballotages, gana el 52%. Si LLA y el PRO compitieran juntos, su chance subiría a 66%.
 
-El modelo combinado, que promedia encuestas, fundamentales y mercado, le da 50%. Las encuestas del ballotage le dan 50%; los fundamentales, un modelo de machine learning entrenado con 78 elecciones presidenciales latinoamericanas, 47%; Polymarket, 52%.
+El modelo combinado, que promedia encuestas, fundamentales y mercado, le da 50%. Las encuestas del ballotage le dan 50%; los fundamentales, un modelo de machine learning entrenado con 78 elecciones presidenciales latinoamericanas, 46%; Polymarket, 52%.
 
 [gráfico ar-forecast: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
 
@@ -109,6 +109,36 @@ La actividad económica cayó 1,8% en octubre contra el mismo mes del año anter
 En los doce meses hasta noviembre se exportaron bienes por 104.100 millones de dólares, 20,1% más que un año antes. El agro aportó 52.400 millones; la industria, 20.900; el petróleo y la energía, 14.600, y la minería, 5.100. Otros 11.000 millones figuran sin sector, porque el INDEC reserva ese dato.
 
 ![Exportaciones de bienes por sector, acumulado de 12 meses](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-exports.png?v=2026-12-29)
+
+### Dólar y reservas
+
+El dólar oficial mayorista cerró a 1.630 pesos el 28 de diciembre y el minorista, a 1.656. En 30 días el mayorista subió 1,8%; en un año subió 12,3%.
+
+![Dólar oficial, minorista y mayorista](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-dollar.png?v=2026-12-29)
+
+Las reservas brutas del Banco Central eran de 52.676 millones de dólares el 23 de diciembre, 3.309 millones más que 30 días antes.
+
+![Reservas internacionales del Banco Central](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-reserves.png?v=2026-12-29)
+
+En diciembre, hasta el día 22, el Banco Central compró 631 millones de dólares netos. En noviembre compró 518 millones. En lo que va de 2026 compró 17.126 millones.
+
+![Compras netas de dólares del Banco Central](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-purchases.png?v=2026-12-29)
+
+### Sector externo
+
+En los doce meses hasta septiembre, la cuenta corriente del balance cambiario tuvo un superávit de 499 millones de dólares, contra un déficit de 1.024 millones un año antes. Los bienes dejaron un saldo de 26,9 mil millones; los servicios, de −9,3, y los intereses y utilidades, de −17,1.
+
+![Cuenta corriente del balance cambiario, acumulado de 12 meses](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-external.png?v=2026-12-29)
+
+El sector privado compró 2,5 mil millones de dólares netos en septiembre para ahorrar o invertir en el exterior. En doce meses compró 29,7 mil millones de dólares netos, contra 23,4 mil millones en los doce anteriores.
+
+![Compra neta de dólares del sector privado](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-demand.png?v=2026-12-29)
+
+### Crédito
+
+Descontada la inflación, en noviembre el crédito en pesos al sector privado estaba 66,6% por encima de noviembre de 2023. En el último año cayó 0,5%.
+
+![Crédito en pesos al sector privado, descontada la inflación](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-eco-credit.png?v=2026-12-29)
 
 ### Pobreza
 
