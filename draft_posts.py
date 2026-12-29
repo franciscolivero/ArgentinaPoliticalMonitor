@@ -2,7 +2,7 @@
 """
 draft_posts.py — writes this week's three Substack drafts from the monitor's data:
 
-    posts/AAAA-MM-DD-argentina.md   every indicator in the monitor, governors included
+    posts/AAAA-MM-DD-argentina.md   every indicator in the monitor, governors and economy included
     posts/AAAA-MM-DD-latam.md       presidential ranking, then one chart + paragraph per country
     posts/AAAA-MM-DD-europa.md      ranking of European heads of government, then one chart + paragraph per country
 
@@ -159,6 +159,7 @@ PAGES = "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/"
 MONITOR_AR = PAGES + "index.html"
 MONITOR_LATAM = "https://franciscolivero.github.io/ArgentinaPoliticalMonitor/latam.html"
 MONITOR_EUROPE = PAGES + "europe.html"
+MONITOR_ECO = PAGES + "economy.html"
 
 # House style (from the author's edits to the first edition):
 #   * plain title, no date in it and no "Actualizado…" line; the date goes in the sign-off
@@ -169,6 +170,86 @@ MONITOR_EUROPE = PAGES + "europe.html"
 #     leads, the wording rotates so consecutive countries don't read the same, and the latest poll is
 #     singled out only when it sits 8+ points from the average (country_paragraph)
 #   * close with the link to the monitor and "F.M.O., <fecha>"
+
+
+def rel(v, up="por encima", down="por debajo"):
+    return f"{P.pct(abs(v), 1)} {up if v > 0 else down}"
+
+
+def rose(v, up="subió", down="cayó"):
+    return f"{up if v > 0 else down} {P.pct(abs(v), 1)}" if abs(v) >= 0.05 else "no cambió"
+
+
+def economy_section(e, today, w):
+    """'La economía': one paragraph and one image per topic of economy.html. The images come from
+    make_post_images.py, not Datawrapper."""
+    def img(key, alt):
+        w("")
+        w(f"![{alt}]({PAGES}post_images/ar-eco-{key}.png?v={today.isoformat()})")
+        w("")
+    mon = lambda m: month_only(m, today)
+    c, wa, em, x, po, ic = (e[k] for k in ("cpi", "wages", "emae", "exports", "poverty", "icc"))
+
+    w("## La economía")
+    w("")
+    w("### Precios")
+    w("")
+    w(f"La inflación de {mon(c['dates'][-1])} fue de {P.pct(c['general_mom'][-1], 1)}, contra "
+      f"{P.pct(c['general_mom'][-2], 1)} en {mon(c['dates'][-2])}, y suma {P.pct(c['general_yoy'][-1], 1)} en doce meses. "
+      f"Los servicios aumentaron {P.pct(c['services_mom'][-1], 1)} y los bienes, {P.pct(c['goods_mom'][-1], 1)}; en un año, "
+      f"{P.pct(c['services_yoy'][-1], 1)} y {P.pct(c['goods_yoy'][-1], 1)}.")
+    img("prices", "Inflación mensual de bienes y de servicios")
+
+    w("### Salarios")
+    w("")
+    pr, pu, inf = wa["private_real"], wa["public_real"], [(d, v) for d, v in zip(wa["dates"], wa["informal_real"]) if v]
+    y = lambda s: (s[-1] / s[-13] - 1) * 100
+    w(f"Descontada la inflación, en {mon(wa['dates'][-1])} el salario privado registrado estaba {rel(pr[-1] - 100)} "
+      f"de noviembre de 2023 y el público, {rel(pu[-1] - 100)}. En el último año, el privado {rose(y(pr))} y el público "
+      f"{rose(y(pu))}. El salario informal, medido hasta {mon(inf[-1][0])}, estaba {rel(inf[-1][1] - 100)} de ese nivel.")
+    img("wages", "Poder de compra del salario por tipo de empleo")
+
+    w("### Actividad")
+    w("")
+    sec = P.sectors_now(e)
+    n_up = sum(1 for _, v in sec if v >= 0.05)
+    named = lambda rows: ylist(f"{n} ({'+' if v > 0 else '−'}{P.pct(abs(v), 1)})" for n, v in rows)
+    m = em["mom"][-1]
+    w(f"La actividad económica {rose(em['yoy'][-1])} en {mon(em['dates'][-1])} contra el mismo mes del año anterior y "
+      f"{rose(m)} contra {mon(em['dates'][-2])}. Crecieron {n_up} de los {len(sec)} sectores. Los de mejor desempeño fueron "
+      f"{named(sec[:2])}; los de peor, {named(reversed(sec[-2:]))}.")
+    img("sectors", "Actividad económica por sector, variación interanual")
+
+    w("### Exportaciones")
+    w("")
+    names = ("agro", "industry", "energy", "mining", "undisclosed")
+    tot = lambda i: sum(x[k + "_12m"][i] for k in names)
+    usd = lambda v: f"{round(v / 100) * 100:,}".replace(",", ".")      # 104068.5 -> 104.100
+    b = lambda k: usd(x[k + "_12m"][-1])
+    ch = (tot(-1) / tot(-13) - 1) * 100
+    w(f"En los doce meses hasta {mon(x['dates'][-1])} se exportaron bienes por {usd(tot(-1))} millones de "
+      f"dólares, {P.pct(abs(ch), 1)} {'más' if ch > 0 else 'menos'} que un año antes. El agro aportó {b('agro')} millones; "
+      f"la industria, {b('industry')}; el petróleo y la energía, {b('energy')}, y la minería, {b('mining')}. Otros "
+      f"{b('undisclosed')} millones figuran sin sector, porque el INDEC reserva ese dato.")
+    img("exports", "Exportaciones de bienes por sector, acumulado de 12 meses")
+
+    w("### Pobreza")
+    w("")
+    s = lambda d: f"{'primer' if d.endswith('1') else 'segundo'} semestre de {d[:4]}"
+    P_, I_ = po["poverty"], po["indigence"]
+    w(f"La pobreza alcanzó al {P.pct(P_[-1], 1)} de las personas en el {s(po['dates'][-1])}, contra {P.pct(P_[-2], 1)} en el "
+      f"semestre anterior y {P.pct(P_[-3], 1)} un año antes. La indigencia fue de {P.pct(I_[-1], 1)}, contra "
+      f"{P.pct(I_[-2], 1)} en el semestre anterior.")
+    img("poverty", "Pobreza e indigencia por semestre")
+
+    w("### Confianza del consumidor")
+    w("")
+    n = ic["national"]
+    w(f"El Índice de Confianza del Consumidor de la Di Tella fue de {P.num(n[-1], 1)} puntos en {mon(ic['dates'][-1])}, contra "
+      f"{P.num(n[-2], 1)} en {mon(ic['dates'][-2])} y {P.num(n[-13], 1)} un año antes.")
+    img("icc", "Índice de Confianza del Consumidor")
+    w(f"Todas las series están en [el monitor económico]({MONITOR_ECO}).")
+    w("")
 
 
 def argentina(today, state):
@@ -203,7 +284,9 @@ def argentina(today, state):
 
     w("# Monitor Electoral Argentina 2027")
     w("")
-    w("## La foto en seis números" if (P.load("forecast_sim.json") or P.load("forecast_ar.json")) else "## La foto en cinco números")
+    eco = P.economy()
+    n_facts = 5 + bool(P.load("forecast_sim.json") or P.load("forecast_ar.json")) + bool(eco)
+    w(f"## La foto en {('cinco', 'seis', 'siete')[n_facts - 5]} números")
     w("")
     w(f"- Aprobación de Milei: {P.pct(a_now, 1)} ({P.delta(a_now, a_30)} en 30 días); desaprobación {P.pct(d_now, 1)}.")
     w(f"- Ballotage Milei–Kicillof: {P.pct(m_now, 1)} a {P.pct(k_now, 1)} en el promedio de encuestas.")
@@ -222,6 +305,9 @@ def argentina(today, state):
         if FB:
             bits.append(f"{P.pct(100 * FB['latest']['p'])} según el modelo combinado")
         w(f"- Pronóstico: Milei tiene {' y '.join(bits)}.")
+    if eco:
+        w(f"- Economía: inflación de {P.pct(eco['cpi']['general_mom'][-1], 1)} en "
+          f"{month_only(eco['cpi']['dates'][-1], today)}; pobreza de {P.pct(eco['poverty']['poverty'][-1], 1)}.")
     w("")
 
     if FS or FB:
@@ -436,6 +522,9 @@ def argentina(today, state):
                      f"{len(better)} distritos, entre ellos " + ylist([P.PROV_SHORT.get(q, q) for q in better[:3]]) + ".")
         w(line)
         w("")
+
+    if eco:
+        economy_section(eco, today, w)
 
     w(f"Los datos completos, con cada encuesta y su fuente, están en [el monitor]({MONITOR_AR}).")
     w("")

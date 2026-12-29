@@ -421,3 +421,23 @@ def forecast_latam():
     rows = [(f"{r['president']} ({COUNTRY_ES.get(r['country'], r['country'])}, {r['next_election'][:4]})",
              round(100 * r["p"], 1)) for r in F["forecasts"]]
     return table(["Presidente (país, elección)", "Chance de que gane el oficialismo"], rows), F
+
+
+# ------------------------------------------------------------------ economy (economy.json, INDEC and Di Tella)
+SECTOR_ES = {"A": "agro", "B": "pesca", "C": "minas y canteras", "D": "industria", "E": "electricidad, gas y agua",
+             "F": "construcción", "G": "comercio", "H": "hoteles y restaurantes", "I": "transporte y comunicaciones",
+             "J": "finanzas", "K": "actividades inmobiliarias y empresariales", "L": "administración pública",
+             "M": "enseñanza", "N": "salud y servicios sociales", "O": "otros servicios"}
+
+
+def economy():
+    """economy.json, or None while any of its blocks is missing."""
+    e = load("economy.json")
+    need = ("cpi", "wages", "emae", "sectors", "exports", "poverty", "icc")
+    return e if e and all(k in e for k in need) else None
+
+
+def sectors_now(e):
+    """[(name, year-on-year change)] for the latest month, best first."""
+    rows = [(n, e["sectors"][c + "_yoy"][-1]) for c, n in SECTOR_ES.items()]
+    return sorted((r for r in rows if r[1] is not None), key=lambda r: -r[1])
