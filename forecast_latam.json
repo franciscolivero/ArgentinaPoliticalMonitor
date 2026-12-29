@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:07:08Z",
+ "updated": "2026-12-29T18:57:52Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180458,
-    0.18515121218838854
+    -6.491552207180453,
+    0.18515121218838843
    ]
   },
   "lambda": 0.03,
@@ -131,21 +131,6 @@
    "p": 0.436
   },
   {
-   "iso": "EC",
-   "country": "Ecuador",
-   "president": "Daniel Noboa",
-   "approval": 46.8,
-   "approval_asof": "2026-11-09",
-   "next_election": "2029-02-11",
-   "date_precision": "approx",
-   "president_running": 0,
-   "years_to_election": 2.1,
-   "p_model": 0.386,
-   "model_logit_sd": 0.32,
-   "weight_model": 0.79,
-   "p": 0.399
-  },
-  {
    "iso": "HN",
    "country": "Honduras",
    "president": "Nasry Asfura",
@@ -159,6 +144,21 @@
    "model_logit_sd": 0.32,
    "weight_model": 0.64,
    "p": 0.397
+  },
+  {
+   "iso": "EC",
+   "country": "Ecuador",
+   "president": "Daniel Noboa",
+   "approval": 45.8,
+   "approval_asof": "2026-11-09",
+   "next_election": "2029-02-11",
+   "date_precision": "approx",
+   "president_running": 0,
+   "years_to_election": 2.1,
+   "p_model": 0.372,
+   "model_logit_sd": 0.32,
+   "weight_model": 0.79,
+   "p": 0.388
   },
   {
    "iso": "BO",
