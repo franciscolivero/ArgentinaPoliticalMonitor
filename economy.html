@@ -40,8 +40,9 @@
 <meta name="twitter:title" content="Monitor económico de la Argentina">
 <meta name="twitter:description" content="Inflación, salarios, dólar, reservas, sector externo, actividad y pobreza en la Argentina, con datos oficiales del INDEC, el Banco Central y la Universidad Di Tella. Por Francisco M. Olivero.">
 <meta name="twitter:image" content="https://franciscolivero.github.io/ArgentinaPoliticalMonitor/og/economy.png">
-<script src="i18n.js"></script>
-<script src="share.js" defer></script>
+<!-- Change ?v= whenever i18n.js or share.js changes: otherwise browsers pair this page with an old copy and show raw text keys -->
+<script src="i18n.js?v=20261229b"></script>
+<script src="share.js?v=20261229b" defer></script>
 <script src="engage.js" defer></script>
 </head>
 <body>
@@ -117,6 +118,7 @@
     <p class="sub" data-i18n="eco.sWages">Índice de salarios descontada la inflación. Noviembre de 2023 = 100: por encima de 100, el salario compra más que ese mes; por debajo, menos.</p>
     <div class="key" data-i18n-html="eco.keyWages"><span><i style="background:#2F6FA8"></i>Privado registrado</span><span><i style="background:#C2701C"></i>Público</span><span><i style="background:#24875A"></i>Privado no registrado</span></div>
     <div class="plot" id="p-wages" style="height:400px"></div>
+    <p class="sub" id="wages-note" style="margin:10px 0 0"></p>
   </section>
 
   <section class="block" id="emae">
@@ -335,6 +337,8 @@
         shapes:gov().concat([{type:'line',xref:'paper',x0:0,x1:1,y0:100,y1:100,line:{color:'#9AA7B4',width:1},layer:'below'}]),
         yaxis:ax({}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range('2017-01-01',iso(end(W.dates)))})}),CONFIG);
     });
+
+    if(W) document.getElementById('wages-note').textContent=T('eco.wagesNote',{a:I.month(W.dates[last(W.informal_real)]),b:I.month(end(W.dates))});
 
     // ---- activity ----
     draw('emae',A,function(el){
