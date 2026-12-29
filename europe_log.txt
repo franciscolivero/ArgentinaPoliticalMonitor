@@ -1,4 +1,4 @@
-run 2026-12-28 21:41 UTC · 1 new poll(s)
+run 2026-12-29 19:04 UTC · 0 new poll(s)
 
 GB United Kingdom  107 polls  manual 4, news 3, wikipedia 100
 FR France          210 polls  manual 14, news 13, wikipedia 183
@@ -20,31 +20,27 @@ log:
   · ES Wikipedia Leadership_opinion_polling_for_the_2026_Spanish_general_election: 79 rows
   · PL Wikipedia Opinion_polling_on_the_incumbent_Tusk_government: 51 rows
   · PT Wikipedia Opinion_polling_for_the_next_Portuguese_legislative_election: 48 rows
-  + PT Intercampus ≈2026-12-08: 16.2/52.2 [wikipedia]
   · DeutschlandTrend: 3 new readings
-  · backfill Google News DE: 374 new headlines since 2025-05-06
-  · backfill Google News NO: 72 new headlines since 2024-12-28
-  · backfill Google News FI: 13 new headlines since 2024-12-28
-  · backfill Google News IS: 1 new headlines since 2024-12-28
-  · backfill Google News CH: 36 new headlines since 2026-01-01
-  · backfill Google News HR: 0 new headlines since 2024-12-28
-  · Google News: 3659 unique articles read
+  · backfill Google News DE: 375 new headlines since 2025-05-06
+  · backfill Google News NO: 72 new headlines since 2024-12-29
+  · backfill Google News FI: 15 new headlines since 2024-12-29
+  · backfill Google News IS: 1 new headlines since 2024-12-29
+  · backfill Google News CH: 32 new headlines since 2026-01-01
+  · backfill Google News HR: 0 new headlines since 2024-12-29
+  · Google News: 3663 unique articles read
   · DE Pollster not named (press) ≈2025-11-24: skipped press reading (disapprove 55.0 vs median 69.0 of 8 polls)
   · DE Pollster not named (press) ≈2026-06-03: skipped press reading (disapprove 21.0 vs median 79.5 of 22 polls)
   · DE Pollster not named (press) ≈2026-07-29: skipped press reading (approve 65.0 vs median 15.0 of 17 polls)
   · DE Pollster not named (press) ≈2026-08-31: skipped press reading (disapprove 56.0 vs median 83.0 of 19 polls)
   · DE Infratest dimap ≈2026-09-27: skipped press reading (disapprove 20.0 vs median 83.5 of 20 polls)
   · FR Pollster not named (press) ≈2026-10-07: skipped press reading (disapprove 15.0 vs median 82.0 of 11 polls)
-  · FR Pollster not named (press) ≈2026-10-07: skipped press reading (approve 54.0 vs median 16.0 of 15 polls)
   · IT Pollster not named (press) ≈2026-10-17: skipped press reading (approve 49.0 vs median 36.5 of 47 polls)
   · FR Pollster not named (press) ≈2026-11-02: skipped press reading (disapprove 13.0 vs median 82.0 of 10 polls)
   · DE Pollster not named (press) ≈2026-11-29: skipped press reading (approve 27.0 vs median 12.5 of 12 polls)
   · IT Pollster not named (press) ≈2026-12-13: skipped press reading (disapprove 78.0 vs median 60.5 of 35 polls)
-  · articles PL: 2 read, 0 poll reading(s)
-  · articles DE: 1 read, 0 poll reading(s)
-  · articles GB: 2 read, 2 poll reading(s)
-  · articles IT: 2 read, 0 poll reading(s)
-  · articles FR: 1 read, 1 poll reading(s)
-  · articles: 8 read in 17s
-  · GB Ipsos ≈2026-12-09: skipped press reading (disapprove 52.0 vs median 33.0 of 66 polls)
-  · GB Opinium ≈2026-12-09: skipped press reading (disapprove 52.0 vs median 33.0 of 66 polls)
+  · articles PL: 0 read, 0 poll reading(s)
+  · articles ES: 1 read, 0 poll reading(s)
+  · articles GB: 2 read, 1 poll reading(s)
+  · articles IT: 1 read, 0 poll reading(s)
+  · articles FR: 1 read, 0 poll reading(s)
+  · articles: 5 read in 8s
