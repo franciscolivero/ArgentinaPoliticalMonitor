@@ -16,13 +16,13 @@ El modelo de simulación le asigna a Milei un 53% de chances de ganar (−2 pp e
 
 El modelo combinado, que promedia encuestas, fundamentales y mercado, le da 50%. Las encuestas del ballotage le dan 50%; los fundamentales, un modelo de machine learning entrenado con 78 elecciones presidenciales latinoamericanas, 47%; Polymarket, 52%.
 
-[gráfico ar-forecast: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Chance de que Milei gane la elección presidencial de 2027](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-forecast.png?v=2026-12-28)
 
 ## La aprobación de Milei
 
 El promedio ubica la aprobación de la gestión en 37,4% y la desaprobación en 59,4%, un saldo neto de −22,0 puntos. Hace un mes estaba en 36,9%: prácticamente sin cambios.
 
-[gráfico ar-approval: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Aprobación de Javier Milei, promedio de encuestas](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-approval.png?v=2026-12-28)
 
 Entraron 4 encuestas en los últimos 30 días: Delfos (36% aprueba, 62% desaprueba); Zuban Córdoba (35% aprueba, 64% desaprueba); ESPOP (UdeSA) (34% aprueba, 62% desaprueba); D'Alessio IROL y Berensztein (41% aprueba, 58% desaprueba).
 
@@ -30,47 +30,47 @@ Entraron 4 encuestas en los últimos 30 días: Delfos (36% aprueba, 62% desaprue
 
 En un ballotage hipotético el promedio da 41,2% a 40,6%, una diferencia de 0,6 puntos. No cambió en el último mes. Es un empate técnico.
 
-[gráfico ar-runoff: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Milei vs. Kicillof: intención de voto en un ballotage](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-runoff.png?v=2026-12-28)
 
 ## La primera vuelta, por espacio
 
 Agrupando por espacio, La Libertad Avanza promedia 33,4% (+3,0 pp) y el peronismo 31,5% (+0,8 pp). Los indecisos bajan a 15,0% (−5,5 pp).
 
-[gráfico ar-espacio: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Intención de voto nacional por espacio](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-espacio.png?v=2026-12-28)
 
 Si se suma el PRO, el bloque LLA + PRO llega a 38,8%.
 
-[gráfico ar-alianza: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Si La Libertad Avanza y el PRO fueran juntos](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-alianza.png?v=2026-12-28)
 
 ## Confianza en el gobierno
 
 El Índice de Confianza en el Gobierno de la Di Tella fue de 1,94 en diciembre de 2026, contra 2,04 el mes anterior.
 
-[gráfico ar-icg: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Índice de Confianza en el Gobierno (UTDT)](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-icg.png?v=2026-12-28)
 
 Por componentes: Preocupación por el interés general 1,45 (−0,15); Capacidad para resolver problemas 2,25 (−0,15); Eficiencia del gasto 1,98 (−0,10); Evaluación general 1,64 (−0,05); Honestidad 2,37 (−0,04).
 
-[gráfico ar-icg-comp: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Componentes del ICG](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-icg-comp.png?v=2026-12-28)
 
 En su mes 36 de gestión, Milei está en 1,94: por encima de A. Fernández, CFK II y Macri, y por debajo de CFK I y N. Kirchner en el mismo punto de sus mandatos.
 
-[gráfico ar-icg-pres: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Confianza en el gobierno por presidente, según mes de gestión](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-icg-pres.png?v=2026-12-28)
 
 ¿Cuánto vale ese número en votos? Desde 2005, el ICG del mes de la elección multiplicado por 20 anticipa razonablemente el voto del oficialismo (r = 0,63 en once elecciones). Con el ICG actual, el voto implícito es 38,8% y la recta de ajuste lo lleva a 39,3%. Son números parecidos a los del bloque LLA+PRO en la intención de voto y a la aprobación presidencial.
 
-[gráfico ar-icg-votes: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Confianza en el gobierno y voto del oficialismo, 2005–2025](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-icg-votes.png?v=2026-12-28)
 
 ## Lo que dicen los mercados
 
 En Polymarket, la probabilidad de ganar en 2027 (y su cambio en 30 días): Javier Milei 52% (+7 pp); Axel Kicillof 22% (−4 pp); Sergio Massa 17% (+1 pp); Patricia Bullrich 2% (−3 pp).
 
-[gráfico ar-polymarket: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Polymarket: probabilidad de ganar la presidencia en 2027](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-polymarket.png?v=2026-12-28)
 
 ## Los gobernadores
 
 En el ranking de CB de diciembre de 2026, la imagen positiva promedio de los 24 gobernadores es 49,7% (−0,6 pp). Arriba están Osvaldo Jaldo (Tucumán, 55,6%), Rolando Figueroa (Neuquén, 55,4%) y Ignacio Torres (Chubut, 54,3%); abajo, Axel Kicillof (Buenos Aires, 42,4%), Ricardo Quintela (La Rioja, 43,9%) y Alfredo Cornejo (Mendoza, 44,1%).
 
-[gráfico ar-governors: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Imagen de los gobernadores, diciembre 2026](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-governors.png?v=2026-12-28)
 
 La mayor suba fue la de Juan Pablo Valdés (+2,2 pp) y la mayor caída, la de Claudio Vidal (−3,7 pp). Kicillof, el principal candidato opositor en las encuestas nacionales, tiene 42,4% de imagen positiva en su propia provincia, puesto 24 de 24.
 
@@ -80,7 +80,7 @@ CB mide la imagen de los principales dirigentes nacionales en cada provincia. En
 
 ![Imagen positiva de Milei, Kicillof y Bullrich, provincia por provincia](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-prov-small-multiples.png?v=2026-12-28)
 
-[gráfico ar-prov-shift: todavía no publicado en Datawrapper; ver datawrapper_log.txt]
+![Cuánto cambió la imagen de Milei en cada provincia](https://franciscolivero.github.io/ArgentinaPoliticalMonitor/post_images/ar-prov-shift.png?v=2026-12-28)
 
 En febrero Milei tenía mejor imagen que Kicillof en 21 de los 24 distritos; en noviembre, en 14. Patricia Bullrich, medida por primera vez, promedia 36,1% y supera a Milei en 9 distritos, entre ellos Prov. de Buenos Aires, CABA y Chaco.
 
