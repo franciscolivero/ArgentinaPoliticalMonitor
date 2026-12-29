@@ -48,12 +48,22 @@ def trend_word(d, small=1.0):
     return "en alza" if d > 0 else "en baja"
 
 
-def ylist(xs):
+def _ylist(xs):
     """'a, b y c' (Spanish list with 'y' before the last item)."""
     xs = list(xs)
     if not xs:
         return ""
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " y " + xs[-1]
+
+
+def ylist(items):
+    """'a, b y c', with 'e' before an i- sound (e Ignacio, e industria)."""
+    items = list(items)
+    s = _ylist(items)
+    last = str(items[-1]) if items else ""
+    if len(items) > 1 and last.lower().startswith(("i", "hi", "í")) and s.endswith(" y " + last):
+        s = s[:-len(last) - 3] + " e " + last
+    return s
 
 
 def month_span(a, b):
