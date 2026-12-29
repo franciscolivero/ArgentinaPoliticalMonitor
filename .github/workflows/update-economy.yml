@@ -1,8 +1,8 @@
 name: Update economy
 
 # Daily: reads INDEC's API (CPI, wages, EMAE, poverty) and Di Tella's ICC (fetch_economy.py), and the
-# central bank's APIs (reserves, dollar, foreign exchange; fetch_bcra.py, no key needed). Writes
-# economy.json, bcra.json and their CSVs in charts_data/ for economy.html. Days with nothing new end
+# central bank's APIs (reserves, dollar, foreign exchange; fetch_bcra.py, no key needed) and the Finance
+# Secretariat's quarterly debt workbook (fetch_debt.py). Writes economy.json, bcra.json, debt.json and their CSVs in charts_data/ for economy.html. Days with nothing new end
 # without a commit.
 #
 # Needs the repository secret INDEC_API_TOKEN (Settings > Secrets and variables > Actions).
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests
+      - run: pip install requests openpyxl
 
       - name: Fetch series
         env:
@@ -41,12 +41,16 @@ jobs:
         if: always()
         run: python fetch_bcra.py
 
+      - name: Fetch debt calendar
+        if: always()
+        run: python fetch_debt.py
+
       - name: Commit (if changed)
         if: always()          # one failed source must not hold back the others
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add economy.json bcra.json charts_data/ar-eco-*.csv charts_data/ar-bcra-*.csv
+          git add economy.json bcra.json debt.json charts_data/ar-eco-*.csv charts_data/ar-bcra-*.csv charts_data/ar-debt-*.csv
           if git diff --cached --quiet; then
             echo "No change"
           else

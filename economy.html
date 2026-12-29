@@ -83,6 +83,7 @@
     <a href="#external" data-i18n="eco.nExt">Sector externo</a>
     <a href="#dollar-demand" data-i18n="eco.nDem">Compra de dólares</a>
     <a href="#credit" data-i18n="eco.nCred">Crédito</a>
+    <a href="#debt" data-i18n="eco.nDebt">Deuda</a>
     <a href="#poverty" data-i18n="eco.nPov">Pobreza</a>
     <a href="#icc" data-i18n="eco.nIcc">Confianza</a>
     <a href="#sources" data-i18n="c.sources">Fuentes</a>
@@ -177,6 +178,14 @@
     <div class="plot" id="p-credit" style="height:360px"></div>
   </section>
 
+  <section class="block" id="debt">
+    <h2 data-i18n="eco.tDebt">Vencimientos de deuda en dólares en 2027</h2>
+    <p class="sub" data-i18n="eco.sDebt">Capital e intereses que vencen cada mes, en miles de millones de dólares. Arriba de cada barra, el total del mes.</p>
+    <div class="key" data-i18n-html="eco.keyDebt"><span><i style="background:#B5324B"></i>Bonares, Globales y otros bonos</span><span><i style="background:#DE9A2C"></i>BOPREAL</span><span><i style="background:#2FA0B5"></i>Bilaterales y multilaterales</span><span><i style="background:#3A5FB0"></i>FMI</span></div>
+    <div class="plot" id="p-debt" style="height:420px"></div>
+    <p class="sub" id="debt-note" style="margin:10px 0 0"></p>
+  </section>
+
   <section class="block" id="poverty">
     <h2 data-i18n="eco.tPov">Pobreza e indigencia</h2>
     <p class="sub" data-i18n="eco.sPov">Porcentaje de personas en los 31 aglomerados urbanos que mide el INDEC, por semestre.</p>
@@ -200,12 +209,14 @@
       <li><b>Sector externo</b>: el balance cambiario cuenta los dólares que pasaron por el mercado oficial cuando se cobraron o pagaron. Por eso el saldo de bienes no coincide con la balanza comercial del INDEC, que registra los embarques. El total incluye además las transferencias corrientes, que son muy chicas.</li>
       <li><b>Compra de dólares</b>: compraventa de billetes y divisas sin fines específicos del sector privado no financiero, según el balance cambiario. Solo cuenta el mercado oficial, cuyos límites de acceso cambiaron muchas veces en el período.</li>
       <li><b>Crédito</b>: cálculo propio, promedio mensual de los préstamos en pesos al sector privado (BCRA) dividido por el IPC, con noviembre de 2023 igual a 100. No incluye los préstamos en dólares.</li>
+      <li><b>Vencimientos de deuda</b>: <a href="https://www.argentina.gob.ar/economia/finanzas/datos-trimestrales-de-la-deuda" target="_blank" rel="noopener">Secretaría de Finanzas</a>, perfil mensual que publica cada trimestre, así que no incluye lo que se emitió o se pagó por adelantado después de esa fecha. Cuenta la deuda en moneda extranjera. Los bonos incluyen los que tienen organismos públicos, porque ese dato no se publica por mes: por eso el total es más alto que el de las consultoras que los descuentan. Quedan afuera las letras del Tesoro en manos del propio sector público, los avales y los préstamos de bancos comerciales.</li>
+      <li><b>BOPREAL</b>: cálculo propio con el saldo que informa el BCRA y las condiciones de cada serie. La Serie 1 devuelve la mitad del capital el 30 de abril y la otra mitad el 31 de octubre de 2027. No se cuentan los intereses de los repos del BCRA, que no publica su calendario de pagos.</li>
       <li><b>Universidad Torcuato Di Tella</b>: Índice de Confianza del Consumidor (ICC), en la serie que publica <a href="https://datos.gob.ar/" target="_blank" rel="noopener">datos.gob.ar</a>.</li>
       <li><b>Poder de compra</b>: cálculo propio, índice de salarios dividido por el IPC, con noviembre de 2023 (el último mes completo antes del cambio de gobierno) igual a 100. No es una cifra que publique el INDEC.</li>
       <li><b>Salario no registrado</b>: el INDEC aclara que esta serie tiene un rezago de cinco meses, porque sale de promedios trimestrales móviles de la EPH. Por eso cada valor se compara con los precios de cinco meses antes, y su línea termina antes que las otras dos. Además viene de una encuesta a hogares y no de los registros de las empresas, así que es menos precisa.</li>
       <li><b>Exportaciones</b>: INDEC, comercio exterior de bienes, en dólares corrientes y sin servicios. Agro suma productos primarios y manufacturas de origen agropecuario, incluida la pesca. Minería suma metales preciosos y minerales metalíferos; el litio queda en industria, porque el INDEC lo publica dentro de los productos químicos. El INDEC reserva el sector de parte de las ventas por secreto estadístico (línea gris), así que cada sector exporta algo más de lo que se ve. En combustibles lo reservado bajó con los años: la línea muestra el 64% de esas ventas en 2019 y el 84% en 2025, por lo que exagera su crecimiento.</li>
       <li><b>Pobreza</b>: el segundo semestre de 2019 no incluye Gran Resistencia y el segundo de 2020 no incluye Ushuaia-Río Grande.</li>
-      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El dólar, las reservas y las compras del BCRA son diarios; el IPC, los salarios, el EMAE, las exportaciones, el balance cambiario, el crédito y el ICC, mensuales; la pobreza, semestral.</li>
+      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El dólar, las reservas y las compras del BCRA son diarios; el IPC, los salarios, el EMAE, las exportaciones, el balance cambiario, el crédito y el ICC, mensuales; la deuda, trimestral; la pobreza, semestral.</li>
     </ul>
   </footer>
 </main>
@@ -260,11 +271,11 @@
     CONFIG=I.plotCfg(CONFIG);
     var json=function(f){ return fetch(f,{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }); };
     // the central bank's file on its own: if it fails, the rest of the page still draws
-    Promise.all([json('economy.json'),json('bcra.json').catch(function(){ return {}; })]).then(function(d){ render(d[0],d[1]); })
+    Promise.all([json('economy.json'),json('bcra.json').catch(function(){ return {}; }),json('debt.json').catch(function(){ return null; })]).then(function(d){ render(d[0],d[1],d[2]); })
       .catch(function(){ [].forEach.call(document.querySelectorAll('.plot'),function(p){ if(!p.data) p.innerHTML='<div class="empty">'+T('eco.loadError')+'</div>'; }); });
   }
 
-  function render(E,B){
+  function render(E,B,D){
     var upd=[E.updated,B.updated].filter(Boolean).sort().pop();
     if(upd) document.getElementById('updated').textContent=I.day(upd);
     var P=E.cpi, W=E.wages, A=E.emae, S=E.sectors, V=E.poverty, K=E.icc;
@@ -426,6 +437,20 @@
           shapes:gov().concat([{type:'line',xref:'paper',x0:0,x1:1,y0:100,y1:100,line:{color:'#9AA7B4',width:1},layer:'below'}]),
           yaxis:ax({}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range(x[0],end(x))})},T('eco.srcCred')),CONFIG);
     },'eco.loadErrorB');
+
+    // ---- calendar of foreign-currency debt payments ----
+    draw('debt',D,function(el){
+      var short=function(m){ return new Date(m+'-15T00:00:00Z').toLocaleDateString(window.LANG==='en'?'en-US':'es-AR',{month:'short',timeZone:'UTC'}).replace('.','').slice(0,3); };
+      var x=D.dates.map(short), t=[['bonds','#B5324B'],['bopreal','#DE9A2C'],['official','#2FA0B5'],['imf','#3A5FB0']].map(function(s){
+        var y=D[s[0]].map(function(v){return v?v/1000:null;}), name=T('eco.debt_'+s[0]);
+        return {type:'bar',name:name,x:x,y:y,marker:{color:s[1],line:{color:'#fff',width:1}},
+          customdata:y.map(function(v,i){return [v!=null&&v<0.1?I.num(v,2):f1(v||0),I.month(D.dates[i]),f1(D.total[i]/1000)];}),hovertemplate:T('eco.hDebt',{k:name})+'<extra></extra>'};
+      });
+      Plotly.newPlot(el,t,lay({barmode:'stack',bargap:0.22,hovermode:'closest',margin:{l:32,r:8,t:22,b:36},
+        annotations:x.map(function(m,i){return {x:m,y:D.total[i]/1000,yanchor:'bottom',yshift:2,showarrow:false,text:'<b>'+f1(D.total[i]/1000)+'</b>',font:{family:FONT,size:innerWidth<600?10.5:12.5,color:C.ink}};}),
+        yaxis:ax({rangemode:'tozero'}),xaxis:ax({type:'category',showgrid:false,tickangle:0,tickfont:{size:innerWidth<600?10:12,color:C.muted}})},T('eco.srcDebt')),CONFIG);
+      document.getElementById('debt-note').textContent=T('eco.debtNote',{d:I.day(D.treasury_date),t:f1(D.total.reduce(function(a,b){return a+b;},0)/1000)});
+    },'eco.loadErrorD');
 
     // ---- poverty ----
     draw('poverty',V,function(el){
