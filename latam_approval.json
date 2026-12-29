@@ -5550,15 +5550,6 @@
      "source": "https://www.metroecuador.com.ec/noticias/2026/11/16/asi-esta-daniel-noboa-en-el-ranking-de-aprobacion-de-presidentes-de-latinoamerica-de-noviembre-de-2026/"
     },
     {
-     "date": "2026-11-06",
-     "firm": "Pollster not named (press)",
-     "approve": 49.0,
-     "disapprove": null,
-     "approx": true,
-     "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmFfbVpTWXZlR25zdzN4YWdLaVVLdk5rM0FyVGVlbFMtNWdrbWNaVkxzNUcwQWFwamNXa1BXWUEtRGdKMU9qejAwbk91c1o1Rjk1TGRmVUo5SlNOa05Gc0Z0RFQzQjgzY3I5VVBxWlQ5MnBpNkRDbGhld2g5QWFOekZfSEpWTEpLdkZhWkRKQXhPbHY2dkJfc0hYbXlxX1djWFBlU3h0al9UQUdJQS1xenJCaUpOdkladXNqcDVTOHJvSTRyS3pHcHBwdlA2NkRlNW8yN2RxOA?oc=5",
-     "origin": "news"
-    },
-    {
      "date": "2026-11-09",
      "firm": "CB Consultora (imagen positiva)",
      "approve": 47.8,
@@ -5718,15 +5709,15 @@
       43.6,
       43.8,
       44.0,
-      44.4,
-      44.8,
-      45.2,
+      44.3,
+      44.6,
+      45.0,
+      45.3,
+      45.6,
       45.7,
-      46.2,
-      46.5,
-      46.7,
-      46.8,
-      46.8
+      45.7,
+      45.8,
+      45.8
      ]
     },
     "disapprove": {
@@ -11566,6 +11557,6 @@
    }
   }
  },
- "updated": "2026-12-28T21:29:48Z",
+ "updated": "2026-12-29T18:47:29Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
