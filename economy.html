@@ -81,6 +81,8 @@
     <a href="#reserves" data-i18n="eco.nRes">Reservas</a>
     <a href="#bcra-purchases" data-i18n="eco.nBuy">Compras del BCRA</a>
     <a href="#external" data-i18n="eco.nExt">Sector externo</a>
+    <a href="#dollar-demand" data-i18n="eco.nDem">Compra de dólares</a>
+    <a href="#credit" data-i18n="eco.nCred">Crédito</a>
     <a href="#poverty" data-i18n="eco.nPov">Pobreza</a>
     <a href="#icc" data-i18n="eco.nIcc">Confianza</a>
     <a href="#sources" data-i18n="c.sources">Fuentes</a>
@@ -163,6 +165,18 @@
     <div class="plot" id="p-external" style="height:420px"></div>
   </section>
 
+  <section class="block" id="dollar-demand">
+    <h2 data-i18n="eco.tDem">Compra de dólares del sector privado</h2>
+    <p class="sub" data-i18n="eco.sDem">Compras netas de personas y empresas para ahorrar o invertir en el exterior, en miles de millones de dólares por mes. Por debajo de cero, vendieron más de lo que compraron.</p>
+    <div class="plot" id="p-dollar-demand" style="height:360px"></div>
+  </section>
+
+  <section class="block" id="credit">
+    <h2 data-i18n="eco.tCred">Crédito en pesos al sector privado</h2>
+    <p class="sub" data-i18n="eco.sCred">Préstamos de los bancos a familias y empresas, descontada la inflación. Noviembre de 2023 = 100.</p>
+    <div class="plot" id="p-credit" style="height:360px"></div>
+  </section>
+
   <section class="block" id="poverty">
     <h2 data-i18n="eco.tPov">Pobreza e indigencia</h2>
     <p class="sub" data-i18n="eco.sPov">Porcentaje de personas en los 31 aglomerados urbanos que mide el INDEC, por semestre.</p>
@@ -180,16 +194,18 @@
     <h2 data-i18n="c.sources">Fuentes</h2>
     <ul data-i18n-html="eco.srcList">
       <li><b>INDEC</b>, por medio de su <a href="https://api.indec.gob.ar/" target="_blank" rel="noopener">API oficial</a>: índice de precios al consumidor (nacional, base diciembre de 2016), índice de salarios, estimador mensual de actividad económica (EMAE, general y por sectores), exportaciones de bienes e incidencia de la pobreza y la indigencia (EPH). Los últimos datos suelen ser provisorios y el INDEC los revisa.</li>
-      <li><b>Banco Central (BCRA)</b>, por medio de sus <a href="https://www.bcra.gob.ar/apis-banco-central/" target="_blank" rel="noopener">API oficiales</a>: reservas, tipo de cambio minorista y mayorista, compras de divisas y balance cambiario. El último dato diario suele tener entre uno y cinco días; el balance cambiario sale con uno o dos meses de demora.</li>
+      <li><b>Banco Central (BCRA)</b>, por medio de sus <a href="https://www.bcra.gob.ar/apis-banco-central/" target="_blank" rel="noopener">API oficiales</a>: reservas, tipo de cambio minorista y mayorista, compras de divisas, préstamos y balance cambiario. El último dato diario suele tener entre uno y cinco días; el balance cambiario sale con uno o dos meses de demora.</li>
       <li><b>Dólar</b>: son cotizaciones oficiales. El BCRA no publica en sus API el dólar MEP, el contado con liquidación ni el informal.</li>
       <li><b>Reservas</b>: son brutas, es decir, no descuentan las deudas en dólares del BCRA ni los depósitos en dólares que los bancos guardan en él. Cambian también por pagos de deuda, préstamos y el precio del oro, así que no suben lo mismo que las compras.</li>
       <li><b>Sector externo</b>: el balance cambiario cuenta los dólares que pasaron por el mercado oficial cuando se cobraron o pagaron. Por eso el saldo de bienes no coincide con la balanza comercial del INDEC, que registra los embarques. El total incluye además las transferencias corrientes, que son muy chicas.</li>
+      <li><b>Compra de dólares</b>: compraventa de billetes y divisas sin fines específicos del sector privado no financiero, según el balance cambiario. Solo cuenta el mercado oficial, cuyos límites de acceso cambiaron muchas veces en el período.</li>
+      <li><b>Crédito</b>: cálculo propio, promedio mensual de los préstamos en pesos al sector privado (BCRA) dividido por el IPC, con noviembre de 2023 igual a 100. No incluye los préstamos en dólares.</li>
       <li><b>Universidad Torcuato Di Tella</b>: Índice de Confianza del Consumidor (ICC), en la serie que publica <a href="https://datos.gob.ar/" target="_blank" rel="noopener">datos.gob.ar</a>.</li>
       <li><b>Poder de compra</b>: cálculo propio, índice de salarios dividido por el IPC, con noviembre de 2023 (el último mes completo antes del cambio de gobierno) igual a 100. No es una cifra que publique el INDEC.</li>
       <li><b>Salario no registrado</b>: el INDEC aclara que esta serie tiene un rezago de cinco meses, porque sale de promedios trimestrales móviles de la EPH. Por eso cada valor se compara con los precios de cinco meses antes, y su línea termina antes que las otras dos. Además viene de una encuesta a hogares y no de los registros de las empresas, así que es menos precisa.</li>
       <li><b>Exportaciones</b>: INDEC, comercio exterior de bienes, en dólares corrientes y sin servicios. Agro suma productos primarios y manufacturas de origen agropecuario, incluida la pesca. Minería suma metales preciosos y minerales metalíferos; el litio queda en industria, porque el INDEC lo publica dentro de los productos químicos. El INDEC reserva el sector de parte de las ventas por secreto estadístico (línea gris), así que cada sector exporta algo más de lo que se ve. En combustibles lo reservado bajó con los años: la línea muestra el 64% de esas ventas en 2019 y el 84% en 2025, por lo que exagera su crecimiento.</li>
       <li><b>Pobreza</b>: el segundo semestre de 2019 no incluye Gran Resistencia y el segundo de 2020 no incluye Ushuaia-Río Grande.</li>
-      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El dólar, las reservas y las compras del BCRA son diarios; el IPC, los salarios, el EMAE, las exportaciones, el balance cambiario y el ICC, mensuales; la pobreza, semestral.</li>
+      <li><b>Actualización</b>: el monitor consulta las fuentes todos los días y cambia cuando sale un dato nuevo. El dólar, las reservas y las compras del BCRA son diarios; el IPC, los salarios, el EMAE, las exportaciones, el balance cambiario, el crédito y el ICC, mensuales; la pobreza, semestral.</li>
     </ul>
   </footer>
 </main>
@@ -390,6 +406,25 @@
       });
       Plotly.newPlot(el,t,lay({annotations:ann,shapes:gov(),margin:{l:40,r:110,t:22,b:36},
         yaxis:ax({zeroline:true,zerolinecolor:'#9AA7B4'}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range(x[0],end(x),5)})},'BCRA'),CONFIG);
+    },'eco.loadErrorB');
+
+    // ---- dollars bought by individuals and companies (the balance records them as an outflow) ----
+    draw('dollar-demand',B.balance,function(el){
+      var X=B.balance, a=X.cash.map(function(v){return -v/1000;}), k=X.dates.indexOf('2017-01'), d=X.dates.slice(k), y=a.slice(k);
+      Plotly.newPlot(el,[{type:'bar',x:d.map(iso),y:y,marker:{color:C.blue},
+        customdata:y.map(function(v,i){return [I.month(d[i]),f1(v),f1(a.slice(k+i-11,k+i+1).reduce(function(s,z){return s+z;},0))];}),hovertemplate:T('eco.hDem')+'<extra></extra>'}],
+        lay({hovermode:'closest',bargap:0.2,shapes:gov(),margin:{l:40,r:40,t:22,b:36},annotations:[govNote(),endLabel(iso(end(d)),end(y),f1(end(y)))],
+          yaxis:ax({zeroline:true,zerolinecolor:'#9AA7B4'}),xaxis:ax({type:'date',showgrid:false,nticks:8})},'BCRA'),CONFIG);
+    },'eco.loadErrorB');
+
+    // ---- peso credit after inflation ----
+    draw('credit',B.credit,function(el){
+      var Q=B.credit, x=Q.dates.map(iso), y=Q.real;
+      Plotly.newPlot(el,[{type:'scatter',mode:'lines',name:T('eco.nCred'),x:x,y:y,line:{color:C.blue,width:2.4},
+        customdata:y.map(function(v,i){return [f1(v),i>11?sg((v/y[i-12]-1)*100):'—'];}),hovertemplate:T('eco.hCred')+'<extra></extra>'}],
+        lay({annotations:[govNote(),endLabel(end(x),end(y),f1(end(y)))],
+          shapes:gov().concat([{type:'line',xref:'paper',x0:0,x1:1,y0:100,y1:100,line:{color:'#9AA7B4',width:1},layer:'below'}]),
+          yaxis:ax({}),xaxis:ax({type:'date',hoverformat:'%b %Y',nticks:8,range:range(x[0],end(x))})},T('eco.srcCred')),CONFIG);
     },'eco.loadErrorB');
 
     // ---- poverty ----

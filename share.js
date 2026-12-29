@@ -183,6 +183,8 @@
       reserves: 'charts_data/ar-bcra-reserves.csv',
       'bcra-purchases': 'charts_data/ar-bcra-purchases.csv',
       external: 'charts_data/ar-bcra-balance.csv',
+      'dollar-demand': 'charts_data/ar-bcra-balance.csv',
+      credit: 'charts_data/ar-bcra-credit.csv',
       poverty: 'charts_data/ar-eco-poverty.csv',
       icc: 'charts_data/ar-eco-icc.csv'
     },

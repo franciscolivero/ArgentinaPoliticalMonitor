@@ -1,7 +1,7 @@
 """Central bank (BCRA) data -> bcra.json + charts_data/ar-bcra-*.csv (read by economy.html).
 
 Three public APIs, no key needed (docs: https://www.bcra.gob.ar/apis-banco-central/):
-  estadisticas/v4.0            daily series: reserves, dollar, foreign-currency purchases
+  estadisticas/v4.0            daily series: reserves, dollar, foreign-currency purchases, credit
   estadisticascambiarias/v1.0  exchange rate of each currency
   indicadorescambiarios/v1     foreign exchange balance (balance cambiario), monthly
 
@@ -15,7 +15,7 @@ API = "https://api.bcra.gob.ar/"
 OUT, CSV_DIR, PAGE = "bcra.json", "charts_data", 1000
 SINCE = "2017-01-01"
 # In the v4 catalogue, 77 is also called "Reservas internacionales" but holds the daily CHANGE; 1 is the stock.
-RESERVES, RETAIL, WHOLESALE, PURCHASES = 1, 4, 5, 78
+RESERVES, RETAIL, WHOLESALE, PURCHASES, CREDIT = 1, 4, 5, 78, 117
 CURRENCIES = {"EUR": "euro", "BRL": "real", "CNY": "yuan"}
 BALANCE_FROM = "2016-01"      # 12-month totals from December 2016
 REVISED = 24                  # months of the balance read again every day, in case BCRA revises them
@@ -75,6 +75,20 @@ def purchases(_):
     return {"dates": sorted(m), "net": [round(m[k], 1) for k in sorted(m)], "through": max(s)}
 
 
+def credit(_):
+    """Peso loans to the private sector: average of each month (ARS millions), and the same after inflation
+    (divided by the CPI in economy.json, November 2023 = 100). Only months whose CPI is already out."""
+    with open("economy.json", encoding="utf-8") as f:
+        c = json.load(f)["cpi"]
+    cpi, m = dict(zip(c["dates"], c["general_index"])), {}
+    for d, v in daily(CREDIT).items():
+        m.setdefault(d[:7], []).append(v)
+    d = [k for k in sorted(m) if cpi.get(k)]
+    avg = {k: sum(m[k]) / len(m[k]) for k in d}
+    base = avg["2023-11"] / cpi["2023-11"]
+    return {"dates": d, "nominal": [round(avg[k]) for k in d], "real": [round(avg[k] / cpi[k] / base * 100, 2) for k in d]}
+
+
 def months(a, b):
     y, m = map(int, a.split("-"))
     out = []
@@ -118,7 +132,8 @@ def balance(old):
 
 # block -> (function, main series, allowed range, days after which the last figure is too old)
 BLOCKS = {"reserves": (reserves, "gross", 5000, 200000, 21), "dollar": (dollar, "wholesale", 200, 20000, 21),
-          "purchases": (purchases, "net", -20000, 20000, 60), "balance": (balance, "goods", -10000, 20000, 150)}
+          "purchases": (purchases, "net", -20000, 20000, 60), "balance": (balance, "goods", -10000, 20000, 150),
+          "credit": (credit, "real", 20, 1000, 90)}
 
 
 def check(new, old, main, lo, hi, age):
