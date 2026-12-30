@@ -8755,6 +8755,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_incumbent_Tusk_government"
+    },
+    {
+     "date": "2026-12-26",
+     "firm": "IBRiS",
+     "approve": null,
+     "disapprove": 57.9,
+     "approx": true,
+     "source": "https://wydarzenia.interia.pl/kraj/news-zolta-kartka-dla-tuska-w-sondazu-surowa-ocena-na-koniec-roku,nId,23594380",
+     "origin": "news"
     }
    ],
    "country": "Poland",
@@ -9225,7 +9234,9 @@
       "2026-11-22",
       "2026-11-29",
       "2026-12-06",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-20",
+      "2026-12-26"
      ],
      "values": [
       48.6,
@@ -9372,14 +9383,16 @@
       51.8,
       52.0,
       52.6,
-      53.5,
-      54.7,
-      55.8,
-      56.5,
+      53.6,
+      54.8,
+      55.9,
       56.6,
+      56.7,
+      56.6,
+      56.4,
       56.2,
-      55.7,
-      55.2
+      56.2,
+      56.3
      ]
     }
    }
@@ -10296,6 +10309,6 @@
    }
   }
  },
- "updated": "2026-12-29T19:04:11Z",
+ "updated": "2026-12-30T18:42:22Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
