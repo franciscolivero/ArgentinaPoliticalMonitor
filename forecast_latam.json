@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:07:12Z",
+ "updated": "2026-12-31T18:54:15Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -13,8 +13,8 @@
    "intercept": -3.011933690165834,
    "slopes": [
     0.05441831659920175,
-    -6.491552207180453,
-    0.18515121218838843
+    -6.491552207180458,
+    0.18515121218838854
    ]
   },
   "lambda": 0.03,
@@ -179,13 +179,13 @@
    "iso": "PE",
    "country": "Peru",
    "president": "Keiko Fujimori",
-   "approval": 35.9,
-   "approval_asof": "2026-12-17",
+   "approval": 36.1,
+   "approval_asof": "2026-12-25",
    "next_election": "2031-04-13",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 4.3,
-   "p_model": 0.254,
+   "p_model": 0.256,
    "model_logit_sd": 0.39,
    "weight_model": 0.38,
    "p": 0.374
