@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:36:01Z",
+ "updated": "2026-12-31T14:28:39Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -218,7 +218,7 @@
    "p_model": 0.179,
    "model_logit_sd": 0.54,
    "weight_model": 0.66,
-   "p": 0.272
+   "p": 0.271
   },
   {
    "iso": "CL",
@@ -233,7 +233,7 @@
    "p_model": 0.13,
    "model_logit_sd": 0.7,
    "weight_model": 0.65,
-   "p": 0.243
+   "p": 0.242
   },
   {
    "iso": "GT",
