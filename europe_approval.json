@@ -2968,6 +2968,15 @@
      "approx": true,
      "source": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-emmanuel-macron-remonte-dans-lopinion-des-francais-dapres-ce-sondage-marine-le-pen-et-jordan-bardella-font-la-course-en-tete-13712864.php",
      "origin": "news"
+    },
+    {
+     "date": "2026-12-26",
+     "firm": "Pollster not named (press)",
+     "approve": null,
+     "disapprove": 84.0,
+     "approx": true,
+     "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWJvN1BaX1JjSGJScWx4OGhxWE8xOXhZX1NXNUVLWjFjbEF6RHNaOThQQ296YklUR2hIUUIyNUhrNjkyaUJpTTA0eVV6QzhaT0hpZFNsdmtIYVRObWhJT1A0NzFCUnBaY2JkOWpEck9seUZKY200di0zVm9EbldrTXMzVkpGZFAwSGFVSHBYd2EtRmJRSjF4czItZFNYVVRGcVQycEU5cjBEdFpPXzRoSlRxU1FkOVhTdVl0SWhqOA?oc=5",
+     "origin": "news"
     }
    ],
    "country": "France",
@@ -3702,7 +3711,9 @@
       "2026-11-26",
       "2026-12-03",
       "2026-12-10",
-      "2026-12-16"
+      "2026-12-17",
+      "2026-12-24",
+      "2026-12-26"
      ],
      "values": [
       57.6,
@@ -3936,15 +3947,17 @@
       80.5,
       81.5,
       82.2,
+      82.5,
       82.6,
-      82.7,
-      82.6,
-      82.3,
-      81.8,
-      81.3,
-      80.8,
-      80.3,
-      79.9
+      82.5,
+      82.2,
+      81.7,
+      81.2,
+      80.6,
+      80.2,
+      80.0,
+      79.8,
+      79.8
      ]
     }
    }
@@ -9830,6 +9843,15 @@
      "approx": false,
      "origin": "wikipedia",
      "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
+    },
+    {
+     "date": "2026-12-25",
+     "firm": "Pitagórica",
+     "approve": 39.0,
+     "disapprove": 57.0,
+     "approx": false,
+     "origin": "wikipedia",
+     "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Portuguese_legislative_election"
     }
    ],
    "country": "Portugal",
@@ -9913,7 +9935,8 @@
       "2026-11-27",
       "2026-12-04",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-18",
+      "2026-12-25"
      ],
      "values": [
       26.5,
@@ -9984,13 +10007,14 @@
       24.1,
       23.4,
       22.8,
-      22.5,
       22.4,
+      22.3,
       22.5,
-      22.9,
-      23.4,
-      24.0,
-      24.3
+      23.0,
+      23.7,
+      24.6,
+      25.7,
+      26.8
      ]
     },
     "disapprove": {
@@ -10069,7 +10093,8 @@
       "2026-11-27",
       "2026-12-04",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-18",
+      "2026-12-25"
      ],
      "values": [
       41.2,
@@ -10143,10 +10168,11 @@
       60.8,
       59.8,
       58.9,
-      58.3,
+      58.2,
       57.8,
-      57.6,
-      57.6
+      57.5,
+      57.5,
+      57.5
      ]
     }
    }
@@ -10309,6 +10335,6 @@
    }
   }
  },
- "updated": "2026-12-30T18:42:22Z",
+ "updated": "2026-12-31T18:59:45Z",
  "method": "Wikipedia poll tables, pollster releases (ARD-DeutschlandTrend, YouGov EuroTrack), press articles in each country's language and multi-country rankings (Morning Consult, YouGov); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
