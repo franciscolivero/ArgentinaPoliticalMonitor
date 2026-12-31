@@ -3130,6 +3130,15 @@
      "approx": true,
      "origin": "news",
      "source": "https://www.peruinforma.com/cit-aprobacion-de-gestion-de-keiko-fujimori-solo-alcanza-el-303/"
+    },
+    {
+     "date": "2026-12-25",
+     "firm": "Datum",
+     "approve": 55.0,
+     "disapprove": null,
+     "approx": true,
+     "origin": "news",
+     "source": "https://altavoz.pe/politica/keiko-fujimori-cierra-el-2026-con-alta-desaprobacion-y-el-rechazo-de-sus-propios-votantes/"
     }
    ],
    "country": "Peru",
@@ -3158,7 +3167,8 @@
       "2026-12-02",
       "2026-12-09",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-23",
+      "2026-12-25"
      ],
      "values": [
       54.3,
@@ -3175,13 +3185,14 @@
       43.8,
       43.5,
       43.0,
-      42.2,
-      41.2,
-      39.8,
-      38.4,
-      37.1,
-      36.0,
-      35.9
+      42.3,
+      41.3,
+      40.0,
+      38.8,
+      37.7,
+      36.8,
+      36.3,
+      36.1
      ]
     },
     "disapprove": {
@@ -11566,6 +11577,6 @@
    }
   }
  },
- "updated": "2026-12-30T18:25:37Z",
+ "updated": "2026-12-31T18:39:16Z",
  "method": "Pollster releases, Wikipedia poll tables, press articles (headlines and full text) and regional rankings (CB Consultora, Mitofsky, CID Gallup, AtlasIntel); Gaussian-kernel average, 21-day bandwidth, firm-crowding weights."
 }
