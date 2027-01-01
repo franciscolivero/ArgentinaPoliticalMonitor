@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:17:02Z",
+ "updated": "2027-01-01T18:56:44Z",
  "model": {
   "n": 78,
   "base_rate": 0.449,
@@ -44,16 +44,16 @@
    "iso": "MX",
    "country": "Mexico",
    "president": "Claudia Sheinbaum",
-   "approval": 67.0,
+   "approval": 67.5,
    "approval_asof": "2026-12-20",
    "next_election": "2030-06-02",
    "date_precision": "approx",
    "president_running": 0,
    "years_to_election": 3.4,
-   "p_model": 0.657,
-   "model_logit_sd": 0.62,
+   "p_model": 0.663,
+   "model_logit_sd": 0.63,
    "weight_model": 0.55,
-   "p": 0.563
+   "p": 0.566
   },
   {
    "iso": "CR",
